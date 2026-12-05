@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.2 · Windows
+
+Join with a nickname and the shared server password if required. A new device using a reserved nickname joins as a separately named guest with its own inbox and permissions.
+
 ## 0.5.1 · Windows
 
 Respond remembers new nicknames on your PC. Server passwords and nickname recovery have separate prompts. Find your backup code in Settings → General.
