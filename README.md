@@ -7,13 +7,7 @@ Talk through the next round, share your screen, or bring the team into a video m
 
 **[Download Respond 0.5](#downloads)**　·　[Changelog](CHANGELOG.md)　·　[Roadmap](ROADMAP.md)
 
-### *Mini · Standard · Plus*
-
-| Mini | Standard | Plus |
-| --- | --- | --- |
-| A slim voice bar alongside your game. | Voice channels, chat and shared files. | Video meetings, screen sharing and channel polls. |
-
-<details><summary>See the three windows in #Game.1</summary>
+<details><summary>See Mini, Standard and Plus in #Game.1</summary>
 
 **Mini**<br><img src="assets/mini.png" width="400" alt="Mini voice strip in Game.1">
 
@@ -27,7 +21,7 @@ Talk through the next round, share your screen, or bring the team into a video m
 
 ### *A small footprint*
 
-**147 MB RAM** at the sign-in screen in our Windows test of the release build. The highest sample was **147.0 MB**, including WebView2.
+**147 MB RAM** at the sign-in screen in our Windows test of the release build. Over 31 seconds, Respond and its WebView2 processes averaged **146.8 MB RAM** and **0.018% CPU**. Peak RAM was **147.0 MB**.
 
 In a separate paired test on this PC, the Windows release candidate averaged **147.4 MB** and TeamSpeak 6 averaged **353.9 MB**. That is **58% less RAM at disconnected startup**. Both clients used fresh profiles, with voice and video off. Game FPS, call latency and noise reduction have separate tests. [Method, samples and limitations](benchmarks/README.md)
 
