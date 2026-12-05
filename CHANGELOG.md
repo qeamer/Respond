@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.1 · Windows
+
+Respond remembers new nicknames on your PC. Server passwords and nickname recovery have separate prompts. Find your backup code in Settings → General.
+
 ## Respond 0.5 · 5 December 2026
 
 First public release. Choose Mini for a slim gaming overlay-style voice bar, Standard for channels and chat, or Plus for shared screens, video and polls.
