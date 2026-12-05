@@ -1,8 +1,6 @@
-# VoIP for gaming and business
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/modes-intro.png">
-  <img src="assets/modes-intro-light.png" alt="Respond+. Zero bloat, Pure voice. Low-latency VoIP for business and gaming. Mini, Standard and Plus." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/respond-hero.png">
+  <img src="assets/respond-hero-light.png" alt="Respond+. Zero bloat, Pure voice. VoIP for gaming and business. Mini, Standard and Plus." width="100%">
 </picture>
 
 Talk through the next round, share your screen, or bring the team into a video meeting. Respond+ connects to the server you choose. Its **Ro+ noise engine** processes your microphone locally before Opus encodes your voice.
