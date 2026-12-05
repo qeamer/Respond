@@ -1,0 +1,185 @@
+{
+  "client": "Respond",
+  "fileVersion": "",
+  "logicalProcessors": 28,
+  "seconds": 30.5982284,
+  "meanMB": 146.79894510344826,
+  "peakMB": 147.001344,
+  "meanCpuPercent": 0.01823751711996876,
+  "samples": [
+    {
+      "seconds": 0.5681481,
+      "privateBytes": 146595840.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 1.6854539,
+      "privateBytes": 146591744.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 2.772997,
+      "privateBytes": 146608128.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 3.8680638,
+      "privateBytes": 146604032.0,
+      "cpuTicks": 156250.0,
+      "processes": 8
+    },
+    {
+      "seconds": 4.9642757,
+      "privateBytes": 146608128.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 6.0620469,
+      "privateBytes": 146608128.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 7.1562728,
+      "privateBytes": 146608128.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 8.2449597,
+      "privateBytes": 146649088.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 9.3270372,
+      "privateBytes": 146726912.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 10.4089311,
+      "privateBytes": 146722816.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 11.5012269,
+      "privateBytes": 146747392.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 12.594324,
+      "privateBytes": 146735104.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 13.6835364,
+      "privateBytes": 146747392.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 14.7654302,
+      "privateBytes": 146747392.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 15.8569313,
+      "privateBytes": 146763776.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 17.0055825,
+      "privateBytes": 146771968.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 18.0941654,
+      "privateBytes": 146759680.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 19.1728004,
+      "privateBytes": 146984960.0,
+      "cpuTicks": 937500.0,
+      "processes": 8
+    },
+    {
+      "seconds": 20.2757587,
+      "privateBytes": 146898944.0,
+      "cpuTicks": 468750.0,
+      "processes": 8
+    },
+    {
+      "seconds": 21.3767851,
+      "privateBytes": 146968576.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 22.4630106,
+      "privateBytes": 146968576.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 23.5458587,
+      "privateBytes": 146968576.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 24.6360056,
+      "privateBytes": 146964480.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 25.7223133,
+      "privateBytes": 146964480.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 26.8059408,
+      "privateBytes": 146968576.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 27.9055138,
+      "privateBytes": 146980864.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 28.9944515,
+      "privateBytes": 147001344.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 30.0802518,
+      "privateBytes": 146948096.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    },
+    {
+      "seconds": 31.1663765,
+      "privateBytes": 146956288.0,
+      "cpuTicks": 0.0,
+      "processes": 8
+    }
+  ]
+}
