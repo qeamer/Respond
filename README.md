@@ -3,7 +3,7 @@
   <img src="assets/respond-hero-light.png" alt="Respond+. Zero bloat, Pure voice. VoIP for gaming and business. Mini, Standard and Plus." width="100%">
 </picture>
 
-Talk through the next round, share your screen, or bring the team into a video meeting. Respond+ connects to the server you choose. Its **Ro+ noise engine** processes your microphone locally before Opus encodes your voice.
+Talk through the next round, share your screen, or bring the team into a video meeting. Respond+ connects to the server you choose.
 
 **[Download Respond 0.5](#downloads)**　·　[Changelog](CHANGELOG.md)　·　[Roadmap](ROADMAP.md)
 
@@ -18,6 +18,8 @@ Talk through the next round, share your screen, or bring the team into a video m
 </details>
 
 <img src="assets/focused-voice.png" width="240" alt="Ro+ · Focused Voice">
+
+**Ro+ is the noise-reduction engine inside Respond.** I spent months developing and listening to it, with one question in mind: can you hear the person clearly when the room gets noisy? Ro+ reduces background sound on the speaker’s device before Opus encodes the audio for the call. I listen for the small sounds at the start and end of words, especially *t* and *k*, when tuning how much noise to remove.
 
 ### *A small footprint*
 
@@ -41,6 +43,8 @@ Hold **+** and press **M** to mute your mic. Tap **+** to raise playback by five
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.0/respond-node-0.5.0-linux-amd64"><img src="assets/server.svg" width="320" alt="Download dedicated Linux amd64 server"></a>
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.0/Respond-Android-0.5.0.apk"><img src="assets/android.svg" width="320" alt="Download Android preview launcher"></a>
 </p>
+
+**iPhone · Safari preview.** Open the HTTPS server address from your host in Safari. Tap **Share → Add to Home Screen**, enable **Open as Web App** if offered, then tap **Add**. Microphone audio, Bluetooth and locked-screen calls still need testing on an iPhone. [Apple setup guide](https://support.apple.com/guide/iphone/iphea86e5236/ios)
 
 [Verify the downloads · SHA-256](https://github.com/qeamer/Respond/releases/download/v0.5.0/SHA256SUMS.txt)　·　[Release notes](https://github.com/qeamer/Respond/releases/tag/v0.5.0) · [Third-party notices](https://github.com/qeamer/Respond/releases/download/v0.5.0/Third-party-notices.txt)
 
