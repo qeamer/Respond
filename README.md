@@ -1,3 +1,5 @@
+# VoIP for gaming and business
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/modes-intro.png">
   <img src="assets/modes-intro-light.png" alt="Respond+. Zero bloat, Pure voice. Low-latency VoIP for business and gaming. Mini, Standard and Plus." width="100%">
@@ -21,7 +23,11 @@ Talk through the next round, share your screen, or bring the team into a video m
 
 ### *A small footprint*
 
-**147 MB RAM** at the sign-in screen in our Windows test of the release build. Over 31 seconds, Respond and its WebView2 processes averaged **146.8 MB RAM** and **0.018% CPU**. Peak RAM was **147.0 MB**.
+| Windows download | Average RAM | Average CPU |
+| --- | --- | --- |
+| **9.91 MB** | **146.8 MB** | **0.018%** |
+
+Respond 0.5 at the sign-in screen for 31 seconds on a 28-thread Windows PC, including WebView2. Peak RAM was **147.0 MB**. Installer size is in decimal MB.
 
 In a separate paired test on this PC, the Windows release candidate averaged **147.4 MB** and TeamSpeak 6 averaged **353.9 MB**. That is **58% less RAM at disconnected startup**. Both clients used fresh profiles, with voice and video off. Game FPS, call latency and noise reduction have separate tests. [Method, samples and limitations](benchmarks/README.md)
 
