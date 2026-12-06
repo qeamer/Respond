@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.21 · Channel mute indicators
+
+- See separate muted microphone and headset indicators beside a channel member. Update both clients and the dedicated server for shared mute status.
+
 ## 0.5.20 · Window dragging and screen layout
 
 - Standard keeps the previews next to incoming shares with a narrow gutter. Plus gives your preview more room while prioritizing incoming video. Windows tracks title-bar drags locally without repeated web requests.
