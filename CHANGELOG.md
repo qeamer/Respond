@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.10
+
+- Click a shared screen to enlarge it within Respond. Incoming shares take priority over your own preview.
+- The ban control is restricted to administrators and owners for eligible targets.
+- Pling is limited to once per sender every 20 minutes, including across reconnects.
+- Browser-to-desktop account linking and administrator file deletion.
+
+
 ## 0.5.9 · Windows and dedicated server
 
 Channel headings follow the selected channel. Mode controls are easier to see, user rows stay in place during dragging, and server administrators can assign or revoke moderator access.
