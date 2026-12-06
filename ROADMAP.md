@@ -11,7 +11,7 @@
 
 ## After that
 
-- **Audio that recovers when a device changes.** Remember the chosen headset. Test unplugging it mid-call and reconnecting it with a webcam attached. Show which microphone is live and preserve mute throughout.
+- **Audio that recovers when a device changes.** Validate headset recovery in a live two-PC call with a physical Logitech G Pro and a webcam attached. Check mute at the receiver during USB disconnect, reconnect and Windows sleep/wake.
 - **A smoother install and update.** Work toward Windows publisher signing. Test a clean install, an interrupted update and uninstall. After an update, the same user should return to the same server.
 - **Self-hosting on Ubuntu Server.** Test the instructions on a fresh machine without a GUI, from first launch through upgrade and backup restoration. Publish idle and active-call CPU and RAM figures with participant counts.
 - **Calls away from Windows.** Test microphone selection, camera and reconnects on Ubuntu desktop and physical Android phones. Evaluate iPhone support with real calls, including what happens when the screen locks.

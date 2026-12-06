@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.23 · Headset recovery and audio status
+
+- A red cross beside a channel nickname indicates muted headphones. The quieter poke fades out at seven seconds. Audio settings show the active microphone. When the active input ends, Respond tries to recover the same microphone after it reconnects.
+
 ## 0.5.22 · Clipboard images and headset selection
 
 - Paste a screenshot in channel chat or a private message, then press Enter to send or Escape to discard (updated server required). Recognize Logitech G Pro microphones and recover a selected microphone by its saved device name after an ID change. The poke sound now fades out at nine seconds.
