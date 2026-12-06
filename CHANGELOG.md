@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.12 · Camera selection
+
+- Pick your webcam before sending video. Respond remembers the last camera you used on this device.
+
 ## 0.5.11 · Server moderation
 
 - Administrators can review persistent account bans and restore access in the admin panel.
