@@ -32,7 +32,7 @@ Keep voice controls in a slim bar with Mini. Open Standard for voice channels, w
 | --- | --- | --- |
 | **10.01 MB** | **146.8 MB** | **0.018%** |
 
-Respond 0.5 at the sign-in screen for 31 seconds on a 28-thread Windows PC, including WebView2. Peak RAM was **147.0 MB**. The Windows 0.5.12 installer is 10,018,398 bytes (10.02 MB or 9.55 MiB).
+Respond 0.5 at the sign-in screen for 31 seconds on a 28-thread Windows PC, including WebView2. Peak RAM was **147.0 MB**. The Windows 0.5.13 installer is 10,019,308 bytes (10.02 MB or 9.56 MiB).
 
 In a separate paired test on this PC, the Windows release candidate averaged **147.4 MB** and TeamSpeak 6 averaged **353.9 MB**. That is **58% less RAM at disconnected startup**. Both clients used fresh profiles, with voice and video off. Game FPS, call latency and noise reduction have separate tests. [Method, samples and limitations](benchmarks/README.md)
 
@@ -47,15 +47,15 @@ Hold **+** and press **M** to mute your mic. Tap **+** to raise playback by five
 ## *Downloads*
 
 <p>
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.12/Respond-Setup-0.5.12.exe"><img src="assets/windows.svg" width="320" alt="Download Windows x64 installer"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.13/Respond-Setup-0.5.13.exe"><img src="assets/windows.svg" width="320" alt="Download Windows x64 installer"></a>
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.0/respond-test_0.5.0-1_amd64.deb"><img src="assets/ubuntu.svg" width="320" alt="Download Ubuntu amd64 browser client"></a><br>
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.12/respond-node-0.5.12-linux-amd64"><img src="assets/server.svg" width="320" alt="Download dedicated Linux amd64 server"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.13/respond-node-0.5.13-linux-amd64"><img src="assets/server.svg" width="320" alt="Download dedicated Linux amd64 server"></a>
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.0/Respond-Android-0.5.0.apk"><img src="assets/android.svg" width="320" alt="Download Android preview launcher"></a>
 </p>
 
 **iPhone · Safari preview.** Open the HTTPS server address from your host in Safari. Tap **Share → Add to Home Screen**, enable **Open as Web App** if offered, then tap **Add**. Microphone audio, Bluetooth and locked-screen calls still need testing on an iPhone. [Apple setup guide](https://support.apple.com/guide/iphone/iphea86e5236/ios)
 
-[Windows 0.5.12 release and checksum](https://github.com/qeamer/Respond/releases/tag/v0.5.12) · [0.5.0 checksums](https://github.com/qeamer/Respond/releases/download/v0.5.0/SHA256SUMS.txt)　·　[Release notes](https://github.com/qeamer/Respond/releases/tag/v0.5.0) · [Third-party notices](https://github.com/qeamer/Respond/releases/download/v0.5.0/Third-party-notices.txt)
+[Windows 0.5.13 release and checksum](https://github.com/qeamer/Respond/releases/tag/v0.5.13) · [0.5.0 checksums](https://github.com/qeamer/Respond/releases/download/v0.5.0/SHA256SUMS.txt)　·　[Release notes](https://github.com/qeamer/Respond/releases/tag/v0.5.0) · [Third-party notices](https://github.com/qeamer/Respond/releases/download/v0.5.0/Third-party-notices.txt)
 
 **Join a call.** Choose **Join server**, enter the address from your host and choose a nickname. Windows remembers it on your PC. If another device owns that nickname, you join with a separate guest name and a fresh inbox. The Windows installer is currently unsigned and Windows may display an unknown-publisher warning. Ubuntu opens the client in your browser. The Android preview opens your host’s HTTPS address in a browser. Voice and video on physical mobile devices are still being tested.
 
@@ -64,8 +64,8 @@ Hold **+** and press **M** to mute your mic. Tap **+** to raise playback by five
 From the download directory:
 
 ```sh
-chmod +x respond-node-0.5.12-linux-amd64
-./respond-node-0.5.12-linux-amd64 -addr 127.0.0.1:8080 -db ./respond.db
+chmod +x respond-node-0.5.13-linux-amd64
+./respond-node-0.5.13-linux-amd64 -addr 127.0.0.1:8080 -db ./respond.db
 ```
 
 To appoint the first owner on a new, empty server, start it privately with `-first-owner` and a private setup password in `RESPOND_SERVER_PASSWORD`. Sign in with your own nickname first. Restart without the flag and change the server password before inviting others. Owners and admins can assign moderators from the connection indicator context menu. Moderators can move guests between channels.

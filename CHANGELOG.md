@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.13 · Headset microphones
+
+- Automatic voice input prefers a recognizable headset over a webcam microphone. Manual microphone selection stays in effect across launches.
+
 ## 0.5.12 · Camera selection
 
 - Pick your webcam before sending video. Respond remembers the last camera you used on this device.
