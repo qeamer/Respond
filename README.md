@@ -14,7 +14,7 @@ Keep voice controls in a slim bar with Mini. Open Standard for voice channels, w
 <td valign="top"><strong>Standard</strong><br>
 <a href="assets/standard.png"><img src="assets/standard.png" width="140" alt="Open the full Standard window with voice channels and chat"></a></td>
 <td valign="top"><strong>Mini</strong><br>
-<a href="assets/mini.png"><img src="assets/mini.png" width="238" alt="Open the compact Game.1 voice strip"></a>
+<a href="assets/mini-3x.png"><img src="assets/mini-3x.png" width="238" alt="Open the compact Game.1 voice strip"></a>
 <br><br><strong>Plus</strong><br>
 <a href="assets/plus.png"><img src="assets/plus.png" width="390" alt="Open the full Plus window with the team poll"></a></td>
 </tr>
