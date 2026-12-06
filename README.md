@@ -12,11 +12,11 @@ Keep voice controls in a slim bar with Mini. Open Standard for voice channels, w
 <table>
 <tr>
 <td valign="top"><strong>Standard</strong><br>
-<a href="assets/standard.png"><img src="assets/standard.png" width="140" alt="Open the full Standard window with voice channels and chat"></a></td>
+<a href="assets/standard.png"><img src="assets/standard.png" width="210" alt="Open the full Standard window with voice channels and chat"></a></td>
 <td valign="top"><strong>Mini</strong><br>
 <a href="assets/mini-3x.png"><img src="assets/mini-3x.png" width="238" alt="Open the compact Game.1 voice strip"></a>
 <br><br><strong>Plus</strong><br>
-<a href="assets/plus.png"><img src="assets/plus.png" width="390" alt="Open the full Plus window with the team poll"></a></td>
+<a href="assets/plus.png"><img src="assets/plus.png" width="574" alt="Open the full Plus window with the team poll"></a></td>
 </tr>
 </table>
 
@@ -35,6 +35,10 @@ Keep voice controls in a slim bar with Mini. Open Standard for voice channels, w
 Respond 0.5 at the sign-in screen for 31 seconds on a 28-thread Windows PC, including WebView2. Peak RAM was **147.0 MB**. Installer size is in decimal MB.
 
 In a separate paired test on this PC, the Windows release candidate averaged **147.4 MB** and TeamSpeak 6 averaged **353.9 MB**. That is **58% less RAM at disconnected startup**. Both clients used fresh profiles, with voice and video off. Game FPS, call latency and noise reduction have separate tests. [Method, samples and limitations](benchmarks/README.md)
+
+### *Hosting on 1 GB of RAM*
+
+Our Helsinki node runs on a Hetzner CPX02 with 1 vCPU and 1 GB of RAM. Over 30 seconds, the Respond service averaged **8.6 MB of memory** and **0.014% of one vCPU**. The node reported zero connected users at both ends of the sample. [Server measurement details](benchmarks/README.md#helsinki-dedicated-server)
 
 ### *Microphone and playback*
 

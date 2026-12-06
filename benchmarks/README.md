@@ -20,3 +20,9 @@ Use PowerShell 7 on Windows. Close any running copy of the selected client, inst
 ```
 
 The [measurement script](measure-idle.ps1) starts a separate profile, waits 12 seconds and samples for about 30 seconds. WebView2 is included. The script requests a hidden startup window for each process. Shared memory, GPU memory and other applications are outside this metric. A connected call, different hardware or an ordinary long-running session can produce different results. Audio quality and game performance were outside this run.
+
+## Helsinki dedicated server
+
+6 December 2026 · Hetzner CPX02 · 1 vCPU, 1 GB RAM, 20 GB local disk. The running Linux amd64 executable occupied 23.28 MB in file length. Database, uploads, logs and the operating system use additional space.
+
+The Respond systemd service averaged 8.55 MB of cgroup memory (8.65 MB peak) across 31 samples taken one second apart. CPU time from the cgroup increased by about 4.25 ms over 30.01 seconds of wall time, or 0.014% of one vCPU. Memory uses decimal MB. The service figures exclude the rest of the VM. The health endpoint reported zero connected users at the start and end. A populated voice or video session needs its own measurement.
