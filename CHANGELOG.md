@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.9 · Windows and dedicated server
+
+Channel headings follow the selected channel. Mode controls are easier to see, user rows stay in place during dragging, and server administrators can assign or revoke moderator access.
+
 ## Windows updates through 0.5.6
 
 Respond remembers your nickname on this PC. You can show the server password while joining. On a new device, a reserved nickname opens a separate guest account with its own inbox and permissions.
