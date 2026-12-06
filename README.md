@@ -7,13 +7,18 @@ Keep voice controls in a slim bar with Mini. Open Standard for voice channels, w
 
 **[Download Respond](#downloads)**　·　[Changelog](CHANGELOG.md)　·　[Roadmap](ROADMAP.md)
 
-<details><summary>See Mini, Standard and Plus in #Game.1</summary>
+<details><summary>Compare the three windows in #Game.1</summary>
 
-**Mini**<br><img src="assets/mini.png" width="400" alt="Mini voice strip in Game.1">
-
-**Standard**<br><img src="assets/standard.png" width="300" alt="Compact voice channel tree and team chat">
-
-**Plus**<br><img src="assets/plus.png" width="840" alt="Channel chat beside a team poll with four votes">
+<table>
+<tr>
+<td valign="top"><strong>Standard</strong><br>
+<a href="assets/standard.png"><img src="assets/standard.png" width="140" alt="Open the full Standard window with voice channels and chat"></a></td>
+<td valign="top"><strong>Mini</strong><br>
+<a href="assets/mini.png"><img src="assets/mini.png" width="238" alt="Open the compact Game.1 voice strip"></a>
+<br><br><strong>Plus</strong><br>
+<a href="assets/plus.png"><img src="assets/plus.png" width="390" alt="Open the full Plus window with the team poll"></a></td>
+</tr>
+</table>
 
 </details>
 
