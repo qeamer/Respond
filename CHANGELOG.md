@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.5 · Windows
+
+Nicknames use Respond red on a higher-contrast sign-in field.
+
 ## 0.5.4 · Windows
 
 A consistent red accent for the welcome logo and sign-in controls.
