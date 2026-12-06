@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.17 · Mute controls and screen sharing
+
+- Use the microphone and headset icons beside your nickname to mute either independently. A red glow and a diagonal stroke show which control is muted. Unmuting playback restores your listening volume.
+- Plus gives screen sharing more room above the files. When teammates share, their screens take priority and your own preview shrinks to a thumbnail.
+
 ## 0.5.16 · Window sizing and screen preview
 
 - Resize Standard and Plus by dragging a border, or double-click the title bar to maximize. Monitor sharing shows a live local preview and Respond stays visible in Windows screenshots.
