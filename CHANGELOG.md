@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.22 · Clipboard images and headset selection
+
+- Paste a screenshot in channel chat or a private message, then press Enter to send or Escape to discard (updated server required). Recognize Logitech G Pro microphones and recover a selected microphone by its saved device name after an ID change. The poke sound now fades out at nine seconds.
+
 ## 0.5.21 · Channel mute indicators
 
 - See separate muted microphone and headset indicators beside a channel member. Update both clients and the dedicated server for shared mute status.
