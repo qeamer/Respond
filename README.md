@@ -3,7 +3,7 @@
   <img src="assets/respond-hero-light.png" alt="Respond+. Zero bloat, Pure voice. VoIP for gaming and business. Mini, Standard and Plus." width="100%">
 </picture>
 
-Talk through the next round, share your screen, or bring the team into a video meeting. Respond+ connects to the server you choose.
+Keep voice controls in a slim bar with Mini. Open Standard for voice channels, webcam, chat and screen sharing. Plus adds meeting tools for tasks, polls and decisions.
 
 **[Download Respond](#downloads)**　·　[Changelog](CHANGELOG.md)　·　[Roadmap](ROADMAP.md)
 
