@@ -1,28 +1,8 @@
 # Changelog
 
-## 0.5.6 · Windows
+## Windows updates through 0.5.6
 
-A shorter sign-in greeting in all eight languages.
-
-## 0.5.5 · Windows
-
-Nicknames use Respond red on a higher-contrast sign-in field.
-
-## 0.5.4 · Windows
-
-A consistent red accent for the welcome logo and sign-in controls.
-
-## 0.5.3 · Windows
-
-Show or hide the server password on the refreshed welcome screen. Changing servers hides it again.
-
-## 0.5.2 · Windows
-
-Join with a nickname and the shared server password if required. A new device using a reserved nickname joins as a separately named guest with its own inbox and permissions.
-
-## 0.5.1 · Windows
-
-Respond remembers new nicknames on your PC. Server passwords and nickname recovery have separate prompts. Find your backup code in Settings → General.
+Respond remembers your nickname on this PC. You can show the server password while joining. On a new device, a reserved nickname opens a separate guest account with its own inbox and permissions.
 
 ## Respond 0.5 · 5 December 2026
 
