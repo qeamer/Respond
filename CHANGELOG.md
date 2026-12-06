@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.18 · Channel permissions, updates and media
+
+- Channel creation and removal are admin-only. Members and moderators no longer see channel administration in the context menus.
+- Manual update checks show the available Windows version. Select the button again to install.
+- Standard shows your local camera and screen previews side by side while watching others. Starting a camera or share can notify others in the channel when both clients and the server run this release.
+- Windows title-bar dragging sends fewer window operations.
+
 ## 0.5.17 · Mute controls and screen sharing
 
 - Use the microphone and headset icons beside your nickname to mute either independently. A red glow and a diagonal stroke show which control is muted. Unmuting playback restores your listening volume.
