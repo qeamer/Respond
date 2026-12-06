@@ -1,11 +1,25 @@
 # Roadmap
 
-| Next | How we will evaluate it |
-| --- | --- |
-| Calls under real gaming load | Compare the same PUBG scene with Respond closed, then Mini, Standard and Plus. Report FPS, 1% lows, CPU, RAM and the test setup. |
-| Clearer speech during keyboard clicks and sniffing | Listen to the same recording through the reference and candidate filters. Score click and sniff audibility, t/k consonants and added latency. |
-| Group calls across home networks | Test three installed Windows clients sharing simultaneously. Resize Standard and Plus, focus each incoming share, and check that both receivers keep a stable picture when the sender enters fullscreen. Repeat microphone and headset mute checks after a reconnect. |
-| A smoother first install | Validate Windows publisher signing, install/update/uninstall on a clean profile, and desktop media on Ubuntu. |
-| Mobile and business workflows | Test Android device calls, then expand editable polls, tasks and decision history. |
+## Next up
 
-These are development priorities. Shipped features are listed in the [changelog](CHANGELOG.md).
+| Priority | What we want to prove |
+| --- | --- |
+| Group calls that hold up on home connections | Have three installed Windows clients share at once. Resize Standard and Plus, focus each incoming screen and enter fullscreen. Both viewers should keep a stable picture. Repeat after a reconnect and check both mute controls. |
+| Mini during a real match | Repeat the same PUBG scene with Respond closed and in each mode. Publish average FPS, 1% lows, CPU and RAM with the hardware, settings and call conditions. |
+| A nickname that follows you | Make the move from browser to desktop easy. A tester should be able to approve the new client from the old one, keep their role and messages, and reconnect after a restart. A shared server password alone must never grant access to an existing identity. |
+| Ro+ speech quality | Compare the same recordings with the filter on and off. Listen for background noise during speech, keyboard clicks and sniffing, and check that quiet word endings and consonants survive. Measure added latency alongside the listening results. |
+
+## After that
+
+- **Audio that recovers when a device changes.** Remember the chosen headset. Test unplugging it mid-call and reconnecting it with a webcam attached. Show which microphone is live and preserve mute throughout.
+- **A smoother install and update.** Work toward Windows publisher signing. Test a clean install, an interrupted update and uninstall. After an update, the same user should return to the same server.
+- **Self-hosting on Ubuntu Server.** Test the instructions on a fresh machine without a GUI, from first launch through upgrade and backup restoration. Publish idle and active-call CPU and RAM figures with participant counts.
+- **Calls away from Windows.** Test microphone selection, camera and reconnects on Ubuntu desktop and physical Android phones. Evaluate iPhone support with real calls, including what happens when the screen locks.
+
+## Longer-term ideas
+
+- **Plus meeting follow-up.** Turn a poll result into a recorded decision, assign a follow-up task and find both in the channel a week later.
+- **Opt-in call diagnostics.** Let a tester preview and export device and connection details when reporting a problem. Keep voice, messages and credentials out of the report.
+- **Scoped automation for server owners.** Explore an opt-in MCP integration, starting with read-only server status. Give owners control over access and revocation.
+
+Priorities may change with testing. See the [changelog](CHANGELOG.md) for shipped features.
