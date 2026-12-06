@@ -28,19 +28,15 @@ Keep voice controls in a slim bar with Mini. Open Standard for voice channels, w
 
 ### *A small footprint*
 
-| 0.5.0 Windows download | Average RAM | Average CPU |
-| --- | --- | --- |
-| **10.01 MB** | **146.8 MB** | **0.018%** |
+The Respond 0.5.23 Windows download is **9.68 MB**. At sign-in, version 0.5.0 averaged **147 MB of RAM** and **0.018% CPU**.
 
-Respond 0.5 at the sign-in screen for 31 seconds on a 28-thread Windows PC, including WebView2. Peak RAM was **147.0 MB**. The Windows 0.5.23 installer is 9,677,709 bytes (9.68 MB or 9.23 MiB).
-
-In a separate paired test on this PC, the Windows release candidate averaged **147.4 MB** and TeamSpeak 6 averaged **353.9 MB**. That is **58% less RAM at disconnected startup**. Both clients used fresh profiles, with voice and video off. Game FPS, call latency and noise reduction have separate tests. [Method, samples and limitations](benchmarks/README.md)
+In a separate test on the same PC, Respond’s release candidate used **58% less RAM** than TeamSpeak 6 at sign-in. [Windows test results](benchmarks/README.md)
 
 ### *Hosting on 1 GB of RAM*
 
-Our Helsinki node runs on a Hetzner CPX02 with 1 vCPU and 1 GB of RAM. During a 30-second idle test, the Respond service averaged **8.6 MB of memory** and **0.014% of one vCPU**. [Server measurement details](benchmarks/README.md#helsinki-dedicated-server)
+Our Helsinki server has **1 GB of RAM**. When idle, Respond used **8.6 MB of RAM** and **0.014% CPU** on average. [Server test results](benchmarks/README.md#helsinki-dedicated-server)
 
-**64-bot stress test.** On a separate test node, 64 simulated users switched channels, sent channel and private messages, pinned notes and exchanged pokes. Across 74 rounds in 5 minutes and 3 seconds, the bots received all **81,792 expected event deliveries**, with zero unexpected deliveries. This run measured messaging and channel activity. Voice and video capacity require separate tests.
+In a separate five-minute test, **64 bots** switched channels and sent messages. All **81,792 expected updates** reached their recipients.
 
 ### *Microphone and playback*
 
