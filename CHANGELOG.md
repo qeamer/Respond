@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.14 · Window and file controls
+
+- Drag the title bar to move the window. Administrators can remove individual shared files with an in-app confirmation. Automatic microphone selection recognizes more headset models.
+
 ## 0.5.13 · Headset microphones
 
 - Automatic voice input prefers a recognizable headset over a webcam microphone. Manual microphone selection stays in effect across launches.
