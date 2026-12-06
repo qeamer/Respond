@@ -51,7 +51,7 @@ In chat, these keys type normally. Find Windows shortcuts under **Settings → G
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.0/respond-test_0.5.0-1_amd64.deb"><img src="assets/ubuntu.svg" width="320" alt="Download Ubuntu amd64 browser client"></a><br>
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.23/respond-node-0.5.23-linux-amd64"><img src="assets/server.svg" width="320" alt="Download dedicated Linux amd64 server"></a>
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.0/Respond-Android-0.5.0.apk"><img src="assets/android.svg" width="320" alt="Download Android preview launcher"></a>
-<br><a href="https://github.com/qeamer/Respond/releases/download/v0.5.23/respond-0.5.23-1-x86_64.pkg.tar.gz"><img src="assets/arch.svg" width="320" alt="Download Arch Linux x86-64 package"></a>
+<br><a href="https://github.com/qeamer/Respond/releases/download/v0.5.23/respond-0.5.23-2-x86_64.pkg.tar.gz"><img src="assets/arch.svg" width="320" alt="Download Arch Linux x86-64 package"></a>
 </p>
 
 **Join a call.** Choose **Join server**, enter your host’s address, then pick a nickname.
@@ -62,7 +62,7 @@ In chat, these keys type normally. Find Windows shortcuts under **Settings → G
 
 ```sh
 sudo pacman -S --needed curl xdg-utils
-sudo pacman -U ./respond-0.5.23-1-x86_64.pkg.tar.gz
+sudo pacman -U ./respond-0.5.23-2-x86_64.pkg.tar.gz
 ```
 
 **Mobile preview.** On Android, the launcher opens your host’s HTTPS address. On iPhone, open that address in Safari and tap **Share → Add to Home Screen → Add**. Mobile calls are still being tested. [iPhone setup guide](https://support.apple.com/guide/iphone/iphea86e5236/ios)
