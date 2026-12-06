@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="76" viewBox="0 0 320 76">
+  <rect width="320" height="76" rx="10" fill="#181b20"/>
+  <rect x="0" y="15" width="4" height="46" rx="2" fill="#ff4433"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="20" y="33" fill="#ff3547" font-size="24" font-weight="700">Arch Linux</text>
+    <text x="20" y="56" fill="#d8dce1" font-size="15">Client and server · x86-64</text>
+  </g>
+  <path d="M285 25v18m-7-7 7 7 7-7m-16 11v4h18v-4" stroke="#ff3547" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
