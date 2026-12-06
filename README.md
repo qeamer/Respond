@@ -30,9 +30,9 @@ Keep voice controls in a slim bar with Mini. Open Standard for voice channels, w
 
 | 0.5.0 Windows download | Average RAM | Average CPU |
 | --- | --- | --- |
-| **9.91 MB** | **146.8 MB** | **0.018%** |
+| **10.00 MB** | **146.8 MB** | **0.018%** |
 
-Respond 0.5 at the sign-in screen for 31 seconds on a 28-thread Windows PC, including WebView2. Peak RAM was **147.0 MB**. Installer size is in decimal MB.
+Respond 0.5 at the sign-in screen for 31 seconds on a 28-thread Windows PC, including WebView2. Peak RAM was **147.0 MB**. The Windows 0.5.8 installer is 10,004,619 bytes (10.00 MB or 9.54 MiB).
 
 In a separate paired test on this PC, the Windows release candidate averaged **147.4 MB** and TeamSpeak 6 averaged **353.9 MB**. That is **58% less RAM at disconnected startup**. Both clients used fresh profiles, with voice and video off. Game FPS, call latency and noise reduction have separate tests. [Method, samples and limitations](benchmarks/README.md)
 
@@ -47,7 +47,7 @@ Hold **+** and press **M** to mute your mic. Tap **+** to raise playback by five
 ## *Downloads*
 
 <p>
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.7/Respond-Setup-0.5.7.exe"><img src="assets/windows.svg" width="320" alt="Download Windows x64 installer"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.8/Respond-Setup-0.5.8.exe"><img src="assets/windows.svg" width="320" alt="Download Windows x64 installer"></a>
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.0/respond-test_0.5.0-1_amd64.deb"><img src="assets/ubuntu.svg" width="320" alt="Download Ubuntu amd64 browser client"></a><br>
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.0/respond-node-0.5.0-linux-amd64"><img src="assets/server.svg" width="320" alt="Download dedicated Linux amd64 server"></a>
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.0/Respond-Android-0.5.0.apk"><img src="assets/android.svg" width="320" alt="Download Android preview launcher"></a>
@@ -55,7 +55,7 @@ Hold **+** and press **M** to mute your mic. Tap **+** to raise playback by five
 
 **iPhone · Safari preview.** Open the HTTPS server address from your host in Safari. Tap **Share → Add to Home Screen**, enable **Open as Web App** if offered, then tap **Add**. Microphone audio, Bluetooth and locked-screen calls still need testing on an iPhone. [Apple setup guide](https://support.apple.com/guide/iphone/iphea86e5236/ios)
 
-[Windows 0.5.7 release and checksum](https://github.com/qeamer/Respond/releases/tag/v0.5.7) · [0.5.0 checksums](https://github.com/qeamer/Respond/releases/download/v0.5.0/SHA256SUMS.txt)　·　[Release notes](https://github.com/qeamer/Respond/releases/tag/v0.5.0) · [Third-party notices](https://github.com/qeamer/Respond/releases/download/v0.5.0/Third-party-notices.txt)
+[Windows 0.5.8 release and checksum](https://github.com/qeamer/Respond/releases/tag/v0.5.8) · [0.5.0 checksums](https://github.com/qeamer/Respond/releases/download/v0.5.0/SHA256SUMS.txt)　·　[Release notes](https://github.com/qeamer/Respond/releases/tag/v0.5.0) · [Third-party notices](https://github.com/qeamer/Respond/releases/download/v0.5.0/Third-party-notices.txt)
 
 **Join a call.** Choose **Join server**, enter the address from your host and choose a nickname. Windows remembers it on your PC. If another device owns that nickname, you join with a separate guest name and a fresh inbox. The Windows installer is currently unsigned and Windows may display an unknown-publisher warning. Ubuntu opens the client in your browser. The Android preview opens your host’s HTTPS address in a browser. Voice and video on physical mobile devices are still being tested.
 
