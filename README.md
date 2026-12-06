@@ -44,7 +44,9 @@ Our Helsinki node runs on a Hetzner CPX02 with 1 vCPU and 1 GB of RAM. During a 
 
 ### *Microphone and playback*
 
-Hold **+** and press **M** to mute your mic. Tap **+** to raise playback by five points, or hold **+** and press **−** to lower it. While typing in chat, these keys enter text. Windows game controls are available in **Settings → General → Keyboard shortcuts**.
+<img src="assets/keyboard-shortcuts.png" width="780" alt="Hold + and press M to mute your mic. Tap + to raise volume by five points. Hold + and press − to lower it by five points.">
+
+In chat, these keys type normally. Find Windows shortcuts under **Settings → General → Keyboard shortcuts**.
 
 ## *Downloads*
 
@@ -56,33 +58,21 @@ Hold **+** and press **M** to mute your mic. Tap **+** to raise playback by five
 <br><a href="https://github.com/qeamer/Respond/releases/download/v0.5.23/respond-0.5.23-1-x86_64.pkg.tar.gz"><img src="assets/arch.svg" width="320" alt="Download Arch Linux x86-64 package"></a>
 </p>
 
-**Install on Arch Linux** from your download directory.
+**Join a call.** Choose **Join server**, enter your host’s address, then pick a nickname.
+
+**Windows** runs the desktop app. The installer is unsigned, so Windows may show an unknown-publisher warning.
+
+**Ubuntu and Arch** open Respond in your browser. On Arch, run these commands from your download folder, then open **Respond** from the app menu.
 
 ```sh
+sudo pacman -S --needed curl xdg-utils
 sudo pacman -U ./respond-0.5.23-1-x86_64.pkg.tar.gz
 ```
 
-For desktop use, install `curl` and `xdg-utils`, then open **Respond** from the applications menu. It opens the client in your browser. For headless hosting, the same package installs `/usr/bin/respond-node`. Remote clients connect to your public HTTPS address. You can use your existing domain if its root serves Respond, or a subdomain if you already host a website there.
+**Mobile preview.** On Android, the launcher opens your host’s HTTPS address. On iPhone, open that address in Safari and tap **Share → Add to Home Screen → Add**. Mobile calls are still being tested. [iPhone setup guide](https://support.apple.com/guide/iphone/iphea86e5236/ios)
 
-**iPhone · Safari preview.** Open the HTTPS server address from your host in Safari. Tap **Share → Add to Home Screen**, enable **Open as Web App** if offered, then tap **Add**. Microphone audio, Bluetooth and locked-screen calls still need testing on an iPhone. [Apple setup guide](https://support.apple.com/guide/iphone/iphea86e5236/ios)
+**Hosting your own server?** The Arch package includes `respond-node`. Ubuntu users can use the dedicated server download above. [Server setup guide](HOSTING.md)
 
-[Windows 0.5.23 release and checksum](https://github.com/qeamer/Respond/releases/tag/v0.5.23) · [0.5.0 checksums](https://github.com/qeamer/Respond/releases/download/v0.5.0/SHA256SUMS.txt)　·　[Release notes](https://github.com/qeamer/Respond/releases/tag/v0.5.0) · [Third-party notices](https://github.com/qeamer/Respond/releases/download/v0.5.0/Third-party-notices.txt)
-
-**Join a call.** Choose **Join server**, enter the address from your host and choose a nickname. Windows remembers it on your PC. If another device owns that nickname, you join with a separate guest name and a fresh inbox. The Windows installer is currently unsigned and Windows may display an unknown-publisher warning. Ubuntu opens the client in your browser. The Android preview opens your host’s HTTPS address in a browser. Voice and video on physical mobile devices are still being tested.
-
-<details><summary>Run a dedicated server on Ubuntu</summary>
-
-From the download directory:
-
-```sh
-chmod +x respond-node-0.5.23-linux-amd64
-./respond-node-0.5.23-linux-amd64 -addr 127.0.0.1:8080 -db ./respond.db
-```
-
-To appoint the first owner on a new, empty server, start it privately with `-first-owner` and a private setup password in `RESPOND_SERVER_PASSWORD`. Sign in with your own nickname first. Restart without the flag and change the server password before inviting others. Owners and admins can assign moderators from the connection indicator context menu. Moderators can move guests between channels.
-
-Check `curl -fsS http://127.0.0.1:8080/api/v1/node/health`. For remote users, configure an HTTPS reverse proxy with WebSocket support, a persistent database, a reachable UDP port range for WebRTC media (set `RESPOND_UDP_PORT_RANGE` and allow it through the firewall), a stable secret in `RESPOND_TOKEN_SECRET` and a server password in `RESPOND_SERVER_PASSWORD`. Set `RESPOND_PUBLIC_IP` to the reachable public IP when hosting behind NAT. Use a dedicated service account for continuous hosting. Your server operator manages access and retention. The Helsinki test node is invitation-only.
-
-</details>
+[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.23) · [0.5.0 checksums](https://github.com/qeamer/Respond/releases/download/v0.5.0/SHA256SUMS.txt) · [Third-party notices](https://github.com/qeamer/Respond/releases/download/v0.5.0/Third-party-notices.txt)
 
 [Privacy and server operators](PRIVACY.md) · **Support** · Kent Nygjerdet · [qeamer@gmail.com](mailto:qeamer@gmail.com)
