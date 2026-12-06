@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.20 · Window dragging and screen layout
+
+- Standard keeps the previews next to incoming shares with a narrow gutter. Plus gives your preview more room while prioritizing incoming video. Windows tracks title-bar drags locally without repeated web requests.
+
 ## 0.5.19 · Channel invitations
 
 - Channel invitations now open in Respond. Repeated invitations leave the current dialog in place so you can join or cancel.
