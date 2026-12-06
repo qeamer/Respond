@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.3 · Windows
+
+Show or hide the server password on the refreshed welcome screen. Changing servers hides it again.
+
 ## 0.5.2 · Windows
 
 Join with a nickname and the shared server password if required. A new device using a reserved nickname joins as a separately named guest with its own inbox and permissions.
