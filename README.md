@@ -38,7 +38,9 @@ In a separate paired test on this PC, the Windows release candidate averaged **1
 
 ### *Hosting on 1 GB of RAM*
 
-Our Helsinki node runs on a Hetzner CPX02 with 1 vCPU and 1 GB of RAM. Over 30 seconds, the Respond service averaged **8.6 MB of memory** and **0.014% of one vCPU**. The node reported zero connected users at both ends of the sample. [Server measurement details](benchmarks/README.md#helsinki-dedicated-server)
+Our Helsinki node runs on a Hetzner CPX02 with 1 vCPU and 1 GB of RAM. During a 30-second idle test, the Respond service averaged **8.6 MB of memory** and **0.014% of one vCPU**. [Server measurement details](benchmarks/README.md#helsinki-dedicated-server)
+
+**64-bot stress test.** On a separate test node, 64 simulated users switched channels, sent channel and private messages, pinned notes and exchanged pokes. Across 74 rounds in 5 minutes and 3 seconds, the bots received all **81,792 expected event deliveries**, with zero unexpected deliveries. This run measured messaging and channel activity. Voice and video capacity require separate tests.
 
 ### *Microphone and playback*
 
@@ -51,11 +53,10 @@ Hold **+** and press **M** to mute your mic. Tap **+** to raise playback by five
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.0/respond-test_0.5.0-1_amd64.deb"><img src="assets/ubuntu.svg" width="320" alt="Download Ubuntu amd64 browser client"></a><br>
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.23/respond-node-0.5.23-linux-amd64"><img src="assets/server.svg" width="320" alt="Download dedicated Linux amd64 server"></a>
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.0/Respond-Android-0.5.0.apk"><img src="assets/android.svg" width="320" alt="Download Android preview launcher"></a>
+<br><a href="https://github.com/qeamer/Respond/releases/download/v0.5.23/respond-0.5.23-1-x86_64.pkg.tar.gz"><img src="assets/arch.svg" width="320" alt="Download Arch Linux x86-64 package"></a>
 </p>
 
-**[Download Arch Linux · x86-64](https://github.com/qeamer/Respond/releases/download/v0.5.23/respond-0.5.23-1-x86_64.pkg.tar.gz)**
-
-Install from your download directory:
+**Install on Arch Linux** from your download directory.
 
 ```sh
 sudo pacman -U ./respond-0.5.23-1-x86_64.pkg.tar.gz
