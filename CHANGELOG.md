@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.19 · Channel invitations
+
+- Channel invitations now open in Respond. Repeated invitations leave the current dialog in place so you can join or cancel.
+
 ## 0.5.18 · Channel permissions, updates and media
 
 - Channel creation and removal are admin-only. Members and moderators no longer see channel administration in the context menus.
