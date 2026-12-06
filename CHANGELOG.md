@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.15 · Audio devices and language
+
+- Recognize more headset and sound card microphone inputs, including Sound BlasterX G6. Show Ban only to eligible server roles. Respect the Windows installer language on startup.
+
 ## 0.5.14 · Window and file controls
 
 - Drag the title bar to move the window. Administrators can remove individual shared files with an in-app confirmation. Automatic microphone selection recognizes more headset models.
