@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.6 · Windows
+
+A shorter sign-in greeting in all eight languages.
+
 ## 0.5.5 · Windows
 
 Nicknames use Respond red on a higher-contrast sign-in field.
