@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.4 · Windows
+
+A consistent red accent for the welcome logo and sign-in controls.
+
 ## 0.5.3 · Windows
 
 Show or hide the server password on the refreshed welcome screen. Changing servers hides it again.
