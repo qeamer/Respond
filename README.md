@@ -47,7 +47,7 @@ Hold **+** and press **M** to mute your mic. Tap **+** to raise playback by five
 ## *Downloads*
 
 <p>
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.6/Respond-Setup-0.5.6.exe"><img src="assets/windows.svg" width="320" alt="Download Windows x64 installer"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.7/Respond-Setup-0.5.7.exe"><img src="assets/windows.svg" width="320" alt="Download Windows x64 installer"></a>
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.0/respond-test_0.5.0-1_amd64.deb"><img src="assets/ubuntu.svg" width="320" alt="Download Ubuntu amd64 browser client"></a><br>
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.0/respond-node-0.5.0-linux-amd64"><img src="assets/server.svg" width="320" alt="Download dedicated Linux amd64 server"></a>
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.0/Respond-Android-0.5.0.apk"><img src="assets/android.svg" width="320" alt="Download Android preview launcher"></a>
@@ -55,7 +55,7 @@ Hold **+** and press **M** to mute your mic. Tap **+** to raise playback by five
 
 **iPhone · Safari preview.** Open the HTTPS server address from your host in Safari. Tap **Share → Add to Home Screen**, enable **Open as Web App** if offered, then tap **Add**. Microphone audio, Bluetooth and locked-screen calls still need testing on an iPhone. [Apple setup guide](https://support.apple.com/guide/iphone/iphea86e5236/ios)
 
-[Windows 0.5.6 release and checksum](https://github.com/qeamer/Respond/releases/tag/v0.5.6) · [0.5.0 checksums](https://github.com/qeamer/Respond/releases/download/v0.5.0/SHA256SUMS.txt)　·　[Release notes](https://github.com/qeamer/Respond/releases/tag/v0.5.0) · [Third-party notices](https://github.com/qeamer/Respond/releases/download/v0.5.0/Third-party-notices.txt)
+[Windows 0.5.7 release and checksum](https://github.com/qeamer/Respond/releases/tag/v0.5.7) · [0.5.0 checksums](https://github.com/qeamer/Respond/releases/download/v0.5.0/SHA256SUMS.txt)　·　[Release notes](https://github.com/qeamer/Respond/releases/tag/v0.5.0) · [Third-party notices](https://github.com/qeamer/Respond/releases/download/v0.5.0/Third-party-notices.txt)
 
 **Join a call.** Choose **Join server**, enter the address from your host and choose a nickname. Windows remembers it on your PC. If another device owns that nickname, you join with a separate guest name and a fresh inbox. The Windows installer is currently unsigned and Windows may display an unknown-publisher warning. Ubuntu opens the client in your browser. The Android preview opens your host’s HTTPS address in a browser. Voice and video on physical mobile devices are still being tested.
 
