@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.11 · Server moderation
+
+- Administrators can review persistent account bans and restore access in the admin panel.
+- Each person can send one Pling per hour across the server.
+- The screen-sharing toolbar action now reads Stop sharing while active.
+
 ## 0.5.10
 
 - Click a shared screen to enlarge it within Respond. Incoming shares take priority over your own preview.
