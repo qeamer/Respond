@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.16 · Window sizing and screen preview
+
+- Resize Standard and Plus by dragging a border, or double-click the title bar to maximize. Monitor sharing shows a live local preview and Respond stays visible in Windows screenshots.
+
 ## 0.5.15 · Audio devices and language
 
 - Recognize more headset and sound card microphone inputs, including Sound BlasterX G6. Show Ban only to eligible server roles. Respect the Windows installer language on startup.
