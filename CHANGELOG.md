@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.28 · Camera and screen sharing
+
+Share camera and screen together, open a shared screen in a full-screen popout, and hide the Files panel in Plus. Viewers see the camera tile disappear when the camera turns off.
+
 ## 0.5.21–0.5.27 · Audio, screen sharing and chat
 
 - Open a shared screen in a separate window while keeping chat visible. Compact chat leaves room for messages beneath a pinned note.
