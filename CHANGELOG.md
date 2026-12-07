@@ -1,12 +1,13 @@
 # Changelog
 
-## 0.5.21–0.5.35 · Audio, camera and screen sharing
+## 0.5.21–0.5.36 · Audio, camera and screen sharing
 
 **Camera and screen sharing**
 
 - Mini, Standard and Plus show the centered Respond logo. Keyboard focus has a bright outline on toolbar controls.
 - Updated servers pause chat for one minute when someone sends more than eight messages in five seconds.
 - Share your camera and screen at the same time.
+- Adjust each screen share’s volume independently of voice when the source includes audio. Both clients and the server need 0.5.36 or later.
 - Turn off your camera and its tile disappears for viewers while your screen share continues.
 - Open a shared screen in a separate window and switch that window to full screen.
 
