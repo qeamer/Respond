@@ -1,9 +1,9 @@
 # Changelog
 
-## 0.5.21–0.5.30 · Audio, camera and screen sharing
+## 0.5.21–0.5.32 · Audio, camera and screen sharing
 
 - Share your camera and screen together. Turning off the camera removes its tile for viewers while the screen stays live. Open a share in a separate window and switch it to full screen.
-- Automatic microphone selection works again after restart. Settings show the installed version. Audio settings remember your headset and group duplicate Windows microphone and speaker entries. You can see when someone mutes their microphone or headphones.
+- Respond checks incoming voice after reconnecting and can restore it in the same channel. Automatic microphone selection works again after restart. Settings show the installed version. Audio settings remember your headset and group duplicate Windows microphone and speaker entries. You can see when someone mutes their microphone or headphones.
 - Paste screenshots into chat or private messages, keep messages visible beneath pinned notes, and hide the Files panel in Plus. Joining opens the channel directly. Pokes fade out after seven seconds.
 
 ## 0.5.10–0.5.20 · Calls, windows and moderation
