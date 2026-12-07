@@ -2,15 +2,47 @@
 
 ## 0.5.21–0.5.32 · Audio, camera and screen sharing
 
-- Share your camera and screen together. Turning off the camera removes its tile for viewers while the screen stays live. Open a share in a separate window and switch it to full screen.
-- Respond checks incoming voice after reconnecting and can restore it in the same channel. Automatic microphone selection works again after restart. Settings show the installed version. Audio settings remember your headset and group duplicate Windows microphone and speaker entries. You can see when someone mutes their microphone or headphones.
-- Paste screenshots into chat or private messages, keep messages visible beneath pinned notes, and hide the Files panel in Plus. Joining opens the channel directly. Pokes fade out after seven seconds.
+**Camera and screen sharing**
+
+- Share your camera and screen at the same time.
+- Turn off your camera and its tile disappears for viewers while your screen share continues.
+- Open a shared screen in a separate window and switch that window to full screen.
+
+**Voice and audio devices**
+
+- After a reconnect, Respond checks incoming voice and can restore it in the current channel.
+- Automatic microphone selection works again after restarting Respond.
+- Respond remembers your headset.
+- Windows microphone and speaker lists group duplicate entries for the same device.
+- See when another participant mutes their microphone or headphones.
+
+**Chat and interface**
+
+- Paste screenshots into channel chat or private messages.
+- Chat messages stay visible below a pinned note in compact windows.
+- Hide the Files panel in Plus.
+- Joining a server opens the channel directly.
+- Settings show the installed client version.
+- Pokes fade out after seven seconds.
 
 ## 0.5.10–0.5.20 · Calls, windows and moderation
 
-- Resize Standard and Plus, enlarge a shared screen with a click, and keep your own preview beside incoming video. Choose a webcam and mute your microphone and headphones independently.
-- Respond prefers headset microphones over webcam inputs. Windows remembers the installer language, and the update button can install the next build.
-- Channel invitations open inside Respond. Administrators can manage bans and shared files. Pokes are limited to once per sender per hour.
+**Calls and windows**
+
+- Resize the Standard and Plus windows.
+- Click a shared screen to enlarge it.
+- Keep your own preview beside incoming video.
+- Choose which webcam to share.
+- Mute your microphone and headphones independently.
+- Automatic microphone selection prefers a headset over a webcam.
+
+**Installation and moderation**
+
+- Windows remembers the language selected in the installer.
+- Install the next build with the update button.
+- Channel invitations open inside Respond.
+- Administrators can manage bans and shared files.
+- Each sender can send one poke per hour.
 
 ## Earlier 0.5 updates · Accounts and channels
 
