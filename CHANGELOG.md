@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.24 · Windows
+
+Compact chat keeps messages visible beneath a pinned note. The update and upload icons are easier to see. Respond now requests microphone audio with echo cancellation off.
+
 ## 0.5.23 · Headset recovery and audio status
 
 - A red cross beside a channel nickname indicates muted headphones. The quieter poke fades out at seven seconds. Audio settings show the active microphone. When the active input ends, Respond tries to recover the same microphone after it reconnects.

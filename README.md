@@ -30,7 +30,7 @@ Ro+ development support: Ingvar Sivle.
 
 ### *A small footprint*
 
-The Respond 0.5.23 Windows download is **9.68 MB**. At sign-in, version 0.5.0 averaged **147 MB of RAM** and **0.018% CPU**.
+The Respond 0.5.24 Windows download is **9.75 MB**. At sign-in, version 0.5.0 averaged **147 MB of RAM** and **0.018% CPU**.
 
 In a separate test on the same PC, Respond’s release candidate used **58% less RAM** than TeamSpeak 6 at sign-in. [Windows test results](benchmarks/README.md)
 
@@ -49,7 +49,7 @@ In chat, these keys type normally. Find Windows shortcuts under **Settings → G
 ## *Downloads*
 
 <p>
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.23/Respond-Setup-0.5.23.exe"><img src="assets/windows.svg" width="320" alt="Download Windows x64 installer"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.24/Respond-Setup-0.5.24.exe"><img src="assets/windows.svg" width="320" alt="Download Windows x64 installer"></a>
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.0/respond-test_0.5.0-1_amd64.deb"><img src="assets/ubuntu.svg" width="320" alt="Download Ubuntu amd64 browser client"></a><br>
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.23/respond-node-0.5.23-linux-amd64"><img src="assets/server.svg" width="320" alt="Download dedicated Linux amd64 server"></a>
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.0/Respond-Android-0.5.0.apk"><img src="assets/android.svg" width="320" alt="Download Android preview launcher"></a>
@@ -71,6 +71,6 @@ sudo pacman -U ./respond-0.5.23-2-x86_64.pkg.tar.gz
 
 **Hosting your own server?** The Arch package includes `respond-node`. Ubuntu users can use the dedicated server download above. [Server setup guide](HOSTING.md)
 
-[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.23) · [0.5.0 checksums](https://github.com/qeamer/Respond/releases/download/v0.5.0/SHA256SUMS.txt) · [Third-party notices](https://github.com/qeamer/Respond/releases/download/v0.5.0/Third-party-notices.txt)
+[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.24) · [0.5.0 checksums](https://github.com/qeamer/Respond/releases/download/v0.5.0/SHA256SUMS.txt) · [Third-party notices](https://github.com/qeamer/Respond/releases/download/v0.5.0/Third-party-notices.txt)
 
 [Privacy and server operators](PRIVACY.md) · **Support** · Kent Nygjerdet · [qeamer@gmail.com](mailto:qeamer@gmail.com)
