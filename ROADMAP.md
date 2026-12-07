@@ -4,6 +4,7 @@
 
 | Priority | What we want to prove |
 | --- | --- |
+| Incoming voice after microphone mute | A listener lost incoming voice after using **+M** to mute and unmute their microphone. Switching channels restored the sound. Fix and test with two installed Windows clients: the listener should hear the other person throughout repeated mute cycles in the same channel. |
 | Screen sharing with sound | A viewer reported receiving a shared screen without sound. Reproduce with two installed Windows clients and an updated server. Verify that the viewer hears audio from the shared source and can adjust or mute it while the speaker’s voice stays at the same level. |
 | Group calls that hold up on home connections | Have three installed Windows clients share at once. Resize Standard and Plus, focus each incoming screen and enter fullscreen. Both viewers should keep a stable picture. Repeat after a reconnect and check both mute controls. |
 | Mini during a real match | Repeat the same PUBG scene with Respond closed and in each mode. Publish average FPS, 1% lows, CPU and RAM with the hardware, settings and call conditions. |
