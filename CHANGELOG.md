@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.5.21–0.5.34 · Audio, camera and screen sharing
+## 0.5.21–0.5.35 · Audio, camera and screen sharing
 
 **Camera and screen sharing**
 
@@ -16,7 +16,7 @@
 - Automatic microphone selection works again after restarting Respond.
 - Respond remembers your headset.
 - Windows microphone and speaker lists group duplicate entries for the same device.
-- A red name, glowing dot and side marker show who is speaking.
+- Only the name of the active speaker glows red.
 - See when another participant mutes their microphone or headphones.
 
 **Chat and interface**
