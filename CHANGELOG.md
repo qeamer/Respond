@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.26 · Windows
+
+Open a shared screen in a separate window. Audio settings now show the Ro+ Focused Voice logo and group Windows aliases for the same microphone.
+
 ## 0.5.25 · Windows
 
 Connecting to a server now opens the channel without a release-notes dialog.
