@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.25 · Windows
+
+Connecting to a server now opens the channel without a release-notes dialog.
+
 ## 0.5.24 · Windows
 
 Compact chat keeps messages visible beneath a pinned note. The update and upload icons are easier to see. Respond now requests microphone audio with echo cancellation off.
