@@ -26,6 +26,8 @@ Keep voice controls in a slim bar with Mini. Open Standard for voice channels, w
 
 **Ro+ is the noise-reduction engine inside Respond.** I spent months developing and listening to it, with one question in mind: can you hear the person clearly when the room gets noisy? Ro+ reduces background sound on the speaker’s device before Opus encodes the audio for the call. I listen for the small sounds at the start and end of words, especially *t* and *k*, when tuning how much noise to remove.
 
+Ro+ development support: Ingvar Sivle.
+
 ### *A small footprint*
 
 The Respond 0.5.23 Windows download is **9.68 MB**. At sign-in, version 0.5.0 averaged **147 MB of RAM** and **0.018% CPU**.
