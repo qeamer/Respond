@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-10 · Unreleased
+
+- Watch a shared screen inside Respond or in fullscreen. Drag your own camera or another participant’s camera over the share, or move a focused camera with the arrow keys. One control hides or restores all camera overlays.
+- Collapse the participant list and the names beside channels. Chat shows who connects or disconnects, arrivals in your current channel, and who moved you.
+- Default rooms are now Room.1 through Room.4. Custom room names are preserved. Pinned messages show their author. The title bar, settings text and Plus window width have been updated.
+- Camera dragging now updates the overlay position at most once per animation frame. A local Edge test with a simulated 1080p share and two camera overlays recorded zero layout recalculations during dragging.
+
+
 ## 0.5.21–0.5.36 · Audio, camera and screen sharing
 
 **Camera and screen sharing**
