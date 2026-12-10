@@ -48,9 +48,9 @@ In chat, these keys type normally. Find Windows shortcuts under **Settings → G
 ## *Downloads*
 
 <p>
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.37/Respond-Setup-0.5.37.exe"><img src="assets/windows.svg" width="320" alt="Download Windows x64 installer"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.37/Respond-Setup-0.5.37.exe?revision=62b74a7"><img src="assets/windows.svg" width="320" alt="Download Windows x64 installer"></a>
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.0/respond-test_0.5.0-1_amd64.deb"><img src="assets/ubuntu.svg" width="320" alt="Download Ubuntu amd64 browser client"></a><br>
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.37/respond-node-0.5.37-linux-amd64"><img src="assets/server.svg" width="320" alt="Download dedicated Linux amd64 server"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.37/respond-node-0.5.37-linux-amd64?revision=62b74a7"><img src="assets/server.svg" width="320" alt="Download dedicated Linux amd64 server"></a>
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.0/Respond-Android-0.5.0.apk"><img src="assets/android.svg" width="320" alt="Download Android preview launcher"></a>
 <br><a href="https://github.com/qeamer/Respond/releases/download/v0.5.23/respond-0.5.23-2-x86_64.pkg.tar.gz"><img src="assets/arch.svg" width="320" alt="Download Arch Linux x86-64 package"></a>
 </p>
