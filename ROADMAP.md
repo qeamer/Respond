@@ -13,6 +13,7 @@
 
 ## After that
 
+- **Center the Respond logo in Plus mode.** In 0.5.39 the title-bar logo sits left of the window midpoint. Check that it stays horizontally centered across the full window when switching to Plus and when resizing it.
 - **Audio that recovers when a device changes.** Validate headset recovery in a live two-PC call with a physical Logitech G Pro and a webcam attached. Check mute at the receiver during USB disconnect, reconnect and Windows sleep/wake.
 - **A smoother install and update.** Work toward Windows publisher signing. Test a clean install, an interrupted update and uninstall. After an update, the same user should return to the same server.
 - **Check the deployed node after each release.** Compare the public release version and recovery capability with the expected values. Test upgrading a copy of an existing database and restoring a backup before rolling out a migration.
