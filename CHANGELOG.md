@@ -1,21 +1,15 @@
 # Changelog
 
-## 0.5.38 · 2026-12-10
+## Respond 0.5
 
-- Windows users on 0.5.37 can now receive the simplified saved-server sign-in via the built-in updater. Verified the public update manifest, version comparison and installer download using the client updater.
+| Version | Changes |
+| --- | --- |
+| **0.5.39** · 10 December 2026 | Centered the glowing speech bubble above Respond+ at sign-in. Save a single-use nickname recovery code to disk from the desktop app. After reinstalling, use the code and the current server password to restore the same account. Requires the updated node. |
+| **0.5.38** · 10 December 2026 | Delivered the refreshed sign-in screen through the Windows updater to clients running 0.5.37. |
+| **0.5.37** · 10 December 2026 | Fixed-size sign-in window with a compact saved-server menu. Open links from pinned posts and replies, see pinned authors and return keyboard focus with Back. Chat shows connections, arrivals in your channel and who moved you. Default rooms use Room.1–Room.4. |
+| **0.5.37** · Sharing and layout | View shares in-app or fullscreen, drag camera overlays with the mouse or move them with arrow keys, hide overlays and collapse participants. Refined the title bar, settings text and Plus width. Camera dragging updates once per animation frame. |
 
-## 0.5.37 · 2026-12-10
-
-- Refreshed Windows installer and Linux node packages. Windows sign-in now has a fixed 360 × 610 layout and a single server menu with a remove (×) control beside each saved entry. Open links from pinned posts and replies, and use Back to return keyboard focus to the selected post.
-- Already using 0.5.37 on Windows? Run the [refreshed installer](https://github.com/qeamer/Respond/releases/download/v0.5.37/Respond-Setup-0.5.37.exe?revision=edb57f1578) to get this revision. Earlier versions can use the built-in updater.
-
-- Watch a shared screen inside Respond or in fullscreen. Drag your own camera or another participant’s camera over the share, or move a focused camera with the arrow keys. One control hides or restores all camera overlays.
-- Collapse the participant list and the names beside channels. Chat shows who connects or disconnects, arrivals in your current channel, and who moved you.
-- Default rooms are now Room.1 through Room.4. Custom room names are preserved. Pinned messages show their author. The title bar, settings text and Plus window width have been updated.
-- Camera dragging now updates the overlay position at most once per animation frame. A local Edge test with a simulated 1080p share and two camera overlays recorded zero layout recalculations during dragging.
-
-
-## 0.5.21–0.5.36 · Audio, camera and screen sharing
+### 0.5.21–0.5.36 · Audio, camera and screen sharing
 
 **Camera and screen sharing**
 
@@ -44,7 +38,7 @@
 - Settings show the installed client version.
 - Pokes fade out after seven seconds.
 
-## 0.5.10–0.5.20 · Calls, windows and moderation
+### 0.5.10–0.5.20 · Calls, windows and moderation
 
 **Calls and windows**
 
@@ -63,11 +57,11 @@
 - Administrators can manage bans and shared files.
 - Each sender can send one poke per hour.
 
-## Earlier 0.5 updates · Accounts and channels
+### Earlier 0.5 updates · Accounts and channels
 
 Respond remembers your nickname on a trusted PC. Channel headings follow the selected channel, and administrators can assign or revoke moderator access.
 
-## Respond 0.5 · 5 December 2026
+### Respond 0.5 · 5 December 2026
 
 First public release. Choose Mini for a slim gaming overlay-style voice bar, Standard for channels and chat, or Plus for shared screens, video and polls.
 
