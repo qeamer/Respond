@@ -15,13 +15,14 @@
 
 - **Audio that recovers when a device changes.** Validate headset recovery in a live two-PC call with a physical Logitech G Pro and a webcam attached. Check mute at the receiver during USB disconnect, reconnect and Windows sleep/wake.
 - **A smoother install and update.** Work toward Windows publisher signing. Test a clean install, an interrupted update and uninstall. After an update, the same user should return to the same server.
+- **Check the deployed node after each release.** Compare the public release version and recovery capability with the expected values. Test upgrading a copy of an existing database and restoring a backup before rolling out a migration.
 - **Self-hosting on Ubuntu Server.** Test the instructions on a fresh machine without a GUI, from first launch through upgrade and backup restoration. Publish idle and active-call CPU and RAM figures with participant counts.
 - **Calls away from Windows.** Test microphone selection, camera and reconnects on Ubuntu desktop and physical Android phones. Evaluate iPhone support with real calls, including what happens when the screen locks.
 
 ## Longer-term ideas
 
 - **Plus meeting follow-up.** Turn a poll result into a recorded decision, assign a follow-up task and find both in the channel a week later.
-- **Opt-in call diagnostics.** Let a tester preview and export device and connection details when reporting a problem. Keep voice, messages and credentials out of the report.
+- **Opt-in call diagnostics.** Use WebRTC getStats() to show received audio packets, packet loss and jitter across mute and reconnect events. Let the tester preview the report and choose whether to export it. Keep voice, messages and credentials out of the report.
 - **Scoped automation for server owners.** Explore an opt-in MCP integration, starting with read-only server status. Give owners control over access and revocation.
 
 Priorities may change with testing. See the [changelog](CHANGELOG.md) for shipped features.

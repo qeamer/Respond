@@ -4,7 +4,7 @@
 
 | Version | Changes |
 | --- | --- |
-| **0.5.39** · 10 December 2026 | Centered the glowing speech bubble above Respond+ at sign-in. Save a single-use nickname recovery code to disk from the desktop app. After reinstalling, use the code and the current server password to restore the same account. Requires the updated node. |
+| **0.5.39** · 10 December 2026 | Centered the glowing speech bubble above Respond+ at sign-in. Save a single-use nickname recovery code to disk from the desktop app. After reinstalling, use the code and the current server password to restore the same account. Requires the updated node. Recovery and saving the text file passed tests with a temporary account and local files. |
 | **0.5.38** · 10 December 2026 | Delivered the refreshed sign-in screen through the Windows updater to clients running 0.5.37. |
 | **0.5.37** · 10 December 2026 | Fixed-size sign-in window with a compact saved-server menu. Open links from pinned posts and replies, see pinned authors and return keyboard focus with Back. Chat shows connections, arrivals in your channel and who moved you. Default rooms use Room.1–Room.4. |
 | **0.5.37** · Sharing and layout | View shares in-app or fullscreen, drag camera overlays with the mouse or move them with arrow keys, hide overlays and collapse participants. Refined the title bar, settings text and Plus width. Camera dragging updates once per animation frame. |

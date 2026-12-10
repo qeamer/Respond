@@ -57,6 +57,8 @@ In chat, these keys type normally. Find Windows shortcuts under **Settings → G
 
 **Join a call.** Choose **Join server**, enter your host’s address, then pick a nickname.
 
+**Before reinstalling Windows Respond**, connect to your server with your current nickname and open Settings. Choose **Create recovery code**, then save the text file somewhere you will keep after reinstalling. Check that the saved file contains your server, nickname and code. Use your original nickname, the current server password and the saved code to sign in again. The recovery button requires a node that supports nickname recovery (0.5.39 or later).
+
 **Windows** runs the desktop app. The installer is unsigned, so Windows may show an unknown-publisher warning.
 
 **Ubuntu and Arch** open Respond in your browser. On Arch, run these commands from your download folder, then open **Respond** from the app menu.
