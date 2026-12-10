@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.38 · 2026-12-10
+
+- Windows users on 0.5.37 can now receive the simplified saved-server sign-in via the built-in updater. Verified the public update manifest, version comparison and installer download using the client updater.
+
 ## 0.5.37 · 2026-12-10
 
 - Refreshed Windows installer and Linux node packages. Windows sign-in now has a fixed 360 × 610 layout and a single server menu with a remove (×) control beside each saved entry. Open links from pinned posts and replies, and use Back to return keyboard focus to the selected post.
