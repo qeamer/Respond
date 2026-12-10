@@ -9,7 +9,7 @@ Keep voice controls in a slim bar with Mini. Open Standard for voice channels, w
 <table>
 <tr>
 <td valign="top"><strong>Sign in</strong><br>
-<a href="assets/login.png"><img src="assets/login.png" width="216" alt="Compact sign-in window with a saved server"></a></td>
+<a href="assets/login.png"><img src="assets/login.png" width="216" alt="Returning to a saved server"></a><br><a href="assets/server-menu.png">Open server menu preview</a></td>
 <td valign="top"><strong>Standard</strong><br>
 <a href="assets/standard.png"><img src="assets/standard.png" width="210" alt="Open the full Standard window with voice channels and chat"></a></td>
 <td valign="top"><strong>Mini</strong><br>Lightweight voice for gaming<br>
@@ -29,7 +29,7 @@ Ro+ development support: Ingvar Sivle.
 
 ### *A small footprint*
 
-The Respond 0.5.37 Windows download is **9.80 MB**. At sign-in, version 0.5.0 averaged **147 MB of RAM** and **0.018% CPU**.
+The Respond 0.5.37 Windows download is **9.81 MB**. At sign-in, version 0.5.0 averaged **147 MB of RAM** and **0.018% CPU**.
 
 In a separate test on the same PC, Respond’s release candidate used **58% less RAM** than TeamSpeak 6 at sign-in. [Windows test results](benchmarks/README.md)
 
@@ -48,9 +48,9 @@ In chat, these keys type normally. Find Windows shortcuts under **Settings → G
 ## *Downloads*
 
 <p>
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.37/Respond-Setup-0.5.37.exe?revision=62b74a7"><img src="assets/windows.svg" width="320" alt="Download Windows x64 installer"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.37/Respond-Setup-0.5.37.exe?revision=edb57f1578"><img src="assets/windows.svg" width="320" alt="Download Windows x64 installer"></a>
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.0/respond-test_0.5.0-1_amd64.deb"><img src="assets/ubuntu.svg" width="320" alt="Download Ubuntu amd64 browser client"></a><br>
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.37/respond-node-0.5.37-linux-amd64?revision=62b74a7"><img src="assets/server.svg" width="320" alt="Download dedicated Linux amd64 server"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.37/respond-node-0.5.37-linux-amd64?revision=edb57f1578"><img src="assets/server.svg" width="320" alt="Download dedicated Linux amd64 server"></a>
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.0/Respond-Android-0.5.0.apk"><img src="assets/android.svg" width="320" alt="Download Android preview launcher"></a>
 <br><a href="https://github.com/qeamer/Respond/releases/download/v0.5.23/respond-0.5.23-2-x86_64.pkg.tar.gz"><img src="assets/arch.svg" width="320" alt="Download Arch Linux x86-64 package"></a>
 </p>
