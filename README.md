@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/respond-hero.png">
-  <img src="assets/respond-hero-light.png" alt="Respond+. Zero bloat, Pure voice. VoIP for gaming and business. Mini, Standard and Plus." width="100%">
-</picture>
+# Respond+
 
 Keep voice controls in a slim bar with Mini. Open Standard for voice channels, webcam, chat and screen sharing. Plus adds meeting tools for tasks, polls and decisions.
 
@@ -11,12 +8,14 @@ Keep voice controls in a slim bar with Mini. Open Standard for voice channels, w
 
 <table>
 <tr>
+<td valign="top"><strong>Sign in</strong><br>
+<a href="assets/login.png"><img src="assets/login.png" width="216" alt="Compact sign-in window with a saved server"></a></td>
 <td valign="top"><strong>Standard</strong><br>
 <a href="assets/standard.png"><img src="assets/standard.png" width="210" alt="Open the full Standard window with voice channels and chat"></a></td>
 <td valign="top"><strong>Mini</strong><br>Lightweight voice for gaming<br>
-<a href="assets/mini-3x.png"><img src="assets/mini-3x.png" width="238" alt="Open the compact Game.1 voice strip"></a>
+<a href="assets/mini-3x.png"><img src="assets/mini-3x.png" width="238" alt="Open the Mini voice controls"></a>
 <br><br><strong>Plus</strong><br>
-<a href="assets/plus.png"><img src="assets/plus.png" width="574" alt="Open the full Plus window with the team poll"></a></td>
+<a href="assets/plus.png"><img src="assets/plus.png" width="420" alt="Open the full Plus window with the team poll"></a></td>
 </tr>
 </table>
 

@@ -2,6 +2,9 @@
 
 ## 0.5.37 · 2026-12-10
 
+- Refreshed Windows installer and Linux node packages. Windows sign-in now has a fixed 360 × 610 layout and a compact Remove from list action. Open links from pinned posts and replies, and use Back to return keyboard focus to the selected post.
+- Already using 0.5.37 on Windows? Run the [refreshed installer](https://github.com/qeamer/Respond/releases/download/v0.5.37/Respond-Setup-0.5.37.exe) to get this revision. Earlier versions can use the built-in updater.
+
 - Watch a shared screen inside Respond or in fullscreen. Drag your own camera or another participant’s camera over the share, or move a focused camera with the arrow keys. One control hides or restores all camera overlays.
 - Collapse the participant list and the names beside channels. Chat shows who connects or disconnects, arrivals in your current channel, and who moved you.
 - Default rooms are now Room.1 through Room.4. Custom room names are preserved. Pinned messages show their author. The title bar, settings text and Plus window width have been updated.
