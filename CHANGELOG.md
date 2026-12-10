@@ -1,6 +1,6 @@
 # Changelog
 
-## 2026-12-10 · Unreleased
+## 0.5.37 · 2026-12-10
 
 - Watch a shared screen inside Respond or in fullscreen. Drag your own camera or another participant’s camera over the share, or move a focused camera with the arrow keys. One control hides or restores all camera overlays.
 - Collapse the participant list and the names beside channels. Chat shows who connects or disconnects, arrivals in your current channel, and who moved you.
