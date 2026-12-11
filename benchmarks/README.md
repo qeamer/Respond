@@ -72,7 +72,7 @@ Static 12 px and 14 px text was clear in the received crops at all three resolut
 
 In six separate local calls using recorded speech, the mean receive buffer was **37.32–37.36 ms**. Changing the WebRTC buffer hint or requesting a shorter audio output buffer produced no practical reduction. No packets were lost and no audio samples required concealment in those runs. The largest difference in level at the tested word onsets was 0.15 dB compared with the baseline.
 
-These idle results cover one PC and its local audio path. The next comparison measures game load and the network route separately. [Voice test plan](../ROADMAP.md#voice-latency-and-network-ping)
+These idle results cover one PC and its local audio path. The next comparison measures game load and the network route separately. [Upcoming voice test](../ROADMAP.md#next-up)
 
 ### Network ping to the server-node
 
