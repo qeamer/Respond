@@ -36,4 +36,4 @@ Channel chat shows who connects, who arrives in your channel and who moved you. 
 
 **0.5.0–0.5.9 · 5–6 December.** The first builds had Mini, Standard and Plus, with voice, channels, chat and polls. Ro+ filtered the mic before Opus encoding, and each nickname had its own credentials. Downloads included Windows, a dedicated Linux node and an Android launcher preview. The browser client also ran on Ubuntu.
 
-[Browse all releases, installers and checksums](https://github.com/qeamer/Respond/releases)
+[Current and previous downloads](README.md#downloads)

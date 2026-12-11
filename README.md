@@ -52,28 +52,19 @@ With an analogue headset plugged into a USB sound card, Respond sees the input n
 
 In chat, these keys type normally. Find Windows shortcuts under **Settings → General → Keyboard shortcuts**.
 
-## *Downloads*
+## Downloads
 
-<p>
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.43/Respond-Setup-0.5.43.exe"><img src="assets/windows.svg" width="320" alt="Download Windows x64 installer"></a>
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.0/respond-test_0.5.0-1_amd64.deb"><img src="assets/ubuntu.svg" width="320" alt="Download Ubuntu amd64 browser client"></a><br>
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.43/respond-node-0.5.43-linux-amd64"><img src="assets/server.svg" width="320" alt="Download dedicated Linux amd64 server"></a>
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.0/Respond-Android-0.5.0.apk"><img src="assets/android.svg" width="320" alt="Download Android preview launcher"></a>
-<br><a href="https://github.com/qeamer/Respond/releases/download/v0.5.23/respond-0.5.23-2-x86_64.pkg.tar.gz"><img src="assets/arch.svg" width="320" alt="Download Arch Linux x86-64 package"></a>
-</p>
+**Current · 0.5.43**
 
-**Windows** runs the desktop app. The installer is unsigned, so Windows may show an unknown-publisher warning.
+[Windows installer](https://github.com/qeamer/Respond/releases/download/v0.5.43/Respond-Setup-0.5.43.exe) · [Linux server-node](https://github.com/qeamer/Respond/releases/download/v0.5.43/respond-node-0.5.43-linux-amd64)
 
-**Ubuntu and Arch** open Respond in your browser. On Arch, run these commands from your download folder, then open **Respond** from the app menu.
+**Previous · 0.5.42**
 
-```sh
-sudo pacman -S --needed curl xdg-utils
-sudo pacman -U ./respond-0.5.23-2-x86_64.pkg.tar.gz
-```
+[Windows installer](https://github.com/qeamer/Respond/releases/download/v0.5.42/Respond-Setup-0.5.42.exe) · [Linux server-node](https://github.com/qeamer/Respond/releases/download/v0.5.42/respond-node-0.5.42-linux-amd64)
 
-**Mobile preview.** On Android, the launcher opens your host’s HTTPS address. On iPhone, open that address in Safari and tap **Share → Add to Home Screen → Add**. Mobile calls are still being tested. [iPhone setup guide](https://support.apple.com/guide/iphone/iphea86e5236/ios)
+The Windows installer is unsigned, so Windows may show an unknown-publisher warning. To host your own node, follow the [server setup guide](HOSTING.md).
 
-**Hosting your own server?** The Arch package includes `respond-node`. Ubuntu users can use the dedicated server download above. [Server setup guide](HOSTING.md)
+On Linux or Android, open your server’s HTTPS address in a browser. On iPhone, open it in Safari and tap **Share → Add to Home Screen → Add**. Mobile calls are still being tested.
 
 ## Keep your nickname
 
@@ -85,6 +76,6 @@ Your nickname belongs to an account on the server-node you joined. Each server-n
 
 Keep the recovery file private. A shared server password only admits you to the server. Access to a reserved nickname requires a trusted device, a valid recovery code or a link code from a signed-in browser. Email recovery is unavailable. You regain your account, role and access to retained channel messages. Encrypted private-message history stays on the device where it was stored.
 
-[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.43) · [0.5.0 checksums](https://github.com/qeamer/Respond/releases/download/v0.5.0/SHA256SUMS.txt) · [Third-party notices](https://github.com/qeamer/Respond/releases/download/v0.5.0/Third-party-notices.txt)
+[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.43) · [Third-party notices](https://github.com/qeamer/Respond/releases/download/v0.5.0/Third-party-notices.txt)
 
 [Privacy and server operators](PRIVACY.md) · **Support** · Kent Nygjerdet · [qeamer@gmail.com](mailto:qeamer@gmail.com)
