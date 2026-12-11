@@ -7,22 +7,19 @@ Keep voice controls in a slim bar with Mini. Open Standard for voice channels, w
 
 **[Download Respond](#downloads)**　·　[Changelog](CHANGELOG.md)　·　[Roadmap](ROADMAP.md)
 
-### *Inside Respond*
+## Inside Respond
 
-<table>
-<tr>
-<td valign="top"><strong>Sign in</strong><br>
-<a href="assets/login.png"><img src="assets/login.png" width="216" alt="Returning to a saved server"></a><br><a href="assets/server-menu.png">Open server menu preview</a></td>
-<td valign="top"><strong>Standard</strong><br>
-<a href="assets/standard.png"><img src="assets/standard.png" width="210" alt="Open the full Standard window with voice channels and chat"></a></td>
-<td valign="top"><strong>Mini</strong><br>Lightweight voice for gaming<br>
-<a href="assets/mini-3x.png"><img src="assets/mini-3x.png" width="238" alt="Open the Mini voice controls"></a>
-<br><br><strong>Plus</strong><br>
-<a href="assets/plus.png"><img src="assets/plus.png" width="420" alt="Open the full Plus window with the team poll"></a></td>
-</tr>
-</table>
+**Mini**<br>
+<a href="assets/mini-3x.png"><img src="assets/mini-3x.png" width="400" alt="Mini voice bar with the Expand button"></a>
 
+| Sign in | Standard |
+| --- | --- |
+| [![Saved server sign-in](assets/login.png)](assets/login.png) | [![Voice channels and chat](assets/standard.png)](assets/standard.png) |
 
+[Open the saved-server menu](assets/server-menu.png)
+
+**Plus**<br>
+[![Plus with the channel list, chat and meeting poll](assets/plus.png)](assets/plus.png)
 
 <img src="assets/focused-voice.png" width="240" alt="Ro+ · Focused Voice">
 
@@ -30,20 +27,17 @@ Keep voice controls in a slim bar with Mini. Open Standard for voice channels, w
 
 Ro+ development support: Ingvar Sivle.
 
-### *A small footprint*
-
+### A small footprint
 The Respond 0.5.43 Windows download is **9.85 MB**. At sign-in, version 0.5.0 averaged **147 MB of RAM** and **0.018% CPU**.
 
 In a separate test on the same PC, Respond’s release candidate used **58% less RAM** than TeamSpeak 6 at sign-in. [Windows test results](benchmarks/README.md)
 
-### *Hosting on 1 GB of RAM*
-
+### Hosting on 1 GB of RAM
 Our test server-node has **1 GB of RAM**. When idle, the Respond service averaged **8.6 MB of RAM** and **0.014% of one vCPU**. [Server-node measurements](benchmarks/README.md#dedicated-server-node)
 
 In a separate five-minute test, **64 bots** switched channels and sent messages. All **81,792 expected updates** reached their recipients.
 
-### *Microphone and playback*
-
+### Microphone and playback
 Respond uses your saved microphone first. In **Automatic** mode it prefers recognized headsets such as SteelSeries Arctis and HyperX Cloud, then other headset-labelled inputs, then microphone inputs on recognized audio interfaces such as Sound Blaster and Focusrite Scarlett. If it finds no preferred input, it follows the Windows default. You can choose the microphone yourself under **Settings → Audio**.
 
 With an analogue headset plugged into a USB sound card, Respond sees the input name the driver reports. For example, a headset on a Sound BlasterX G6 can appear as **External Mic (Sound BlasterX G6)**. Windows manages the audio driver.
