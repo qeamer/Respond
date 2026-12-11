@@ -2,16 +2,15 @@
 
 ## Next up
 
-- **Voice in Mini.** Switch between Standard and Mini while talking. Can the other person hear a click or a missing word? Try muting and unmuting the mic with **+M** too.
-- **Screen sharing.** Have three people on different home networks talk and share their screens for ten minutes. Check that small text stays readable and that turning down a share leaves voices alone.
-- **Nickname recovery.** Try getting your nickname back after a reinstall and when moving to another PC. Check that your role and chat history come back too.
-- **Voice delay.** See how long it takes for someone to hear you during a game, and whether changing home connections makes a noticeable difference.
+- Keep voices clear when you switch to Mini or mute your mic. Bring down the delay in calls while gaming.
+- Make small text easier to read when several people share their screens. Let everyone adjust a shared screen’s sound without drowning out the conversation.
+- Make it easier to keep your nickname, role and chat history when you reinstall Respond or move to another PC.
 
 ## After that
 
-- Measure what Mini saves in FPS during the same game scene.
-- Listen for keyboard clicks during speech and room echo on desk mics. Check that Ro+ keeps quiet word endings clear.
-- Try a full call on iPhone, Android and Linux. On phones, check push-to-talk and what happens when the screen locks.
-- Make Windows updates easier to recover if a download stops, and check that a server-node backup works on a fresh install.
+- Give games more room to run by cutting Mini’s background CPU and GPU use.
+- Soften keyboard clicks and room echo while keeping quiet word endings clear.
+- Make calls more reliable on Linux, iPhone and Android, especially when a phone locks or you use push-to-talk.
+- Make interrupted Windows updates easier to resume and server backups easier to restore.
 
-[What’s shipped](CHANGELOG.md) · [Test results](benchmarks/README.md)
+[Changelog](CHANGELOG.md) · [Benchmarks and planned tests](benchmarks/README.md)

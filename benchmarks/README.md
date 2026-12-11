@@ -45,7 +45,7 @@ The Respond systemd service averaged 8.55 MB of cgroup memory (8.65 MB peak) acr
 
 Each client received measurable decoded audio from both peers. All six incoming video streams decoded 911 frames apiece across the screen-sharing measurement window, about 15 fps. In a separate 25-second sample during that phase, the VM averaged 19.2% CPU and its interface averaged 7.98 Mbit/s inbound and 15.49 Mbit/s outbound. The Respond service recorded no restart during the run.
 
-Process CPU and resident memory were sampled once per second. Packet and frame counts are differences between receiver WebRTC statistics taken before and after each phase. The 720p figure describes the generated source. Receiver pixel dimensions, text readability, 1440p and 4K were not measured. Delivery across three independent residential connections remains [on the roadmap](../ROADMAP.md#next-up).
+Process CPU and resident memory were sampled once per second. Packet and frame counts are differences between receiver WebRTC statistics taken before and after each phase. The 720p figure describes the generated source. Receiver pixel dimensions, text readability, 1440p and 4K were not measured. The [planned group call](#planned-tests) covers three separate home connections.
 
 
 ### Source screen sharing
@@ -58,7 +58,7 @@ Process CPU and resident memory were sampled once per second. Packet and frame c
 | 1440p | 2560 × 1440 | 18.08 | 29.9 | 2.51 | 0 |
 | 4K | 3840 × 2160 | 18.12 | 18.9 | 1.44 | 0 |
 
-Static 12 px and 14 px text was clear in the received crops at all three resolutions. The 10 px line remained readable with slightly softer edges. All three streams kept their source resolution. Only the first two sustained the 30 fps target within rounding to a whole frame. The [three-home test](../ROADMAP.md#next-up) will measure sustained motion, reconnects and concurrent streams.
+Static 12 px and 14 px text was clear in the received crops at all three resolutions. The 10 px line remained readable with slightly softer edges. All three streams kept their source resolution. Only the first two sustained the 30 fps target within rounding to a whole frame. The [three-home test](#planned-tests) will measure sustained motion, reconnects and concurrent streams.
 
 ## Microphone to headset
 
@@ -72,8 +72,17 @@ Static 12 px and 14 px text was clear in the received crops at all three resolut
 
 In six separate local calls using recorded speech, the mean receive buffer was **37.32–37.36 ms**. Changing the WebRTC buffer hint or requesting a shorter audio output buffer produced no practical reduction. No packets were lost and no audio samples required concealment in those runs. The largest difference in level at the tested word onsets was 0.15 dB compared with the baseline.
 
-These idle results cover one PC and its local audio path. The next comparison measures game load and the network route separately. [Upcoming voice test](../ROADMAP.md#next-up)
+These idle results cover one PC and its local audio path. The next comparison measures game load and the network route separately. [Upcoming voice test](#planned-tests)
 
 ### Network ping to the server-node
 
 11 December 2026 · A Windows PC sent two short sets of ICMP probes to the production server-node. In the first set, 11 of 12 probes returned, with a median of 19 ms. In the repeat, all 30 returned, with a median of **19 ms**, a 95th percentile of **20 ms** and a maximum of **25 ms**. These figures describe one connection at one point in time. A call on three home networks will measure its actual WebRTC routes and media packet loss separately.
+
+## Planned tests
+
+- **Voice and mode changes.** On two Windows clients, have one person speak while switching between Standard and Mini. Ask the listener to note any click or missing word. Then have the listener mute and unmute their own mic with **+M** while the other person keeps talking.
+- **Group screen sharing.** Have three people on different home networks share for ten minutes. Read small text, watch motion, reconnect one client and adjust each share’s volume while someone speaks.
+- **Gaming.** Repeat the same scene with Respond closed, then in Mini, Standard and Plus. Record FPS, CPU and GPU use. Repeat the microphone-to-headset delay measurement under load and compare calls across home connections.
+- **Ro+ audio.** Compare the same speech with Ro+ on and off. Listen for typing during speech, room echo on a desk mic and quiet word endings.
+- **Other platforms.** Make a call on Linux, iPhone and Android. On each phone, try push-to-talk and lock the screen during the call.
+- **Recovery.** Reinstall Respond on Windows, then try a move to another PC. Use the saved recovery file and check the nickname, role and chat history. Separately, interrupt an update download and restore a server-node backup on a fresh install.
