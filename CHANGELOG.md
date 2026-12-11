@@ -4,11 +4,13 @@
 
 [Download the latest release](https://github.com/qeamer/Respond/releases/latest) · [Benchmarks](benchmarks/README.md) · [Roadmap](ROADMAP.md)
 
-### 0.5.37–0.5.42 · Screen sharing, sign-in and chat
+### 0.5.37–0.5.43 · Screen sharing, sign-in and chat
 
-**10–11 December 2026** · Current release **0.5.42**
+**10–12 December 2026** · Current release **0.5.43**
 
-**New in 0.5.42.** Windows reminds you to save your nickname recovery file and can recover even if the old device key is unreadable. Call diagnostics follow the active audio route when participants join or leave. Audio settings use clearer device names and red meters. Recognized built-in laptop microphone arrays start at 30% voice activation sensitivity, with manual sensitivity saved per microphone.
+**0.5.43.** Settings now load the first time you open them. In Mini, Respond clears the hidden channel and member lists and pauses call diagnostics until you expand the window. A two-person listening test during mode changes is still pending.
+
+**0.5.42.** Windows reminds you to save your nickname recovery file and can recover even if the old device key is unreadable. Call diagnostics follow the active audio route when participants join or leave. Audio settings use clearer device names and red meters. Recognized built-in laptop microphone arrays start at 30% voice activation sensitivity, with manual sensitivity saved per microphone.
 
 **Windows release test.** An installed 0.5.41 client updated automatically and relaunched as 0.5.42. After uninstalling and clearing its profile, the newly installed app restored the same nickname and role from the saved recovery file.
 
