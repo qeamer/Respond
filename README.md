@@ -1,4 +1,7 @@
-# Respond+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/respond-hero.png">
+  <img src="assets/respond-hero-light.png" alt="Respond+ voice chat for gaming and meetings, in Mini, Standard and Plus modes.">
+</picture>
 
 Keep voice controls in a slim bar with Mini. Open Standard for voice channels, webcam, chat and screen sharing. Plus adds meeting tools for tasks, polls and decisions.
 

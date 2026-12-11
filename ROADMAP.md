@@ -8,17 +8,23 @@
 | Screen sharing with sound | A viewer reported receiving a shared screen without sound. Reproduce with two installed Windows clients and an updated server. Verify that the viewer hears audio from the shared source and can adjust or mute it while the speaker’s voice stays at the same level. |
 | Group calls that hold up on home connections | Have three installed Windows clients share at once. Resize Standard and Plus, focus each incoming screen and enter fullscreen. Both viewers should keep a stable picture. Repeat after a reconnect and check both mute controls. |
 | Mini during a real match | Repeat the same PUBG scene with Respond closed and in each mode. Publish average FPS, 1% lows, CPU and RAM with the hardware, settings and call conditions. |
-| A nickname that follows you | Make the move from browser to desktop easy. A tester should be able to approve the new client from the old one, keep their role and messages, and reconnect after a restart. A shared server password alone must never grant access to an existing identity. |
+| Same PC after restart | With Remember me enabled, sign in, quit the Windows app completely and reopen it on the same server. Rejoin with the original nickname and user ID, including on a compatible node without recovery codes. Check this in the packaged Windows client. |
+| Fresh installation with a saved code | Save the recovery file from the desktop app, then restore into a clean profile using the same nickname, the saved code and the current server password. Verify the same role and previously visible messages after restart. The server-side identity and history regression passes. The packaged Windows file-to-sign-in flow still needs a full run. |
+| Browser-to-desktop approval | Approve the desktop client from an existing browser session and confirm it keeps the same account. Verify that the server password alone cannot claim a reserved nickname. |
 | Ro+ speech quality | Compare the same recordings with the filter on and off. Listen for background noise during speech, keyboard clicks and sniffing, and check that quiet word endings and consonants survive. Measure added latency alongside the listening results. |
 
 ## After that
 
-- **Center the Respond logo in Plus mode.** In 0.5.39 the title-bar logo sits left of the window midpoint. Check that it stays horizontally centered across the full window when switching to Plus and when resizing it.
 - **Audio that recovers when a device changes.** Validate headset recovery in a live two-PC call with a physical Logitech G Pro and a webcam attached. Check mute at the receiver during USB disconnect, reconnect and Windows sleep/wake.
 - **A smoother install and update.** Work toward Windows publisher signing. Test a clean install, an interrupted update and uninstall. After an update, the same user should return to the same server.
 - **Check the deployed node after each release.** Compare the public release version and recovery capability with the expected values. Test upgrading a copy of an existing database and restoring a backup before rolling out a migration.
 - **Self-hosting on Ubuntu Server.** Test the instructions on a fresh machine without a GUI, from first launch through upgrade and backup restoration. Publish idle and active-call CPU and RAM figures with participant counts.
 - **Calls away from Windows.** Test microphone selection, camera and reconnects on Ubuntu desktop and physical Android phones. Evaluate iPhone support with real calls, including what happens when the screen locks.
+
+## Completed in development · 11 December 2026
+
+- **Plus title-bar logo.** Verified after switching from Standard and resizing from 300 to 1320 px across seven widths. The logo stayed centered in the title bar and clear of the toolbar actions. Awaiting the next Windows package.
+- **Recovery regression.** The server test restores the original user ID, nickname, role and visible channel message after a database restart. It also checks that the server password alone cannot claim the account.
 
 ## Longer-term ideas
 
