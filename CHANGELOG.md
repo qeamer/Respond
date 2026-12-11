@@ -4,6 +4,7 @@
 
 | Version | Changes |
 | --- | --- |
+| **0.5.41** · 11 December 2026 | Choose **Source** in General settings to share at the original resolution with a target of 30 fps. On Helsinki the receiver decoded 1080p and 1440p at 29.9 fps and 4K at 18.9 fps. [See measurements](benchmarks/README.md#source-screen-sharing-on-helsinki). |
 | **0.5.40** · 11 December 2026 | Mini keeps voice connected, stops camera and screen capture, and skips rendering chat and previews. Updated nodes also pause incoming video and shared audio for Mini. Click an online nickname to send an encrypted private message with automatic key exchange. Includes window restore, camera preview, sign-in and translation fixes. Both clients and the node need the update for automatic encrypted messages. |
 | **0.5.39** · 10 December 2026 | Centered the glowing speech bubble above Respond+ at sign-in. Save a single-use nickname recovery code to disk from the desktop app. After reinstalling, use the code and the current server password to restore the same account. Requires the updated node. Recovery and saving the text file passed tests with a temporary account and local files. |
 | **0.5.38** · 10 December 2026 | Delivered the refreshed sign-in screen through the Windows updater to clients running 0.5.37. |

@@ -41,3 +41,16 @@ The Respond systemd service averaged 8.55 MB of cgroup memory (8.65 MB peak) acr
 Each client received measurable decoded audio from both peers. All six incoming video streams decoded 911 frames apiece across the screen-sharing measurement window, about 15 fps. In a separate 25-second sample during that phase, the VM averaged 19.2% CPU and its interface averaged 7.98 Mbit/s inbound and 15.49 Mbit/s outbound. The Respond service recorded no restart during the run.
 
 Process CPU and resident memory were sampled once per second. Packet and frame counts are differences between receiver WebRTC statistics taken before and after each phase. The 720p figure describes the generated source. Receiver pixel dimensions, text readability, 1440p and 4K were not measured. Delivery across three independent residential connections remains [on the roadmap](../ROADMAP.md#next-up).
+
+
+### Source screen sharing on Helsinki
+
+11 December 2026 · 0.5.41 client code via the Helsinki production node. Two Edge clients ran on one Windows PC and one internet connection. One shared a browser tab with static text and moving rectangles. The other measured inbound video after a six-second warm-up. FPS is the number of newly decoded frames divided by elapsed time.
+
+| Source | Received pixels | Time (s) | Decoded fps | Received Mbit/s | Lost packets |
+| --- | --- | ---: | ---: | ---: | ---: |
+| 1080p | 1920 × 1080 | 18.10 | 29.9 | 2.52 | 0 |
+| 1440p | 2560 × 1440 | 18.08 | 29.9 | 2.51 | 0 |
+| 4K | 3840 × 2160 | 18.12 | 18.9 | 1.44 | 0 |
+
+Static 12 px and 14 px text was clear in the received crops at all three resolutions. The 10 px line remained readable with slightly softer edges. All three streams kept their source resolution. Only the first two sustained the 30 fps target within rounding to a whole frame. The [three-home test](../ROADMAP.md#next-up) will measure sustained motion, reconnects and concurrent streams.
