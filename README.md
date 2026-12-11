@@ -38,11 +38,15 @@ In a separate test on the same PC, Respond’s release candidate used **58% less
 
 ### *Hosting on 1 GB of RAM*
 
-Our Helsinki server has **1 GB of RAM**. When idle, Respond used **8.6 MB of RAM** and **0.014% CPU** on average. [Server test results](benchmarks/README.md#helsinki-dedicated-server)
+Our test server-node has **1 GB of RAM**. When idle, the Respond service averaged **8.6 MB of RAM** and **0.014% of one vCPU**. [Server-node measurements](benchmarks/README.md#dedicated-server-node)
 
 In a separate five-minute test, **64 bots** switched channels and sent messages. All **81,792 expected updates** reached their recipients.
 
 ### *Microphone and playback*
+
+Respond uses your saved microphone first. In **Automatic** mode it prefers recognized headsets such as SteelSeries Arctis and HyperX Cloud, then other headset-labelled inputs, then microphone inputs on recognized audio interfaces such as Sound Blaster and Focusrite Scarlett. If it finds no preferred input, it follows the Windows default. You can choose the microphone yourself under **Settings → Audio**.
+
+With an analogue headset plugged into a USB sound card, Respond sees the input name the driver reports. For example, a headset on a Sound BlasterX G6 can appear as **External Mic (Sound BlasterX G6)**. Windows manages the audio driver.
 
 <img src="assets/keyboard-shortcuts.png" width="780" alt="Hold + and press M to mute your mic. Tap + to raise volume by five points. Hold + and press − to lower it by five points.">
 
@@ -58,10 +62,6 @@ In chat, these keys type normally. Find Windows shortcuts under **Settings → G
 <br><a href="https://github.com/qeamer/Respond/releases/download/v0.5.23/respond-0.5.23-2-x86_64.pkg.tar.gz"><img src="assets/arch.svg" width="320" alt="Download Arch Linux x86-64 package"></a>
 </p>
 
-**Join a call.** Choose **Join server**, enter your host’s address, then pick a nickname.
-
-**Before reinstalling Windows Respond**, connect to your server with your current nickname and open Settings. Choose **Create recovery code**, then save the text file somewhere you will keep after reinstalling. Check that the saved file contains your server, nickname and code. Use your original nickname, the current server password and the saved code to sign in again. The recovery button requires a node that supports nickname recovery (0.5.39 or later).
-
 **Windows** runs the desktop app. The installer is unsigned, so Windows may show an unknown-publisher warning.
 
 **Ubuntu and Arch** open Respond in your browser. On Arch, run these commands from your download folder, then open **Respond** from the app menu.
@@ -74,6 +74,16 @@ sudo pacman -U ./respond-0.5.23-2-x86_64.pkg.tar.gz
 **Mobile preview.** On Android, the launcher opens your host’s HTTPS address. On iPhone, open that address in Safari and tap **Share → Add to Home Screen → Add**. Mobile calls are still being tested. [iPhone setup guide](https://support.apple.com/guide/iphone/iphea86e5236/ios)
 
 **Hosting your own server?** The Arch package includes `respond-node`. Ubuntu users can use the dedicated server download above. [Server setup guide](HOSTING.md)
+
+## Keep your nickname
+
+Your nickname belongs to an account on the server-node you joined. Each server-node manages its own accounts.
+
+1. **When you join**, use **Remember me on this PC** on your own Windows PC. After an ordinary restart, select the saved server to return with your device credential.
+2. **Before you reinstall**, sign in to that server, open **Settings → General → Create recovery code**, and save the text file somewhere you will still have afterward. The file identifies the server and nickname. Creating a new code replaces the previous unused one. This requires a server-node running 0.5.39 or later.
+3. **On a clean installation**, enter the same server address and nickname. Enter the current server password if required, open **Recover nickname / use link code** and paste the saved code. After you get back in, create and save a fresh code for next time.
+
+Keep the recovery file private. A shared server password only admits you to the server. Access to a reserved nickname requires a trusted device, a valid recovery code or a link code from a signed-in browser. Email recovery is unavailable. You regain your account, role and access to retained channel messages. Encrypted private-message history stays on the device where it was stored.
 
 [Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.41) · [0.5.0 checksums](https://github.com/qeamer/Respond/releases/download/v0.5.0/SHA256SUMS.txt) · [Third-party notices](https://github.com/qeamer/Respond/releases/download/v0.5.0/Third-party-notices.txt)
 

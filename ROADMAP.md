@@ -2,38 +2,50 @@
 
 ## Next up
 
-| Priority | What we want to prove |
-| --- | --- |
-| Incoming voice after microphone mute | A listener lost incoming voice after using **+M** to mute and unmute their microphone. Switching channels restored the sound. Fix and test with two installed Windows clients: the listener should hear the other person throughout repeated mute cycles in the same channel. |
-| Screen sharing with sound | A viewer reported receiving a shared screen without sound. Reproduce with two installed Windows clients and an updated server. Verify that the viewer hears audio from the shared source and can adjust or mute it while the speaker’s voice stays at the same level. |
-| Group calls that hold up on home connections | Run a 10-minute Helsinki call with three installed Windows clients on three separate home internet connections. All three speak and share simultaneously. Select Source in each client and share 1080p, 1440p and 4K across the three senders where hardware permits. Record source dimensions and actual received resolution, decoded fps, bitrate, packet loss and freezes for each of the six incoming screens. Check small text and motion in Standard, Plus and fullscreen. Reconnect one client and time recovery of voice and picture. Check both mute controls and record server CPU and RAM. Compare with the [single-share Source measurements](benchmarks/README.md#source-screen-sharing-on-helsinki) and the [720p Helsinki run](benchmarks/README.md#three-concurrent-screen-shares-on-helsinki). |
-| Mini during a real match | Repeat the same PUBG scene with Respond closed and in each mode. Publish average FPS, 1% lows, CPU and RAM with the hardware, settings and call conditions. |
-| Same PC after restart | With Remember me enabled, sign in, quit the Windows app completely and reopen it on the same server. Rejoin with the original nickname and user ID, including on a compatible node without recovery codes. Check this in the packaged Windows client. |
-| Fresh installation with a saved code | Save the recovery file from the desktop app, then restore into a clean profile using the same nickname, the saved code and the current server password. Verify the same role and previously visible messages after restart. The server-side identity and history regression passes. The packaged Windows file-to-sign-in flow still needs a full run. |
-| Browser-to-desktop approval | Approve the desktop client from an existing browser session and confirm it keeps the same account. Verify that the server password alone cannot claim a reserved nickname. |
-| Ro+ speech quality | Compare the same recordings with the filter on and off. Listen for background noise during speech, keyboard clicks and sniffing, and check that quiet word endings and consonants survive. Measure added latency alongside the listening results. |
+| Priority | Work | Acceptance check |
+| --- | --- | --- |
+| 1 | **Keep a nickname through restart and reinstall** | Restart a remembered Windows client. Restore a fresh profile from a saved file. Verify the original user ID, role and visible channel history. [Recovery checks](#nickname-recovery) |
+| 2 | **Incoming voice after microphone mute** | On two installed Windows clients in one channel, repeat **+M** mute and unmute. The listener must hear the other person throughout, including after reconnect. |
+| 3 | **Voice latency and network ping** | Repeat the microphone-to-headset measurement under game load, then compare independent home connections. Keep physical delay, network round-trip time and the receive buffer separate. [Measurement plan](#voice-latency-and-network-ping) |
+| 4 | **Screen sharing with sound** | On two installed Windows clients and an updated server-node, verify that the viewer hears the shared source and can adjust or mute it while voice stays at the same level. |
+| 5 | **Three homes, three simultaneous shares** | Run a 10-minute call with three installed Windows clients on different home networks. Each speaks and shares. Use Source at 1080p, 1440p and 4K where the hardware permits. [Group call checks](#group-calls) |
+
+### Nickname recovery
+
+- **Same PC.** Sign in with Remember me enabled, quit the installed app and reopen it. Check the same server and account, including on a compatible older server-node without recovery codes.
+- **Fresh installation.** Save the recovery file outside the app profile. Reinstall on a clean profile, enter the original nickname and current server password, and redeem the code. Restart and check the original role and channel history. Repeat with an unreadable local credential and with an interrupted response. A failed attempt must leave the usable credential intact.
+- **Backup before it is needed.** Offer an unobtrusive reminder on a trusted Windows device. Close it or save the file, restart and check its state separately for two servers. Exercise cancel, write failure and replacement of an unused code.
+- **Another signed-in device.** Approve a new desktop from the browser, restart the desktop and rejoin. A shared server password alone must never grant access to a reserved nickname. Explain the available options when the user has lost every device and the recovery file.
+- **Trusted devices.** The current recovery flow keeps the original device key and one recovered-device key per nickname. Test recovery on a third device and which sessions can return. Design a device list with individual revocation before extending this to several recovered devices.
+
+### Voice latency and network ping
+
+- **Physical audio.** Keep Ro+ at 8 ms. Repeat the idle G6 measurement during a real game on the same setup. Compare microphone-to-earcup median and upper-tail delay. Change one of capture, playback or Opus configuration at a time. Check word starts, dropouts and CPU before adopting a faster setting. [Idle baseline](benchmarks/README.md#microphone-to-headset)
+- **Network route.** Across three home connections, record median and 95th-percentile RTT to the server-node on the selected WebRTC route. Record direct or relay, packet loss, jitter, receive-buffer delay and concealed samples during voice, screen sharing and a reconnect. Compare a wired and Wi-Fi run on the same connection before attributing delay to the server-node.
+- **Microphone selection and speech quality.** Unplug and reconnect a recognized headset with a webcam attached. Repeat after Windows sleep and with a manually selected USB audio interface. Verify the actual mic at the receiver. Blind-compare keyboard clicks, coughing, sniffing, and quiet *t* and *k* sounds with Ro+ on and off. For desk-mic room reflections, compare real near and far speech at matched levels before offering a per-microphone setting.
+
+### Group calls
+
+For all six incoming screens, record source and decoded dimensions, frame rate, bitrate, packet loss and freezes. Inspect motion and small text in Standard, Plus and fullscreen. Reconnect one client, time recovery of voice and video, and check both mute controls. Record server-node CPU and RAM. [720p baseline](benchmarks/README.md#three-concurrent-screen-shares) · [Single-share Source results](benchmarks/README.md#source-screen-sharing)
 
 ## After that
 
-- **Audio that recovers when a device changes.** Validate headset recovery in a live two-PC call with a physical Logitech G Pro and a webcam attached. Check mute at the receiver during USB disconnect, reconnect and Windows sleep/wake.
-- **A smoother install and update.** Work toward Windows publisher signing. For each release, launch the previous installed Windows client at sign-in and verify it fetches the update, exits, relaunches from the same installation and exposes the new feature. Check that the saved server and nickname survive. Interrupt a download and verify the existing install still launches and retries. Also test clean installation and uninstall.
-- **Check the deployed node after each release.** Compare the public release version and recovery capability with the expected values. Test upgrading a copy of an existing database and restoring a backup before rolling out a migration.
-- **Self-hosting on Ubuntu Server.** Test the instructions on a fresh machine without a GUI, from first launch through upgrade and backup restoration. Publish idle and active-call CPU and RAM figures with participant counts.
-- **Calls away from Windows.** Test microphone selection, camera and reconnects on Ubuntu desktop and physical Android phones. Evaluate iPhone support with real calls, including what happens when the screen locks.
+- **Mini during a real match.** Repeat the same game scene with Respond closed and in each mode. Report average FPS, 1% lows, CPU and RAM with the hardware, settings and call conditions.
+- **Windows installation and updates.** Work toward publisher signing. Verify update, exit and relaunch from the previous installed client, preservation of the nickname and saved server, clean uninstall and recovery from an interrupted download.
+- **Server-node upgrades and self-hosting.** Test on a fresh headless Ubuntu host. Back up and restore an existing database, check integrity and retained identities, then verify the deployed version and recovery support. Measure idle and active-call CPU and memory.
+- **Mobile and Linux calls.** Test microphone selection, camera and reconnects on Ubuntu desktop, Android phones and iPhones. Check screen locking, installation, push-to-talk and voice activation on physical phones.
+- **Shareable call diagnostics.** Let testers preview and export timing and packet counters. Exclude addresses, nicknames, credentials, messages and audio from exported reports.
+- **Plus and server tools.** Turn poll results into decisions and follow-up tasks. Explore opt-in, read-only server status for owners with revocable access.
 
-## Verified in production · 11 December 2026
+## Verified milestones
 
-- The installed Windows 0.5.40 client updated at sign-in and relaunched as 0.5.41. The restarted client served the Source setting. Helsinki also upgraded to 0.5.41 after a verified SQLite backup. Integrity and row-count checks covered all 17 tables.
+| Date | Result |
+| --- | --- |
+| 11 December 2026 | An installed Windows 0.5.40 client updated at sign-in, relaunched as 0.5.41 and exposed Source. The production server-node upgraded after a verified SQLite backup. Integrity and row counts were checked across all 17 tables. |
+| 11 December 2026 | A local Windows test restored a saved recovery file into a clean client profile, retained the account ID, nickname and role, and rejoined after restart. A separate server test verified retained channel history and rejected the shared password alone. Client regressions cover an unreadable device key, a lost login response and retry after restart. |
+| 11 December 2026 | In development, the Windows backup reminder opens the recovery controls and stays hidden in Mini. A desktop-interface test checked cancellation, successful save feedback, restart and separate reminder state per server and account. |
+| 11 December 2026 | The first physical microphone-to-headset idle test recorded a median of 189.92 ms over a local server-node. [Setup and control measurement](benchmarks/README.md#microphone-to-headset) |
+| 11 December 2026 | In development, call diagnostics use the selected audio route for RTT and track receive-buffer, loss and concealment counters per stream as people join or leave. Tested with a simulated route change and two local clients. |
+| 11 December 2026 | In development, the Plus title-bar logo stayed centered and clear of toolbar controls across seven widths from 300 to 1320 px. Windows package verification is pending. |
 
-## Completed in development · 11 December 2026
-
-- **Plus title-bar logo.** Verified after switching from Standard and resizing from 300 to 1320 px across seven widths. The logo stayed centered in the title bar and clear of the toolbar actions. Awaiting the next Windows package.
-- **Recovery regression.** The server test restores the original user ID, nickname, role and visible channel message after a database restart. It also checks that the server password alone cannot claim the account.
-
-## Longer-term ideas
-
-- **Plus meeting follow-up.** Turn a poll result into a recorded decision, assign a follow-up task and find both in the channel a week later.
-- **Opt-in call diagnostics.** Use WebRTC getStats() to show received audio packets, packet loss and jitter across mute and reconnect events. Let the tester preview the report and choose whether to export it. Keep voice, messages and credentials out of the report.
-- **Scoped automation for server owners.** Explore an opt-in MCP integration, starting with read-only server status. Give owners control over access and revocation.
-
-Priorities may change with testing. See the [changelog](CHANGELOG.md) for shipped features.
+[Released changes](CHANGELOG.md) · [Benchmarks](benchmarks/README.md)

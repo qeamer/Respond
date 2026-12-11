@@ -6,8 +6,8 @@ When you join a server, its operator receives your nickname, connection informat
 
 On a shared PC, leave **Remember me on this PC** unchecked. Keep your personal recovery code private. Independent server operators may opt in to reporting aggregate concurrent-session counts.
 
-## Helsinki test node
+## Invitation-only server-node
 
-The Helsinki node is invitation-only. Its operator is Kent Nygjerdet. The node's [English notice](https://respond.5-222-37-123.sslip.io/assets/privacy-en.html) and [Norwegian notice](https://respond.5-222-37-123.sslip.io/assets/privacy-no.html) describe its processing, retention and how to request access or deletion. For another server, contact its operator.
+Kent Nygjerdet operates the invitation-only test server-node. Its notices explain how it processes data, how long it keeps records and how to request access or deletion. For another server, contact its operator. [English notice](https://respond.5-222-37-123.sslip.io/assets/privacy-en.html) · [Norwegian notice](https://respond.5-222-37-123.sslip.io/assets/privacy-no.html)
 
-For product questions or Helsinki privacy requests, email [qeamer@gmail.com](mailto:qeamer@gmail.com). Include your server and nickname when relevant. Keep passwords and recovery codes out of email.
+For product questions or privacy requests about the test server-node, contact the operator by email. Include your server and nickname when relevant. Keep passwords and recovery codes private. [qeamer@gmail.com](mailto:qeamer@gmail.com)

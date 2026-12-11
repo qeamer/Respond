@@ -1,4 +1,8 @@
-# Windows idle measurements
+# Respond benchmarks
+
+[Windows idle](#windows-idle) · [Dedicated server-node](#dedicated-server-node) · [Screen sharing](#source-screen-sharing) · [Voice latency](#microphone-to-headset)
+
+## Windows idle
 
 5 December 2026 · 28 logical processors · fresh profiles · no call, game, camera or screen share. RAM is private working set in decimal MB for each client and its descendants. CPU is averaged over the entire PC.
 
@@ -21,12 +25,13 @@ Use PowerShell 7 on Windows. Close any running copy of the selected client, inst
 
 The [measurement script](measure-idle.ps1) starts a separate profile, waits 12 seconds and samples for about 30 seconds. WebView2 is included. The script requests a hidden startup window for each process. Shared memory, GPU memory and other applications are outside this metric. A connected call, different hardware or an ordinary long-running session can produce different results. Audio quality and game performance were outside this run.
 
-## Helsinki dedicated server
+## Dedicated server-node
 
 6 December 2026 · Hetzner CPX02 · 1 vCPU, 1 GB RAM, 20 GB local disk. The running Linux amd64 executable occupied 23.28 MB in file length. Database, uploads, logs and the operating system use additional space.
 
 The Respond systemd service averaged 8.55 MB of cgroup memory (8.65 MB peak) across 31 samples taken one second apart. CPU time from the cgroup increased by about 4.25 ms over 30.01 seconds of wall time, or 0.014% of one vCPU. Memory uses decimal MB. The service figures exclude the rest of the VM. The health endpoint reported zero connected users at the start and end.
-### Three concurrent screen shares on Helsinki
+
+### Three concurrent screen shares
 
 11 December 2026 · Respond 0.5.40 · production node, one vCPU. Three Edge clients on one PC and one internet connection joined the same room. Two existing connections remained on the node. Each test client sent synthetic audio with push-to-talk held and Ro+ off. In the second phase each also sent a moving 1280 × 720 canvas at a target of 15 fps.
 
@@ -43,9 +48,9 @@ Each client received measurable decoded audio from both peers. All six incoming 
 Process CPU and resident memory were sampled once per second. Packet and frame counts are differences between receiver WebRTC statistics taken before and after each phase. The 720p figure describes the generated source. Receiver pixel dimensions, text readability, 1440p and 4K were not measured. Delivery across three independent residential connections remains [on the roadmap](../ROADMAP.md#next-up).
 
 
-### Source screen sharing on Helsinki
+### Source screen sharing
 
-11 December 2026 · 0.5.41 client code via the Helsinki production node. Two Edge clients ran on one Windows PC and one internet connection. One shared a browser tab with static text and moving rectangles. The other measured inbound video after a six-second warm-up. FPS is the number of newly decoded frames divided by elapsed time.
+11 December 2026 · 0.5.41 client code via the production server-node. Two Edge clients ran on one Windows PC and one internet connection. One shared a browser tab with static text and moving rectangles. The other measured inbound video after a six-second warm-up. FPS is the number of newly decoded frames divided by elapsed time.
 
 | Source | Received pixels | Time (s) | Decoded fps | Received Mbit/s | Lost packets |
 | --- | --- | ---: | ---: | ---: | ---: |
@@ -54,3 +59,21 @@ Process CPU and resident memory were sampled once per second. Packet and frame c
 | 4K | 3840 × 2160 | 18.12 | 18.9 | 1.44 | 0 |
 
 Static 12 px and 14 px text was clear in the received crops at all three resolutions. The 10 px line remained readable with slightly softer edges. All three streams kept their source resolution. Only the first two sustained the 30 fps target within rounding to a whole frame. The [three-home test](../ROADMAP.md#next-up) will measure sustained motion, reconnects and concurrent streams.
+
+## Microphone to headset
+
+11 December 2026 · One Windows PC, Sound BlasterX G6, wired headset, two Edge clients and a local Respond 0.5.41 server-node. Push-to-talk was held open with Ro+ M1 at 8 ms. The microphone next to the earcup picked up the original tone and the frequency-marked return after receiver playback. Both were timed on the same recording clock.
+
+| What was measured | Result |
+| --- | --- |
+| Physical microphone to receiver earcup, idle | **189.92 ms median** across 11 tones (189.92–190.23 ms) |
+| Same path with an extra 80 ms inserted at the receiver | **269.92 ms median** across five tones |
+| WebRTC receive buffer over the physical run | **30.56 ms** mean, zero reported lost RTP packets |
+
+In six separate local calls using recorded speech, the mean receive buffer was **37.32–37.36 ms**. Changing the WebRTC buffer hint or requesting a shorter audio output buffer produced no practical reduction. No packets were lost and no audio samples required concealment in those runs. The largest difference in level at the tested word onsets was 0.15 dB compared with the baseline.
+
+These idle results cover one PC and its local audio path. The next comparison measures game load and the network route separately. [Voice test plan](../ROADMAP.md#voice-latency-and-network-ping)
+
+### Network ping to the server-node
+
+11 December 2026 · A Windows PC sent two short sets of ICMP probes to the production server-node. In the first set, 11 of 12 probes returned, with a median of 19 ms. In the repeat, all 30 returned, with a median of **19 ms**, a 95th percentile of **20 ms** and a maximum of **25 ms**. These figures describe one connection at one point in time. A call on three home networks will measure its actual WebRTC routes and media packet loss separately.
