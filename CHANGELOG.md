@@ -1,38 +1,39 @@
 # Changelog
 
-## Respond 0.5
+[Download Respond](https://github.com/qeamer/Respond/releases/latest) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
-[Download the latest release](https://github.com/qeamer/Respond/releases/latest) · [Benchmarks](benchmarks/README.md) · [Roadmap](ROADMAP.md)
+## 0.5.43 · 12 December 2026
 
-### 0.5.37–0.5.43 · Screen sharing, sign-in and chat
+Settings now load the first time you open them. Your saved mic and volume settings still apply as soon as you connect.
 
-**10–12 December 2026** · Current release **0.5.43**
+When you switch to Mini, Respond clears the hidden channel and member lists and pauses call diagnostics. Expand the window and they come back. We still want to hear how the switch sounds to someone on the other end of a call.
 
-**0.5.43.** Settings now load the first time you open them. In Mini, Respond clears the hidden channel and member lists and pauses call diagnostics until you expand the window. A two-person listening test during mode changes is still pending.
+We tested the Windows update from 0.5.42. The app restarted on 0.5.43, and a clean install recovered the same nickname and role from a saved recovery file.
 
-**0.5.42.** Windows reminds you to save your nickname recovery file and can recover even if the old device key is unreadable. Call diagnostics follow the active audio route when participants join or leave. Audio settings use clearer device names and red meters. Recognized built-in laptop microphone arrays start at 30% voice activation sensitivity, with manual sensitivity saved per microphone.
+## 0.5.40–0.5.42 · 11 December 2026
 
-**Windows release test.** An installed 0.5.41 client updated automatically and relaunched as 0.5.42. After uninstalling and clearing its profile, the newly installed app restored the same nickname and role from the saved recovery file.
+**Your nickname.** Windows reminds you to save a recovery file. It can also help you get your nickname back if Windows can no longer read the old device key. We tested the update from 0.5.41 to 0.5.42 and recovery after a clean install. [How to keep your nickname](README.md#keep-your-nickname)
 
-**Screen and camera.** Choose **Source** to share at the original resolution with a target of 30 fps. The viewer decoded 1080p and 1440p at 29.9 fps and 4K at 18.9 fps in the server-node test. View shares in fullscreen, move or hide camera overlays and collapse the participant list. [Receiver measurements](benchmarks/README.md#source-screen-sharing)
+**Your microphone.** Audio settings have clearer device names and red level meters. Recognized built-in laptop mics start at 30% sensitivity. Change it once and Respond remembers it for that mic. Call diagnostics now follow the active audio connection as people join or leave.
 
-**Voice and private chat.** Mini keeps voice connected and stops camera and screen capture. Updated server-nodes also pause incoming video and shared audio for Mini. Select an online nickname to start an encrypted private conversation. Automatic key exchange requires both clients and the server-node to run 0.5.40 or later.
+**Screen sharing.** Choose **Source** to share at your screen’s own resolution, with a target of 30 fps. In our test the viewer received 1080p and 1440p at 29.9 fps, and 4K at 18.9 fps. [Screen sharing results](benchmarks/README.md#source-screen-sharing)
 
-**Nickname and sign-in.** The compact sign-in menu lists saved servers. From 0.5.39, save a single-use recovery code to disk to restore your nickname after a clean installation on a compatible server-node. [Keep your nickname](README.md#keep-your-nickname)
+**Mini and private chat.** Switching to Mini keeps voice connected and stops your camera and screen share. Updated nodes also pause incoming video and shared audio. Click an online nickname to send an encrypted message. Both people and the node need 0.5.40 or later for automatic key exchange.
 
-**Windows and channels.** These releases fixed window restore and camera preview, refined the Plus layout and updated translations. Channel chat shows connections, arrivals in your channel and who moved you. Pinned posts show their author and support links and keyboard navigation. Default rooms are named Room.1–Room.4.
+## 0.5.37–0.5.39 · 10 December 2026
 
-| Released | Builds |
-| --- | --- |
-| 11 December | [0.5.42 · Recovery and audio](https://github.com/qeamer/Respond/releases/tag/v0.5.42) · [0.5.41 · Source sharing](https://github.com/qeamer/Respond/releases/tag/v0.5.41) · [0.5.40 · Voice-only Mini and private chat](https://github.com/qeamer/Respond/releases/tag/v0.5.40) |
-| 10 December | [0.5.39 · Nickname recovery](https://github.com/qeamer/Respond/releases/tag/v0.5.39) · [0.5.38 · Sign-in update delivery](https://github.com/qeamer/Respond/releases/tag/v0.5.38) · [0.5.37 · Windows and channels](https://github.com/qeamer/Respond/releases/tag/v0.5.37) |
+Saved servers are together in the sign-in menu. From 0.5.39, you can save a single-use recovery code to disk and use it after reinstalling on a node that supports recovery.
 
-### Earlier in 0.5
+Screen shares open in fullscreen. You can move or hide the cameras and collapse the participant list. We also fixed window restore and the camera preview, tidied up Plus and updated translations.
 
-| Versions | Released | Highlights |
-| --- | --- | --- |
-| **0.5.21–0.5.36** | 6–7 December 2026 | Share a camera and screen together, adjust shared audio separately from voice and open a share in its own fullscreen window. Respond remembers the headset, groups duplicate Windows devices and can restore incoming voice after a reconnect. Chat gained screenshot paste, clearer pins and message rate limits. |
-| **0.5.10–0.5.20** | 6 December 2026 | Resize Standard and Plus, enlarge a shared screen, keep your own preview visible and choose a webcam. Microphone and headphone mute are independent. Automatic microphone selection prefers headsets. Windows remembers the installer language. Administrators gained ban and file controls. |
-| **0.5.0–0.5.9** | 5–6 December 2026 | Mini, Standard and Plus debuted with voice, channels, chat and polls. Ro+ processes microphone audio on the client before Opus. Personal credentials protect nicknames. The first release included Windows, the Ubuntu browser client, the dedicated Linux server-node and an Android launcher preview. |
+Channel chat shows who connects, who arrives in your channel and who moved you. The default rooms are called Room.1 through Room.4. Pinned posts show who wrote them, and you can follow their links with the keyboard.
 
-[All releases, installers and checksums](https://github.com/qeamer/Respond/releases)
+## Earlier in 0.5
+
+**0.5.21–0.5.36 · 6–7 December.** Share your screen and camera together, open the share fullscreen and adjust its sound separately from voice. Respond remembers your headset, groups duplicate Windows devices and can restore incoming voice after a reconnect. Chat gained screenshot paste, clearer pins and message rate limits.
+
+**0.5.10–0.5.20 · 6 December.** Standard and Plus became resizable. You could enlarge a share, choose a webcam and keep your own preview visible. Mic and headphone mute became separate controls. Respond began preferring headsets for voice and remembering the installer language. Admins gained ban and file controls.
+
+**0.5.0–0.5.9 · 5–6 December.** The first builds had Mini, Standard and Plus, with voice, channels, chat and polls. Ro+ filtered the mic before Opus encoding, and each nickname had its own credentials. Downloads included Windows, a dedicated Linux node and an Android launcher preview. The browser client also ran on Ubuntu.
+
+[Browse all releases, installers and checksums](https://github.com/qeamer/Respond/releases)
