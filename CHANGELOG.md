@@ -4,9 +4,11 @@
 
 [Download the latest release](https://github.com/qeamer/Respond/releases/latest) · [Benchmarks](benchmarks/README.md) · [Roadmap](ROADMAP.md)
 
-### 0.5.37–0.5.41 · Screen sharing, sign-in and chat
+### 0.5.37–0.5.42 · Screen sharing, sign-in and chat
 
-**10–11 December 2026** · Current release **0.5.41**
+**10–11 December 2026** · Current release **0.5.42**
+
+**New in 0.5.42.** Windows reminds you to save your nickname recovery file and can recover even if the old device key is unreadable. Call diagnostics follow the active audio route when participants join or leave. Audio settings use clearer device names and red meters. Recognized built-in laptop microphone arrays start at 30% voice activation sensitivity, with manual sensitivity saved per microphone.
 
 **Screen and camera.** Choose **Source** to share at the original resolution with a target of 30 fps. The viewer decoded 1080p and 1440p at 29.9 fps and 4K at 18.9 fps in the server-node test. View shares in fullscreen, move or hide camera overlays and collapse the participant list. [Receiver measurements](benchmarks/README.md#source-screen-sharing)
 
@@ -18,7 +20,7 @@
 
 | Released | Builds |
 | --- | --- |
-| 11 December | [0.5.41 · Source sharing](https://github.com/qeamer/Respond/releases/tag/v0.5.41) · [0.5.40 · Voice-only Mini and private chat](https://github.com/qeamer/Respond/releases/tag/v0.5.40) |
+| 11 December | [0.5.42 · Recovery and audio](https://github.com/qeamer/Respond/releases/tag/v0.5.42) · [0.5.41 · Source sharing](https://github.com/qeamer/Respond/releases/tag/v0.5.41) · [0.5.40 · Voice-only Mini and private chat](https://github.com/qeamer/Respond/releases/tag/v0.5.40) |
 | 10 December | [0.5.39 · Nickname recovery](https://github.com/qeamer/Respond/releases/tag/v0.5.39) · [0.5.38 · Sign-in update delivery](https://github.com/qeamer/Respond/releases/tag/v0.5.38) · [0.5.37 · Windows and channels](https://github.com/qeamer/Respond/releases/tag/v0.5.37) |
 
 ### Earlier in 0.5
