@@ -13,7 +13,7 @@
 ### Nickname recovery
 
 - **Same PC.** Sign in with Remember me enabled, quit the installed app and reopen it. Check the same server and account, including on a compatible older server-node without recovery codes.
-- **Fresh installation.** Save the recovery file outside the app profile. Reinstall on a clean profile, enter the original nickname and current server password, and redeem the code. Restart and check the original role and channel history. Repeat with an unreadable local credential and with an interrupted response. A failed attempt must leave the usable credential intact.
+- **Installer check.** The native Windows clean-profile round trip has passed. Repeat it with the release installer and uninstaller on a disposable Windows machine. Keep the saved file outside the profile. Check the original account, role and retained channel messages after restart.
 - **Backup before it is needed.** Offer an unobtrusive reminder on a trusted Windows device. Close it or save the file, restart and check its state separately for two servers. Exercise cancel, write failure and replacement of an unused code.
 - **Another signed-in device.** Approve a new desktop from the browser, restart the desktop and rejoin. A shared server password alone must never grant access to a reserved nickname. Explain the available options when the user has lost every device and the recovery file.
 - **Trusted devices.** The current recovery flow keeps the original device key and one recovered-device key per nickname. Test recovery on a third device and which sessions can return. Design a device list with individual revocation before extending this to several recovered devices.
@@ -42,7 +42,7 @@ For all six incoming screens, record source and decoded dimensions, frame rate, 
 | Date | Result |
 | --- | --- |
 | 11 December 2026 | An installed Windows 0.5.40 client updated at sign-in, relaunched as 0.5.41 and exposed Source. The production server-node upgraded after a verified SQLite backup. Integrity and row counts were checked across all 17 tables. |
-| 11 December 2026 | A local Windows test restored a saved recovery file into a clean client profile, retained the account ID, nickname and role, and rejoined after restart. A separate server test verified retained channel history and rejected the shared password alone. Client regressions cover an unreadable device key, a lost login response and retry after restart. |
+| 11 December 2026 | The Windows app exported a code through the native Save dialog. A clean client profile was denied with the server password alone, then used that file to recover the original ID, nickname and role. After a full app restart, the saved server reopened the same account without re-entering the code. A server test verified retained channel history. Client regressions cover an unreadable key and a lost login response. |
 | 11 December 2026 | In development, the Windows backup reminder opens the recovery controls and stays hidden in Mini. A desktop-interface test checked cancellation, successful save feedback, restart and separate reminder state per server and account. |
 | 11 December 2026 | The first physical microphone-to-headset idle test recorded a median of 189.92 ms over a local server-node. [Setup and control measurement](benchmarks/README.md#microphone-to-headset) |
 | 11 December 2026 | In development, call diagnostics use the selected audio route for RTT and track receive-buffer, loss and concealment counters per stream as people join or leave. Tested with a simulated route change and two local clients. |
