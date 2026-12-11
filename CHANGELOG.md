@@ -10,6 +10,8 @@
 
 **New in 0.5.42.** Windows reminds you to save your nickname recovery file and can recover even if the old device key is unreadable. Call diagnostics follow the active audio route when participants join or leave. Audio settings use clearer device names and red meters. Recognized built-in laptop microphone arrays start at 30% voice activation sensitivity, with manual sensitivity saved per microphone.
 
+**Windows release test.** An installed 0.5.41 client updated automatically and relaunched as 0.5.42. After uninstalling and clearing its profile, the newly installed app restored the same nickname and role from the saved recovery file.
+
 **Screen and camera.** Choose **Source** to share at the original resolution with a target of 30 fps. The viewer decoded 1080p and 1440p at 29.9 fps and 4K at 18.9 fps in the server-node test. View shares in fullscreen, move or hide camera overlays and collapse the participant list. [Receiver measurements](benchmarks/README.md#source-screen-sharing)
 
 **Voice and private chat.** Mini keeps voice connected and stops camera and screen capture. Updated server-nodes also pause incoming video and shared audio for Mini. Select an online nickname to start an encrypted private conversation. Automatic key exchange requires both clients and the server-node to run 0.5.40 or later.
