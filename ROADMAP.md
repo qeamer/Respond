@@ -16,10 +16,14 @@
 ## After that
 
 - **Audio that recovers when a device changes.** Validate headset recovery in a live two-PC call with a physical Logitech G Pro and a webcam attached. Check mute at the receiver during USB disconnect, reconnect and Windows sleep/wake.
-- **A smoother install and update.** Work toward Windows publisher signing. Test a clean install, an interrupted update and uninstall. After an update, the same user should return to the same server.
+- **A smoother install and update.** Work toward Windows publisher signing. For each release, launch the previous installed Windows client at sign-in and verify it fetches the update, exits, relaunches from the same installation and exposes the new feature. Check that the saved server and nickname survive. Interrupt a download and verify the existing install still launches and retries. Also test clean installation and uninstall.
 - **Check the deployed node after each release.** Compare the public release version and recovery capability with the expected values. Test upgrading a copy of an existing database and restoring a backup before rolling out a migration.
 - **Self-hosting on Ubuntu Server.** Test the instructions on a fresh machine without a GUI, from first launch through upgrade and backup restoration. Publish idle and active-call CPU and RAM figures with participant counts.
 - **Calls away from Windows.** Test microphone selection, camera and reconnects on Ubuntu desktop and physical Android phones. Evaluate iPhone support with real calls, including what happens when the screen locks.
+
+## Verified in production · 11 December 2026
+
+- The installed Windows 0.5.40 client updated at sign-in and relaunched as 0.5.41. The restarted client served the Source setting. Helsinki also upgraded to 0.5.41 after a verified SQLite backup. Integrity and row-count checks covered all 17 tables.
 
 ## Completed in development · 11 December 2026
 
