@@ -9,7 +9,7 @@ Keep voice controls in a slim bar with Mini. Open Standard for voice channels, w
 
 <a name="inside-respond"></a>
 
-## ![Inside Respond](assets/readme-headings/inside-respond.svg)
+## ![Inside Respond](assets/section-titles/inside-respond.svg)
 
 <table>
   <tr><th>Mini</th><th>Standard</th><th>Plus</th></tr>
@@ -26,7 +26,7 @@ Keep voice controls in a slim bar with Mini. Open Standard for voice channels, w
 
 <a name="ro-keep-your-voice-clear"></a>
 
-### ![Ro+ · Keep your voice clear](assets/readme-headings/ro-keep-your-voice-clear.svg)
+### ![Ro+ · Keep your voice clear](assets/section-titles/ro-keep-your-voice-clear.svg)
 
 I built Ro+ for Respond to cut noise before Opus encodes your voice. I want quiet words and consonants to come through clearly, with as little delay as possible. In our listening tests, Ro+ cuts mechanical keyboard clicks especially well between words. I'm working on clicks during speech, coughs, sniffing and room echo.
 
@@ -34,25 +34,25 @@ I built Ro+ for Respond to cut noise before Opus encodes your voice. I want quie
 
 <a name="a-small-footprint"></a>
 
-### ![A small footprint](assets/readme-headings/a-small-footprint.svg)
+### ![A small footprint](assets/section-titles/a-small-footprint.svg)
 
 The Windows installer is **9.86 MB**. In our 5 December test, Respond averaged **147 MB of RAM** and **0.018% CPU** at sign-in. The idle server-node used **8.6 MB of RAM** on a 1 GB server. [Benchmarks](benchmarks/README.md)
 
 <a name="microphone"></a>
 
-### ![Microphone](assets/readme-headings/microphone.svg)
+### ![Microphone](assets/section-titles/microphone.svg)
 
 Respond remembers your mic. **Automatic** prefers recognized headsets, then audio interfaces, then the Windows default. Choose a mic under **Settings → Audio**.
 
 <a name="encrypted-private-messages"></a>
 
-### ![Encrypted private messages](assets/readme-headings/encrypted-private-messages.svg)
+### ![Encrypted private messages](assets/section-titles/encrypted-private-messages.svg)
 
 Click an online nickname to send an encrypted message. Respond handles the key exchange for you.
 
 <a name="keyboard-shortcuts"></a>
 
-### ![Keyboard shortcuts](assets/readme-headings/keyboard-shortcuts.svg)
+### ![Keyboard shortcuts](assets/section-titles/keyboard-shortcuts.svg)
 
 | Shortcut | What it does |
 | :--- | :--- |
@@ -64,7 +64,7 @@ Chat keeps normal typing. Manage shortcuts under **Settings → General → Keyb
 
 <a name="downloads"></a>
 
-## ![Downloads](assets/readme-headings/downloads.svg)
+## ![Downloads](assets/section-titles/downloads.svg)
 
 **Current · 0.5.51**
 
