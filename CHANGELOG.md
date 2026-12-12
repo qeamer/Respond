@@ -2,27 +2,15 @@
 
 [Download Respond](https://github.com/qeamer/Respond/releases/latest) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
-## 0.5.46 · 12 December 2026
+## ![0.5.43–0.5.46](assets/releases-0.5.43-0.5.46.svg) · 12 December 2026
 
-Your camera now floats over your shared screen in Standard and Plus. Move it out of the way, or hide it with the arrow. Respond stays visible when you start sharing on Windows.
+**Screen sharing.** Your camera floats over the shared screen in Standard and Plus. Move it or tuck it away with the arrow. On Windows, the picker opens in the middle of the display and Respond stays visible when sharing starts.
 
-## 0.5.45 · 12 December 2026
+**Mini and sign-in.** Mini clears hidden lists and pauses call diagnostics and visual meters while your voice stays connected. Settings load when you first open them. Your saved mic and volume settings apply as soon as you connect.
 
-The Windows screen picker now opens in the middle of your display. When you hide your camera during a share, the arrow to bring it back stays at the bottom in Standard and Plus. We also fixed the broken arrows next to saved servers and channel members.
+The sign-in logo has a soft red echo that stops when you connect and respects reduced motion. Saved servers and channel members have clearer arrows. We also tested Windows updates and nickname recovery after a clean install.
 
-## 0.5.44 · 12 December 2026
-
-The plus sign at sign-in now carries a slow red echo. The wordmark glows softly and the Connect button picks up the same red. The animations stop once you sign in and respect reduced motion.
-
-## 0.5.43 · 12 December 2026
-
-Settings now load the first time you open them. Your saved mic and volume settings still apply as soon as you connect.
-
-When you switch to Mini, Respond clears the hidden channel and member lists and pauses call diagnostics. Expand the window and they come back. We still want to hear how the switch sounds to someone on the other end of a call.
-
-We tested the Windows update from 0.5.42. The app restarted on 0.5.43, and a clean install recovered the same nickname and role from a saved recovery file.
-
-## 0.5.40–0.5.42 · 11 December 2026
+## ![0.5.40–0.5.42](assets/releases-0.5.40-0.5.42.svg) · 11 December 2026
 
 **Your nickname.** Windows reminds you to save a recovery file. It can also help you get your nickname back if Windows can no longer read the old device key. We tested the update from 0.5.41 to 0.5.42 and recovery after a clean install. [How to keep your nickname](README.md#keep-your-nickname)
 
@@ -32,7 +20,7 @@ We tested the Windows update from 0.5.42. The app restarted on 0.5.43, and a cle
 
 **Mini and private chat.** Switching to Mini keeps voice connected and stops your camera and screen share. Updated nodes also pause incoming video and shared audio. Click an online nickname to send an encrypted message. Both people and the node need 0.5.40 or later for automatic key exchange.
 
-## 0.5.37–0.5.39 · 10 December 2026
+## ![0.5.37–0.5.39](assets/releases-0.5.37-0.5.39.svg) · 10 December 2026
 
 Saved servers are together in the sign-in menu. From 0.5.39, you can save a single-use recovery code to disk and use it after reinstalling on a node that supports recovery.
 
