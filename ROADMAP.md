@@ -6,9 +6,8 @@
 
 ## ![Next up](assets/section-titles/roadmap-next-up.svg)
 
-- Explain connection failures at sign-in. Show what to try next and let people copy the error details for support.
 - Keep incoming voices clear when you mute your mic or switch to Mini. Cut call delay and Mini’s background CPU and GPU use while gaming.
-- Give voice priority when a screen share strains the connection. Keep small text readable when several people share, and let each viewer adjust the share’s volume separately from voice.
+- Keep small text readable when several people share over a busy home connection.
 
 <a name="after-that"></a>
 
@@ -18,7 +17,7 @@
 
 ### ![Audio](assets/section-titles/roadmap-audio.svg)
 
-- Restore your mic, speakers and mute settings when a USB headset reconnects or your PC wakes up.
+- Improve headset recovery across sleep and wake on different devices.
 - Soften keyboard clicks during speech and reduce room echo while keeping quiet word endings clear.
 - Let people record a short mic test and hear the same clip with Ro+ on and off. Keep it on the device and discard it when the test closes.
 
