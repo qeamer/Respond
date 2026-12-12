@@ -9,17 +9,14 @@ Keep voice controls in a slim bar with Mini. Open Standard for voice channels, w
 
 ## Inside Respond
 
-**Mini**<br>
-<a href="assets/mini-3x.png"><img src="assets/mini-3x.png" width="400" alt="Mini voice bar with the Expand button"></a>
-
-| Sign in | Standard |
-| --- | --- |
-| [![Saved server sign-in](assets/login.png)](assets/login.png) | [![Voice channels and chat](assets/standard.png)](assets/standard.png) |
-
-[Open the saved-server menu](assets/server-menu.png)
-
-**Plus**<br>
-[![Plus with the channel list, chat and meeting poll](assets/plus.png)](assets/plus.png)
+<table>
+  <tr><th>Mini</th><th>Standard</th><th>Plus</th></tr>
+  <tr>
+    <td valign="top"><a href="assets/mini-3x.png"><img src="assets/mini-3x.png" width="210" alt="Mini voice bar"></a></td>
+    <td valign="top"><a href="assets/standard.png"><img src="assets/standard.png" width="180" alt="Standard with voice channels and chat"></a></td>
+    <td valign="top"><a href="assets/plus.png"><img src="assets/plus.png" width="410" alt="Plus with channel chat and a meeting poll"></a></td>
+  </tr>
+</table>
 
 <img src="assets/focused-voice.png" width="240" alt="Ro+ · Focused Voice">
 
