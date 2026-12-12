@@ -36,6 +36,10 @@ The Windows installer is **9.86 MB**. In our 5 December test, Respond averaged *
 
 Respond remembers your mic. **Automatic** prefers recognized headsets, then audio interfaces, then the Windows default. Choose a mic under **Settings → Audio**.
 
+### <img src="assets/private-message-lock.svg" width="16" height="16" alt=""> Encrypted private messages
+
+Click an online nickname to send an encrypted message. Respond handles the key exchange for you.
+
 ### Keyboard shortcuts
 
 | Action | Keys |
