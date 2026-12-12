@@ -7,7 +7,9 @@ Keep voice controls in a slim bar with Mini. Open Standard for voice channels, w
 
 **[Download Respond](#downloads)**　·　[Changelog](CHANGELOG.md)　·　[Roadmap](ROADMAP.md)
 
-## Inside Respond
+<a name="inside-respond"></a>
+
+## ![Inside Respond](assets/heading-inside-respond.svg)
 
 <table>
   <tr><th>Mini</th><th>Standard</th><th>Plus</th></tr>
@@ -22,35 +24,47 @@ Keep voice controls in a slim bar with Mini. Open Standard for voice channels, w
   <img src="assets/focused-voice.png" width="460" alt="Ro+ · Focused Voice">
 </p>
 
-### Ro+ · Keep your voice clear
+<a name="ro-keep-your-voice-clear"></a>
 
-**Mechanical keyboard clicks are already damped very well in our listening tests.** We’re working on clicks during speech, coughs, sniffing and room echo, while keeping your voice clear and delay low.
+### ![Ro+ · Keep your voice clear](assets/heading-ro-keep-your-voice-clear.svg)
 
-Development support · Ingvar Sivle.
+I built Ro+ for Respond to cut noise before Opus encodes your voice. I want quiet words and consonants to come through clearly, with as little delay as possible. In our listening tests, Ro+ cuts mechanical keyboard clicks especially well between words. I'm working on clicks during speech, coughs, sniffing and room echo.
 
-### A small footprint
+*Kent Nygjerdet, Ro+ developer. Ingvar Sivle helped test how it sounds.*
+
+<a name="a-small-footprint"></a>
+
+### ![A small footprint](assets/heading-a-small-footprint.svg)
 
 The Windows installer is **9.86 MB**. In our 5 December test, Respond averaged **147 MB of RAM** and **0.018% CPU** at sign-in. The idle server-node used **8.6 MB of RAM** on a 1 GB server. [Benchmarks](benchmarks/README.md)
 
-### Microphone
+<a name="microphone"></a>
+
+### ![Microphone](assets/heading-microphone.svg)
 
 Respond remembers your mic. **Automatic** prefers recognized headsets, then audio interfaces, then the Windows default. Choose a mic under **Settings → Audio**.
 
-### <img src="assets/private-message-lock.svg" width="16" height="16" alt=""> Encrypted private messages
+<a name="encrypted-private-messages"></a>
+
+### ![Encrypted private messages](assets/heading-encrypted-private-messages.svg)
 
 Click an online nickname to send an encrypted message. Respond handles the key exchange for you.
 
-### Keyboard shortcuts
+<a name="keyboard-shortcuts"></a>
 
-| Action | Keys |
-| --- | --- |
-| Mute or unmute mic | Hold <kbd>+</kbd>, press <kbd>M</kbd> |
-| Volume up 5 points | Tap <kbd>+</kbd> |
-| Volume down 5 points | Hold <kbd>+</kbd>, press <kbd>−</kbd> |
+### ![Keyboard shortcuts](assets/heading-keyboard-shortcuts.svg)
+
+| Shortcut | What it does |
+| :--- | :--- |
+| Hold <kbd>+</kbd> and tap <kbd>M</kbd> | Toggle microphone mute |
+| Tap <kbd>+</kbd> | Raise volume by 5 points |
+| Hold <kbd>+</kbd> and tap <kbd>−</kbd> | Lower volume by 5 points |
 
 Chat keeps normal typing. Manage shortcuts under **Settings → General → Keyboard shortcuts**.
 
-## Downloads
+<a name="downloads"></a>
+
+## ![Downloads](assets/heading-downloads.svg)
 
 **Current · 0.5.51**
 
