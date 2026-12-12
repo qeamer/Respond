@@ -28,9 +28,9 @@ Keep voice controls in a slim bar with Mini. Open Standard for voice channels, w
 
 ### ![Ro+ · Keep your voice clear](assets/section-titles/ro-keep-your-voice-clear.svg)
 
-I built Ro+ for Respond to cut noise before Opus encodes your voice. I want quiet words and consonants to come through clearly, with as little delay as possible. In our listening tests, Ro+ cuts mechanical keyboard clicks especially well between words. I'm working on clicks during speech, coughs, sniffing and room echo.
+I built Ro+ for Respond to cut noise before Opus encodes your voice. I want quiet words and consonants to come through clearly, with as little delay as possible. In our listening tests, Ro+ cuts mechanical keyboard clicks especially well between words.
 
-*Developed by Kent Nygjerdet. Kent and Ingvar Sivle tested Ro+ with their own recordings, listening for clicks and unwanted sounds during speech.*
+*Developed by Kent Nygjerdet. Kent and Ingvar Sivle tested Ro+ with their own recordings, listening for clicks and unwanted sounds during speech and still improving the M1 engine.*
 
 <a name="a-small-footprint"></a>
 
