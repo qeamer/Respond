@@ -24,11 +24,7 @@ Keep voice controls in a slim bar with Mini. Open Standard for voice channels, w
 
 ### Ro+ · Keep your voice clear
 
-Ro+ is the noise-reduction engine inside Respond. It works on your device, cleaning up microphone audio before it goes into the call. It combines background-noise filtering, voice detection and short-click suppression, with close attention to delay and quiet word endings.
-
-Mechanical keyboard clicks are already damped very well in our listening tests, including hard keystrokes on their own. Clicks that overlap speech still need work. I keep listening for the little details, especially *t* and *k*, so the voice stays clear as the filter gets stronger.
-
-Next, I want Ro+ to handle typing during speech, coughs, sniffing and room echo more naturally. The goal is simple: let people hear you clearly, even when the room around you is noisy.
+Ro+ cleans up microphone noise on your device before your voice reaches the call. **Mechanical keyboard clicks are already damped very well in our listening tests.** We’re working on clicks during speech, coughs, sniffing and room echo, while keeping your voice clear and delay low.
 
 Development support · Ingvar Sivle.
 
