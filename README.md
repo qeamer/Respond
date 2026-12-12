@@ -50,11 +50,11 @@ In chat, these keys type normally. Find Windows shortcuts under **Settings → G
 
 **Current · 0.5.43**
 
-[Windows installer](https://github.com/qeamer/Respond/releases/download/v0.5.43/Respond-Setup-0.5.43.exe) · [Linux server-node](https://github.com/qeamer/Respond/releases/download/v0.5.43/respond-node-0.5.43-linux-amd64)
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.43/Respond-Setup-0.5.43.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.5.43 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.43/respond-node-0.5.43-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.5.43 Linux server-node for x64"></a>
 
 **Previous · 0.5.42**
 
-[Windows installer](https://github.com/qeamer/Respond/releases/download/v0.5.42/Respond-Setup-0.5.42.exe) · [Linux server-node](https://github.com/qeamer/Respond/releases/download/v0.5.42/respond-node-0.5.42-linux-amd64)
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.42/Respond-Setup-0.5.42.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.5.42 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.42/respond-node-0.5.42-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.5.42 Linux server-node for x64"></a>
 
 The Windows installer is unsigned, so Windows may show an unknown-publisher warning. To host your own node, follow the [server setup guide](HOSTING.md).
 
@@ -70,6 +70,6 @@ Your nickname belongs to an account on the server-node you joined. Each server-n
 
 Keep the recovery file private. A shared server password only admits you to the server. Access to a reserved nickname requires a trusted device, a valid recovery code or a link code from a signed-in browser. Email recovery is unavailable. You regain your account, role and access to retained channel messages. Encrypted private-message history stays on the device where it was stored.
 
-[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.43) · [Third-party notices](https://github.com/qeamer/Respond/releases/download/v0.5.0/Third-party-notices.txt)
+[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.43) · [Third-party notices](Third-party-notices.txt)
 
 [Privacy and server operators](PRIVACY.md) · **Support** · Kent Nygjerdet · [qeamer@gmail.com](mailto:qeamer@gmail.com)
