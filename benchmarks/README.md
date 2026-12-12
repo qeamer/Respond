@@ -22,6 +22,7 @@ One fresh-profile run per Windows build on the same 28-thread PC, using the scri
 | --- | ---: | ---: | ---: |
 | Respond 0.5.49 | 146.5 MB | 146.8 MB | 0.007% |
 | Respond 0.5.50 | 138.7 MB | 143.4 MB | 0.018% |
+| Respond 0.5.51 | 151.6 MB | 152.0 MB | 0.007% |
 
 These runs cover sign-in only. The TeamSpeak figures above are from 5 December. A repeat on 12 December required elevation and did not run.
 

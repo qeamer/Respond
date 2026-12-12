@@ -36,7 +36,7 @@ I built Ro+ for Respond to cut noise before Opus encodes your voice. I want quie
 
 ### ![A small footprint](assets/section-titles/a-small-footprint.svg)
 
-The Windows installer is **9.86 MB**. In our 5 December test, Respond averaged **147 MB of RAM** and **0.018% CPU** at sign-in. The idle server-node used **8.6 MB of RAM** on a 1 GB server. [Benchmarks](benchmarks/README.md)
+The Windows installer is **9.86 MB**. On 12 December, Respond 0.5.51 averaged **151.6 MB of RAM** and **0.007% CPU** at the Windows sign-in screen. [Benchmarks](benchmarks/README.md)
 
 <a name="microphone"></a>
 
