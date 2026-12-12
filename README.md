@@ -30,7 +30,7 @@ Keep voice controls in a slim bar with Mini. Open Standard for voice channels, w
 
 I built Ro+ for Respond to cut noise before Opus encodes your voice. I want quiet words and consonants to come through clearly, with as little delay as possible. In our listening tests, Ro+ cuts mechanical keyboard clicks especially well between words. I'm working on clicks during speech, coughs, sniffing and room echo.
 
-*Kent Nygjerdet, Ro+ developer. Ingvar Sivle helped test how it sounds.*
+*Developed by Kent Nygjerdet. Kent and Ingvar Sivle tested Ro+ with their own recordings, listening for keyboard clicks during speech and checking that quiet word endings still came through.*
 
 <a name="a-small-footprint"></a>
 
