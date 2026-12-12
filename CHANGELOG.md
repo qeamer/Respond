@@ -2,31 +2,31 @@
 
 [Download Respond](https://github.com/qeamer/Respond/releases/latest) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
-## ![0.5.43–0.5.49](assets/releases-0.5.43-0.5.49.svg) · 12 December 2026
+## ![0.5.43–0.5.50](assets/releases-0.5.43-0.5.50.svg) · 12 December 2026
 
-**Screen sharing.** Use the arrow at the bottom right of your shared screen to switch between 1080p, 1440p and 4K while sharing. The menu skips resolutions above the selected source. Files closes when sharing starts. Your camera floats over the shared screen in Standard and Plus. Drag the top-left or bottom-right corner of a camera preview to resize it. Drag the picture itself to move it. Use the arrow to hide it. On Windows, the picker opens in the middle of the display and Respond stays visible when sharing starts.
+![Screen sharing](assets/topic-screen-sharing.svg) Open the dark quality menu at the bottom right of your shared screen to switch between 1080p, 1440p and 4K while sharing. The menu skips resolutions above the selected source. Files closes when sharing starts. Your camera floats over the shared screen in Standard and Plus. Drag the top-left or bottom-right corner of a camera preview to resize it. Drag the picture itself to move it. Use the arrow to hide it. On Windows, resizing pauses while you choose a screen. The picker opens in the middle of the display and Respond stays visible when sharing starts.
 
 After an hour of inactivity, Respond moves you to AFK.
 
-**Mini and sign-in.** Mini clears hidden lists and pauses call diagnostics and visual meters while your voice stays connected. Settings load when you first open them. Your saved mic and volume settings apply as soon as you connect.
+![Mini and sign-in](assets/topic-mini-and-sign-in.svg) Mini clears hidden lists and pauses call diagnostics and visual meters while your voice stays connected. Settings load when you first open them. Your saved mic and volume settings apply as soon as you connect.
 
 The sign-in logo has a soft red echo that stops when you connect and respects reduced motion. Saved servers and channel members have clearer arrows. We also tested Windows updates and nickname recovery after a clean install.
 
 ## ![0.5.40–0.5.42](assets/releases-0.5.40-0.5.42.svg) · 11 December 2026
 
-**Your nickname.** Windows reminds you to save a recovery file. It can also help you get your nickname back if Windows can no longer read the old device key. We tested the update from 0.5.41 to 0.5.42 and recovery after a clean install. [How to keep your nickname](README.md#keep-your-nickname)
+![Your nickname](assets/topic-your-nickname.svg) Windows reminds you to save a recovery file. It can also help you get your nickname back if Windows can no longer read the old device key. We tested the update from 0.5.41 to 0.5.42 and recovery after a clean install.
 
-**Your microphone.** Audio settings have clearer device names and red level meters. Recognized built-in laptop mics start at 30% sensitivity. Change it once and Respond remembers it for that mic. Call diagnostics now follow the active audio connection as people join or leave.
+![Your microphone](assets/topic-your-microphone.svg) Audio settings have clearer device names and red level meters. Recognized built-in laptop mics start at 30% sensitivity. Change it once and Respond remembers it for that mic. Call diagnostics now follow the active audio connection as people join or leave.
 
-**Screen sharing.** Choose **Source** to share at your screen’s own resolution, with a target of 30 fps. In our test the viewer received 1080p and 1440p at 29.9 fps, and 4K at 18.9 fps. [Screen sharing results](benchmarks/README.md#source-screen-sharing)
+![Screen sharing](assets/topic-screen-sharing.svg) Choose **Source** to share at your screen’s own resolution, with a target of 30 fps. In our test the viewer received 1080p and 1440p at 29.9 fps, and 4K at 18.9 fps. [Screen sharing results](benchmarks/README.md#source-screen-sharing)
 
-**Mini and private chat.** Switching to Mini keeps voice connected and stops your camera and screen share. Updated nodes also pause incoming video and shared audio. Click an online nickname to send an encrypted message. Both people and the node need 0.5.40 or later for automatic key exchange.
+![Mini and private chat](assets/topic-mini-and-private-chat.svg) Switching to Mini keeps voice connected and stops your camera and screen share. Updated nodes also pause incoming video and shared audio. Click an online nickname to send an encrypted message. Both people and the node need 0.5.40 or later for automatic key exchange.
 
 ## ![0.5.37–0.5.39](assets/releases-0.5.37-0.5.39.svg) · 10 December 2026
 
 Saved servers are together in the sign-in menu. From 0.5.39, you can save a single-use recovery code to disk and use it after reinstalling on a node that supports recovery.
 
-Screen shares open in fullscreen. You can move or hide the cameras and collapse the participant list. We also fixed window restore and the camera preview, tidied up Plus and updated translations.
+![Screen shares open in fullscreen](assets/topic-screen-shares-open-in-fullscreen.svg) You can move or hide the cameras and collapse the participant list. We also fixed window restore and the camera preview, tidied up Plus and updated translations.
 
 Channel chat shows who connects, who arrives in your channel and who moved you. The default rooms are called Room.1 through Room.4. Pinned posts show who wrote them, and you can follow their links with the keyboard.
 
