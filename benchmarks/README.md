@@ -96,13 +96,15 @@ These are prototypes. The 0.5.53 release keeps the existing voice path.
 
 - **Playback.** On one Windows PC with a wired G6 headset, the three-packet receiver measured 156.27 ms from microphone to earcup. The regular path measured 181.88 ms in that run. We used test tones with the game closed.
 - **Sending.** With the same filtered recordings sent to five local receivers, 10 ms low-delay Opus at 96 kbit/s delivered samples 3.99 ms earlier on average than the browser. The median difference was zero. This test stopped at packet arrival. The two savings cannot be added together.
-- **Clicks.** In the final run, the estimated click energy during speech rose by 0.74 dB for keyboards and 1.12 dB for mice. We compared opposite-polarity mixes across 12 pairs per group at matched voice levels in the 3–12 kHz band. A listening test is still needed to judge audibility.
+- **Clicks.** In the final run, the estimated click energy during speech rose by 0.74 dB for keyboards and 1.12 dB for mice. We compared opposite-polarity mixes across 12 pairs per group at matched voice levels in the 3–12 kHz band. We also measured the full voice and click together over the same 44 ms in each positive-polarity mix. After matching the voice level, the median absolute change was 0.08 dB for keyboards and 0.06 dB for mice. These measurements alone cannot tell us whether someone hears the difference.
 
 ### Network ping to the server-node
 
 11 December 2026 · A Windows PC sent two short sets of ICMP probes to the production server-node. In the first set, 11 of 12 probes returned, with a median of 19 ms. In the repeat, all 30 returned, with a median of **19 ms**, a 95th percentile of **20 ms** and a maximum of **25 ms**. These figures describe one connection at one point in time. A call on three home networks will measure its actual WebRTC routes and media packet loss separately.
 
 ## Planned tests
+
+- **Call comparisons.** Use the same microphone, network route where possible, playback level and background game audio. Measure microphone-to-headset delay, then compare how many words listeners understand without knowing which app they hear.
 
 - **Voice and mode changes.** On two Windows clients, have one person speak while switching between Standard and Mini. Ask the listener to note any click or missing word. Then have the listener mute and unmute their own mic with **+M** while the other person keeps talking.
 - **Group screen sharing.** Have three people on different home networks share for ten minutes. Read small text, watch motion, reconnect one client and adjust each share’s volume while someone speaks.

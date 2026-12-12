@@ -25,6 +25,7 @@
 
 ### ![During a call](assets/section-titles/roadmap-during-a-call.svg)
 
+- Make window controls announce their names in the selected language to screen readers.
 - Keep the selected screen and each camera’s size and position when someone starts or stops sharing.
 - Make calls more reliable on Linux, iPhone and Android, especially when a phone locks or you use push-to-talk.
 
