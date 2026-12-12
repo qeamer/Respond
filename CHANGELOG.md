@@ -2,6 +2,10 @@
 
 [Download Respond](https://github.com/qeamer/Respond/releases/latest) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
+## 0.5.46 · 12 December 2026
+
+Your camera now floats over your shared screen in Standard and Plus. Move it out of the way, or hide it with the arrow. Respond stays visible when you start sharing on Windows.
+
 ## 0.5.45 · 12 December 2026
 
 The Windows screen picker now opens in the middle of your display. When you hide your camera during a share, the arrow to bring it back stays at the bottom in Standard and Plus. We also fixed the broken arrows next to saved servers and channel members.

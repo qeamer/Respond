@@ -3,8 +3,8 @@
 From the download directory:
 
 ```sh
-chmod +x respond-node-0.5.45-linux-amd64
-./respond-node-0.5.45-linux-amd64 -addr 127.0.0.1:8080 -db ./respond.db
+chmod +x respond-node-0.5.46-linux-amd64
+./respond-node-0.5.46-linux-amd64 -addr 127.0.0.1:8080 -db ./respond.db
 ```
 
 To appoint the first owner on a new, empty server, start it privately with `-first-owner` and a private setup password in `RESPOND_SERVER_PASSWORD`. Sign in with your own nickname first. Restart without the flag and change the server password before inviting others. Owners and admins can assign moderators from the connection indicator context menu. Moderators can move guests between channels.
