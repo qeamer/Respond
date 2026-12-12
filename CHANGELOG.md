@@ -2,6 +2,10 @@
 
 [Download Respond](https://github.com/qeamer/Respond/releases/latest) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
+## 0.5.45 · 12 December 2026
+
+The Windows screen picker now opens in the middle of your display. When you hide your camera during a share, the arrow to bring it back stays at the bottom in Standard and Plus. We also fixed the broken arrows next to saved servers and channel members.
+
 ## 0.5.44 · 12 December 2026
 
 The plus sign at sign-in now carries a slow red echo. The wordmark glows softly and the Connect button picks up the same red. The animations stop once you sign in and respect reduced motion.
