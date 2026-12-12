@@ -25,19 +25,12 @@ Keep voice controls in a slim bar with Mini. Open Standard for voice channels, w
 Ro+ development support: Ingvar Sivle.
 
 ### A small footprint
-The Respond 0.5.48 Windows download is **9.86 MB**. At sign-in, version 0.5.0 averaged **147 MB of RAM** and **0.018% CPU**.
 
-In a separate test on the same PC, Respond’s release candidate used **58% less RAM** than TeamSpeak 6 at sign-in. [Windows test results](benchmarks/README.md)
+The Windows installer is **9.86 MB**. In our 5 December test, Respond averaged **147 MB of RAM** and **0.018% CPU** at sign-in. The idle server-node used **8.6 MB of RAM** on a 1 GB server. [Benchmarks](benchmarks/README.md)
 
-### Hosting on 1 GB of RAM
-Our test server-node has **1 GB of RAM**. When idle, the Respond service averaged **8.6 MB of RAM** and **0.014% of one vCPU**. [Server-node measurements](benchmarks/README.md#dedicated-server-node)
+### Microphone
 
-In a separate five-minute test, **64 bots** switched channels and sent messages. All **81,792 expected updates** reached their recipients.
-
-### Microphone and playback
-Respond uses your saved microphone first. In **Automatic** mode it prefers recognized headsets such as SteelSeries Arctis and HyperX Cloud, then other headset-labelled inputs, then microphone inputs on recognized audio interfaces such as Sound Blaster and Focusrite Scarlett. If it finds no preferred input, it follows the Windows default. You can choose the microphone yourself under **Settings → Audio**.
-
-With an analogue headset plugged into a USB sound card, Respond sees the input name the driver reports. For example, a headset on a Sound BlasterX G6 can appear as **External Mic (Sound BlasterX G6)**. Windows manages the audio driver.
+Respond remembers your mic. **Automatic** prefers recognized headsets, then audio interfaces, then the Windows default. Choose a mic under **Settings → Audio**.
 
 <img src="assets/keyboard-shortcuts.png" width="780" alt="Hold + and press M to mute your mic. Tap + to raise volume by five points. Hold + and press − to lower it by five points.">
 
@@ -69,13 +62,10 @@ The Android APK opens your server’s HTTPS address in your browser. On iPhone, 
 
 ## Keep your nickname
 
-Your nickname belongs to an account on the server-node you joined. Each server-node manages its own accounts.
+On your own PC, select **Remember me on this PC** to keep your nickname after a restart.
 
-1. **When you join**, use **Remember me on this PC** on your own Windows PC. After an ordinary restart, select the saved server to return with your device credential.
-2. **Before you reinstall**, sign in to that server, open **Settings → General → Create recovery code**, and save the text file somewhere you will still have afterward. The file identifies the server and nickname. Creating a new code replaces the previous unused one. This requires a server-node running 0.5.39 or later.
-3. **On a clean installation**, enter the same server address and nickname. Enter the current server password if required, open **Recover nickname / use link code** and paste the saved code. After you get back in, create and save a fresh code for next time.
-
-Keep the recovery file private. A shared server password only admits you to the server. Access to a reserved nickname requires a trusted device, a valid recovery code or a link code from a signed-in browser. Email recovery is unavailable. You regain your account, role and access to retained channel messages. Encrypted private-message history stays on the device where it was stored.
+- **Before reinstalling**, go to **Settings → General → Create recovery code**. Save the file somewhere private you can access afterward.
+- **After reinstalling**, enter the same server and nickname. Choose **Recover nickname / use link code**, paste the code, then save a new one for next time.
 
 [Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.48) · [Third-party notices](Third-party-notices.txt)
 
