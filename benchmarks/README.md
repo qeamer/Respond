@@ -14,6 +14,17 @@
 
 The paired run used separate launches on the same machine. The reduction was `1 − 147.4 / 353.9 = 58.35%`. For the public binary we repeated the Respond side. The paired run has retained summary values only. The [release samples](respond-0.5.json) include timestamps relative to startup sampling, memory, CPU ticks and process counts. Respond's measured executable SHA-256 was `bd8f890488da84d98333ed61aee7db9e44080a71b08b4caf408004a3f830704c`.
 
+### 12 December sign-in check
+
+One fresh-profile run per Windows build on the same 28-thread PC, using the script below. No call or game was running.
+
+| Build | Mean RAM | Peak RAM | Mean CPU |
+| --- | ---: | ---: | ---: |
+| Respond 0.5.49 | 146.5 MB | 146.8 MB | 0.007% |
+| Respond 0.5.50 | 138.7 MB | 143.4 MB | 0.018% |
+
+These runs cover sign-in only. The TeamSpeak figures above are from 5 December. A repeat on 12 December required elevation and did not run.
+
 ### Repeat the test
 
 Use PowerShell 7 on Windows. Close any running copy of the selected client, install each client normally, and run the following separately:
