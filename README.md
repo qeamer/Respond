@@ -24,7 +24,7 @@ Keep voice controls in a slim bar with Mini. Open Standard for voice channels, w
 
 ### Ro+ · Keep your voice clear
 
-Ro+ cleans up microphone noise on your device before your voice reaches the call. **Mechanical keyboard clicks are already damped very well in our listening tests.** We’re working on clicks during speech, coughs, sniffing and room echo, while keeping your voice clear and delay low.
+**Mechanical keyboard clicks are already damped very well in our listening tests.** We’re working on clicks during speech, coughs, sniffing and room echo, while keeping your voice clear and delay low.
 
 Development support · Ingvar Sivle.
 
