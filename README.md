@@ -32,9 +32,15 @@ The Windows installer is **9.86 MB**. In our 5 December test, Respond averaged *
 
 Respond remembers your mic. **Automatic** prefers recognized headsets, then audio interfaces, then the Windows default. Choose a mic under **Settings → Audio**.
 
-<img src="assets/keyboard-shortcuts.png" width="780" alt="Hold + and press M to mute your mic. Tap + to raise volume by five points. Hold + and press − to lower it by five points.">
+### Keyboard shortcuts
 
-In chat, these keys type normally. Find Windows shortcuts under **Settings → General → Keyboard shortcuts**.
+| Action | Keys |
+| --- | --- |
+| Mute or unmute mic | Hold <kbd>+</kbd>, press <kbd>M</kbd> |
+| Volume up 5 points | Tap <kbd>+</kbd> |
+| Volume down 5 points | Hold <kbd>+</kbd>, press <kbd>−</kbd> |
+
+Chat keeps normal typing. Manage shortcuts under **Settings → General → Keyboard shortcuts**.
 
 ## Downloads
 
@@ -45,14 +51,6 @@ In chat, these keys type normally. Find Windows shortcuts under **Settings → G
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.48/respond-0.5.48-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.48/respond-test_0.5.48-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
 
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.48/Respond-Android-0.5.48.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
-
-**Previous · 0.5.47**
-
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.47/Respond-Setup-0.5.47.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.5.47 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.47/respond-node-0.5.47-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.5.47 Linux server-node for x64"></a>
-
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.47/respond-0.5.47-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.47/respond-test_0.5.47-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
-
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.47/Respond-Android-0.5.47.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a>
 
 The Windows installer is unsigned, so Windows may show an unknown-publisher warning. To host your own node, follow the [server setup guide](HOSTING.md).
 
