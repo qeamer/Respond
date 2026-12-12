@@ -2,6 +2,10 @@
 
 [Download Respond](https://github.com/qeamer/Respond/releases/latest) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
+## 0.5.44 · 12 December 2026
+
+The plus sign at sign-in now carries a slow red echo. The wordmark glows softly and the Connect button picks up the same red. The animations stop once you sign in and respect reduced motion.
+
 ## 0.5.43 · 12 December 2026
 
 Settings now load the first time you open them. Your saved mic and volume settings still apply as soon as you connect.

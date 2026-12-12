@@ -25,7 +25,7 @@ Keep voice controls in a slim bar with Mini. Open Standard for voice channels, w
 Ro+ development support: Ingvar Sivle.
 
 ### A small footprint
-The Respond 0.5.43 Windows download is **9.85 MB**. At sign-in, version 0.5.0 averaged **147 MB of RAM** and **0.018% CPU**.
+The Respond 0.5.44 Windows download is **9.86 MB**. At sign-in, version 0.5.0 averaged **147 MB of RAM** and **0.018% CPU**.
 
 In a separate test on the same PC, Respond’s release candidate used **58% less RAM** than TeamSpeak 6 at sign-in. [Windows test results](benchmarks/README.md)
 
@@ -45,21 +45,25 @@ In chat, these keys type normally. Find Windows shortcuts under **Settings → G
 
 ## Downloads
 
-**Current · 0.5.43**
+**Current · 0.5.44**
+
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.44/Respond-Setup-0.5.44.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.5.44 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.44/respond-node-0.5.44-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.5.44 Linux server-node for x64"></a>
+
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.44/respond-0.5.44-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.44/respond-test_0.5.44-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
+
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.44/Respond-Android-0.5.44.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
+
+**Previous · 0.5.43**
 
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.43/Respond-Setup-0.5.43.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.5.43 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.43/respond-node-0.5.43-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.5.43 Linux server-node for x64"></a>
 
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.43/respond-0.5.43-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.43/respond-test_0.5.43-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.43/Respond-Android-0.5.43.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
-
-**Previous · 0.5.42**
-
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.42/Respond-Setup-0.5.42.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.5.42 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.42/respond-node-0.5.42-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.5.42 Linux server-node for x64"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.43/Respond-Android-0.5.43.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a>
 
 The Windows installer is unsigned, so Windows may show an unknown-publisher warning. To host your own node, follow the [server setup guide](HOSTING.md).
 
-Arch and Ubuntu include the x64 node and a browser launcher. In your download folder, run `sudo pacman -U ./respond-0.5.43-1-x86_64.pkg.tar.gz` on Arch or `sudo apt install ./respond-test_0.5.43-1_amd64.deb` on Ubuntu. Open Respond from the desktop app menu.
+Arch and Ubuntu include the x64 node and a browser launcher. In your download folder, run `sudo pacman -U ./respond-0.5.44-1-x86_64.pkg.tar.gz` on Arch or `sudo apt install ./respond-test_0.5.44-1_amd64.deb` on Ubuntu. Open Respond from the desktop app menu.
 
 The Android APK opens your server’s HTTPS address in your browser. On iPhone, add the web app to your Home Screen. Mobile call testing is still in progress.
 
@@ -73,6 +77,6 @@ Your nickname belongs to an account on the server-node you joined. Each server-n
 
 Keep the recovery file private. A shared server password only admits you to the server. Access to a reserved nickname requires a trusted device, a valid recovery code or a link code from a signed-in browser. Email recovery is unavailable. You regain your account, role and access to retained channel messages. Encrypted private-message history stays on the device where it was stored.
 
-[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.43) · [Third-party notices](Third-party-notices.txt)
+[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.44) · [Third-party notices](Third-party-notices.txt)
 
 [Privacy and server operators](PRIVACY.md) · **Support** · Kent Nygjerdet · [qeamer@gmail.com](mailto:qeamer@gmail.com)
