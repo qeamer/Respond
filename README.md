@@ -18,11 +18,19 @@ Keep voice controls in a slim bar with Mini. Open Standard for voice channels, w
   </tr>
 </table>
 
-<img src="assets/focused-voice.png" width="240" alt="Ro+ · Focused Voice">
+<p align="center">
+  <img src="assets/focused-voice.png" width="460" alt="Ro+ · Focused Voice">
+</p>
 
-**Ro+ is the noise-reduction engine inside Respond.** I spent months developing and listening to it, with one question in mind: can you hear the person clearly when the room gets noisy? Ro+ reduces background sound on the speaker’s device before Opus encodes the audio for the call. I listen for the small sounds at the start and end of words, especially *t* and *k*, when tuning how much noise to remove.
+### Ro+ · Keep your voice clear
 
-Ro+ development support: Ingvar Sivle.
+Ro+ is the noise-reduction engine inside Respond. It works on your device, cleaning up microphone audio before it goes into the call. It combines background-noise filtering, voice detection and short-click suppression, with close attention to delay and quiet word endings.
+
+Mechanical keyboard clicks are already damped very well in our listening tests, including hard keystrokes on their own. Clicks that overlap speech still need work. I keep listening for the little details, especially *t* and *k*, so the voice stays clear as the filter gets stronger.
+
+Next, I want Ro+ to handle typing during speech, coughs, sniffing and room echo more naturally. The goal is simple: let people hear you clearly, even when the room around you is noisy.
+
+Development support · Ingvar Sivle.
 
 ### A small footprint
 
