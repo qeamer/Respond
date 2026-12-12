@@ -90,6 +90,14 @@ In six separate local calls using recorded speech, the mean receive buffer was *
 
 These idle results cover one PC and its local audio path. The next comparison measures game load and the network route separately. [Upcoming voice test](#planned-tests)
 
+### Local audio experiments · 12 December
+
+These are prototypes. The 0.5.53 release keeps the existing voice path.
+
+- **Playback.** On one Windows PC with a wired G6 headset, the three-packet receiver measured 156.27 ms from microphone to earcup. The regular path measured 181.88 ms in that run. We used test tones with the game closed.
+- **Sending.** With the same filtered recordings sent to five local receivers, 10 ms low-delay Opus at 96 kbit/s delivered samples 3.99 ms earlier on average than the browser. The median difference was zero. This test stopped at packet arrival. The two savings cannot be added together.
+- **Clicks.** In the final run, the estimated click energy during speech rose by 0.74 dB for keyboards and 1.12 dB for mice. We compared opposite-polarity mixes across 12 pairs per group at matched voice levels in the 3–12 kHz band. A listening test is still needed to judge audibility.
+
 ### Network ping to the server-node
 
 11 December 2026 · A Windows PC sent two short sets of ICMP probes to the production server-node. In the first set, 11 of 12 probes returned, with a median of 19 ms. In the repeat, all 30 returned, with a median of **19 ms**, a 95th percentile of **20 ms** and a maximum of **25 ms**. These figures describe one connection at one point in time. A call on three home networks will measure its actual WebRTC routes and media packet loss separately.

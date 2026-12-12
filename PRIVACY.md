@@ -4,6 +4,8 @@ Downloading Respond and joining a voice server are separate steps. GitHub serves
 
 When you join a server, its operator receives your nickname, connection information and the content you choose to share. The operator controls access, logging, retention and any enabled recording. Ask your host for their privacy notice. The client offers microphone, camera and screen sharing. Its Ro+ microphone filter runs locally. WebRTC connection setup may contact a configured STUN service, which can receive your IP address.
 
+For automatic AFK, the Windows app checks how long the session has been idle. The check stays on your PC. The server receives your away status and channel change.
+
 On a shared PC, leave **Remember me on this PC** unchecked. Keep your personal recovery code private. Independent server operators may opt in to reporting aggregate concurrent-session counts.
 
 ## Invitation-only server-node

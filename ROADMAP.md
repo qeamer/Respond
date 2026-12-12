@@ -18,7 +18,7 @@
 ### ![Audio](assets/section-titles/roadmap-audio.svg)
 
 - Improve headset recovery across sleep and wake on different devices.
-- Soften keyboard clicks during speech and reduce room echo while keeping quiet word endings clear.
+- Soften mouse and keyboard clicks during speech without losing quiet consonants. Reduce room echo and hiss in pauses.
 - Let people record a short mic test and hear the same clip with Ro+ on and off. Keep it on the device and discard it when the test closes.
 
 <a name="during-a-call"></a>
