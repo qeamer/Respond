@@ -48,6 +48,10 @@ Each client received measurable decoded audio from both peers. All six incoming 
 Process CPU and resident memory were sampled once per second. Packet and frame counts are differences between receiver WebRTC statistics taken before and after each phase. The 720p figure describes the generated source. Receiver pixel dimensions, text readability, 1440p and 4K were not measured. The [planned group call](#planned-tests) covers three separate home connections.
 
 
+### Switching resolution during a share
+
+12 December 2026 · 0.5.47. Two Edge clients on one Windows PC connected through a local server-node. The sender shared a moving 4K test tab. The receiver decoded **1920 × 1080 → 2560 × 1440 → 3840 × 2160 → 1920 × 1080** on the same stream. At each step the inbound frame counter advanced and the video element matched the decoded frame dimensions. With a 1080p source the menu disabled 1440p and 4K. With a 1440p source it disabled 4K.
+
 ### Source screen sharing
 
 11 December 2026 · 0.5.41 client code via the production server-node. Two Edge clients ran on one Windows PC and one internet connection. One shared a browser tab with static text and moving rectangles. The other measured inbound video after a six-second warm-up. FPS is the number of newly decoded frames divided by elapsed time.

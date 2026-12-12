@@ -2,9 +2,9 @@
 
 [Download Respond](https://github.com/qeamer/Respond/releases/latest) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
-## ![0.5.43–0.5.46](assets/releases-0.5.43-0.5.46.svg) · 12 December 2026
+## ![0.5.43–0.5.47](assets/releases-0.5.43-0.5.47.svg) · 12 December 2026
 
-**Screen sharing.** Your camera floats over the shared screen in Standard and Plus. Move it or tuck it away with the arrow. On Windows, the picker opens in the middle of the display and Respond stays visible when sharing starts.
+**Screen sharing.** Use the arrow next to Screen to switch between 1080p, 1440p and 4K while sharing. The menu skips resolutions above the selected source. Files closes when sharing starts. Your camera floats over the shared screen in Standard and Plus. Move it or tuck it away with the arrow. On Windows, the picker opens in the middle of the display and Respond stays visible when sharing starts.
 
 **Mini and sign-in.** Mini clears hidden lists and pauses call diagnostics and visual meters while your voice stays connected. Settings load when you first open them. Your saved mic and volume settings apply as soon as you connect.
 
