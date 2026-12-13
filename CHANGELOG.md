@@ -2,6 +2,12 @@
 
 [Download Respond](https://github.com/qeamer/Respond/releases/latest) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
+## ![0.5.54](assets/release-054.svg) · 13 December 2026
+
+Respond recognizes more headsets and built-in microphones. If a saved speaker gets a new device ID, Respond can find it again by its unique name.
+
+When packets go missing, Respond lowers the microphone bitrate to keep voice flowing. After 30 seconds of low loss, it restores your chosen rate.
+
 ## ![0.5.43–0.5.53](assets/releases-0.5.43-0.5.53.svg) · 12 December 2026
 
 ![Screen sharing](assets/topic-screen-sharing.svg) Open the dark quality menu at the bottom right of your shared screen to switch between 1080p, 1440p and 4K while sharing. The menu skips resolutions above the selected source. Files closes when sharing starts. Your camera floats over the shared screen in Standard and Plus. Drag the top-left or bottom-right corner of a camera preview to resize it. Drag the picture itself to move it. Use the arrow to hide it. On Windows, resizing pauses while you choose a screen. The picker opens in the middle of the display and Respond stays visible when sharing starts.
