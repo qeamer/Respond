@@ -2,9 +2,9 @@
 
 [Download Respond](https://github.com/qeamer/Respond/releases/latest) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
-## ![0.5.54–0.5.55](assets/releases-0.5.54-0.5.55.svg) · 13 December 2026
+## ![0.5.54–0.5.56](assets/releases-0.5.54-0.5.56.svg) · 13 December 2026
 
-Noise suppression now has one switch. Turn it off to bypass both Ro+ and the extra filter. With it on, the filter eases off for quiet speech and soft word endings. Ro+ stays at 8 ms.
+Noise suppression now has one switch. Turn it off to bypass both Ro+ and the extra filter. The microphone filter now fades out more gently after quiet speech to help keep word endings clear. Ro+ stays at 8 ms.
 
 Respond recognizes more headsets and built-in microphones. If a saved speaker gets a new device ID, Respond can find it again by its unique name.
 
