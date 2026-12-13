@@ -3,7 +3,7 @@
   <img src="assets/respond-hero-light.png" alt="Respond+ voice chat for gaming and meetings, in Mini, Standard and Plus modes.">
 </picture>
 
-Keep voice controls in a slim bar with Mini. Open Standard for voice channels, webcam, chat and screen sharing. Plus adds meeting tools for tasks, polls and decisions.
+[![Respond features and a historical sign-in RAM comparison. Open the Windows benchmark for details.](assets/overview.svg)](benchmarks/README.md#windows-idle)
 
 **[Download Respond](#downloads)**　·　[Changelog](CHANGELOG.md)　·　[Roadmap](ROADMAP.md)
 
