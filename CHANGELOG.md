@@ -2,7 +2,11 @@
 
 [Download Respond](https://github.com/qeamer/Respond/releases/latest) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
-## ![0.5.57–0.5.58](assets/releases-0.5.57-0.5.58.svg) · 16 December 2026
+## ![0.5.57–0.5.59](assets/releases-0.5.57-0.5.59.svg) · 16 December 2026
+
+Drag a corner to resize someone else’s camera over a shared screen in Standard or Plus. Right-click your own preview to hide it while you keep sharing.
+
+You can open your inbox while sharing. Message text and photos stay hidden by default, and masked messages stay unread.
 
 Small gray notes in chat show who joined the lobby, came into your channel or left the server. They work in all eight languages and keep your place when you’re reading older messages.
 
