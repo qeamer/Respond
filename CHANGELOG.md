@@ -2,7 +2,9 @@
 
 [Download Respond](https://github.com/qeamer/Respond/releases/latest) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
-## ![0.5.57–0.5.62](assets/releases-0.5.57-0.5.62.svg) · 16 December 2026
+## ![0.5.57–0.5.63](assets/releases-0.5.57-0.5.63.svg) · 16 December 2026
+
+**Windows file uploads.** Fixed a crash when returning from the file picker in **Files → Upload**. You can double-click a file, select Open or cancel and stay connected.
 
 Right-click your screen share to switch windows or screens. Cancel and your current share stays live. Respond now starts at up to 1440p and 30 fps.
 
