@@ -2,6 +2,12 @@
 
 [Download Respond](https://github.com/qeamer/Respond/releases/latest) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
+## ![0.5.57](assets/releases-0.5.57.svg) · 16 December 2026
+
+Clear a channel on this device without removing pinned messages or changing what others see. You can also delete a private conversation locally.
+
+The new dark theme brings a lowercase logo, clearer camera and sharing controls, and a send button. We fixed translations and made more room for longer labels in narrow windows.
+
 ## ![0.5.54–0.5.56](assets/releases-0.5.54-0.5.56.svg) · 13 December 2026
 
 Noise suppression now has one switch. Turn it off to bypass both Ro+ and the extra filter. The microphone filter now fades out more gently after quiet speech to help keep word endings clear. Ro+ stays at 8 ms.
