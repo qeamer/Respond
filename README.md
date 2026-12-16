@@ -66,20 +66,20 @@ Chat keeps normal typing. Manage shortcuts under **Settings → General → Keyb
 
 ## ![Downloads](assets/section-titles/downloads.svg)
 
-**Current · 0.5.60**
+**Current · 0.5.61**
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.60/Respond-Setup-0.5.60.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.5.60 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.60/respond-node-0.5.60-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.5.60 Linux server-node for x64"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.61/Respond-Setup-0.5.61.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.5.61 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.61/respond-node-0.5.61-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.5.61 Linux server-node for x64"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.60/respond-0.5.60-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.60/respond-test_0.5.60-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.61/respond-0.5.61-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.61/respond-test_0.5.61-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.60/Respond-Android-0.5.60.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.61/Respond-Android-0.5.61.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
 
 The Windows installer is unsigned, so Windows may show an unknown-publisher warning. To host your own node, follow the [server setup guide](HOSTING.md).
 
-Arch and Ubuntu include the x64 node and a browser launcher. In your download folder, run `sudo pacman -U ./respond-0.5.60-1-x86_64.pkg.tar.gz` on Arch or `sudo apt install ./respond-test_0.5.60-1_amd64.deb` on Ubuntu. Open Respond from the desktop app menu.
+Arch and Ubuntu include the x64 node and a browser launcher. In your download folder, run `sudo pacman -U ./respond-0.5.61-1-x86_64.pkg.tar.gz` on Arch or `sudo apt install ./respond-test_0.5.61-1_amd64.deb` on Ubuntu. Open Respond from the desktop app menu.
 
 The Android APK opens your server’s HTTPS address in your browser. On iPhone, add the web app to your Home Screen. Mobile call testing is still in progress.
 
-[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.60) · [Third-party notices](Third-party-notices.txt)
+[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.61) · [Third-party notices](Third-party-notices.txt)
 
 [Privacy and server operators](PRIVACY.md) · **Support** · Kent Nygjerdet · [qeamer@gmail.com](mailto:qeamer@gmail.com)

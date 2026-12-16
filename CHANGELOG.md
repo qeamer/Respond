@@ -2,7 +2,11 @@
 
 [Download Respond](https://github.com/qeamer/Respond/releases/latest) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
-## ![0.5.57–0.5.60](assets/releases-0.5.57-0.5.60.svg) · 16 December 2026
+## ![0.5.57–0.5.61](assets/releases-0.5.57-0.5.61.svg) · 16 December 2026
+
+You can start sharing as soon as you join. Right-click a shared screen to adjust its volume without changing voice levels.
+
+Open a camera in its own window to move it off the shared screen. Camera and sharing sounds are quieter. On Windows, cancelling the picker keeps Respond on the same monitor.
 
 When you share your screen in Standard or Plus, both cameras sit over the picture. Move either camera or drag any corner to resize it.
 
