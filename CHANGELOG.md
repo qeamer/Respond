@@ -2,11 +2,13 @@
 
 [Download Respond](https://github.com/qeamer/Respond/releases/latest) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
-## ![0.5.57](assets/releases-0.5.57.svg) · 16 December 2026
+## ![0.5.57–0.5.58](assets/releases-0.5.57-0.5.58.svg) · 16 December 2026
 
-Clear a channel on this device without removing pinned messages or changing what others see. You can also delete a private conversation locally.
+Small gray notes in chat show who joined the lobby, came into your channel or left the server. They work in all eight languages and keep your place when you’re reading older messages.
 
-The new dark theme brings a lowercase logo, clearer camera and sharing controls, and a send button. We fixed translations and made more room for longer labels in narrow windows.
+Clear channel history on your device and keep pinned messages. You can also remove a private conversation locally.
+
+The panels are a little lighter, the toolbar icons are clearer and the paperclip is for attachments. Nicknames and buttons now use the same Respond red. We also fixed the check mark on poll answers and made room for longer translations.
 
 ## ![0.5.54–0.5.56](assets/releases-0.5.54-0.5.56.svg) · 13 December 2026
 
