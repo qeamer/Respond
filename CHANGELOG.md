@@ -2,9 +2,11 @@
 
 [Download Respond](https://github.com/qeamer/Respond/releases/latest) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
-## ![0.5.57–0.5.59](assets/releases-0.5.57-0.5.59.svg) · 16 December 2026
+## ![0.5.57–0.5.60](assets/releases-0.5.57-0.5.60.svg) · 16 December 2026
 
-Drag a corner to resize someone else’s camera over a shared screen in Standard or Plus. Right-click your own preview to hide it while you keep sharing.
+When you share your screen in Standard or Plus, both cameras sit over the picture. Move either camera or drag any corner to resize it.
+
+If you both share, each screen gets half the space. Drag the divider to give one more room, or double-click it to reset. Only your view changes. Right-click your own preview to hide it while you keep sharing.
 
 You can open your inbox while sharing. Message text and photos stay hidden by default, and masked messages stay unread.
 
