@@ -2,9 +2,12 @@
 
 [Download Respond](https://github.com/qeamer/Respond/releases/latest) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
-## ![0.5.68](assets/releases-0.5.68.svg) · 17 December 2026
+## ![0.5.69](assets/releases-0.5.69.svg) · 17 December 2026
 
-- **Quieter notifications.** Softer sounds for connecting, joining a channel, errors, private messages, cameras and screen sharing. Regular chat and Pling pling! keep their familiar levels.
+- **Plus.** Create tasks, polls and decisions for each channel. Mark tasks complete or change your vote. Authors and admins can edit or delete entries. Editing a poll resets its votes. Update the server-node as well as the client.
+- **Chat.** Adjust the height in 30 px steps in Standard and Plus.
+
+- **0.5.68 · Quieter notifications.** Softer sounds for connecting, joining a channel, errors, private messages, cameras and screen sharing. Regular chat and Pling pling! keep their familiar levels.
 
 - **0.5.67 · Chat images.** Select one or more images with the paperclip to send them immediately. Pasted images still wait for confirmation. Incoming images stay in chat and enlarge on hover. A short chime alerts you to a new batch when sounds are enabled.
 
