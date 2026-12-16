@@ -2,7 +2,11 @@
 
 [Download Respond](https://github.com/qeamer/Respond/releases/latest) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
-## ![0.5.57–0.5.61](assets/releases-0.5.57-0.5.61.svg) · 16 December 2026
+## ![0.5.57–0.5.62](assets/releases-0.5.57-0.5.62.svg) · 16 December 2026
+
+Right-click your screen share to switch windows or screens. Cancel and your current share stays live. Respond now starts at up to 1440p and 30 fps.
+
+For game audio, share the game window and select window audio if available. Full-screen shares leave out system sound so your friends won’t hear themselves. If a camera or share fails to appear, Respond retries automatically.
 
 You can start sharing as soon as you join. Right-click a shared screen to adjust its volume without changing voice levels.
 
