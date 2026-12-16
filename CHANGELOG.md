@@ -2,8 +2,9 @@
 
 [Download Respond](https://github.com/qeamer/Respond/releases/latest) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
-## ![0.5.57–0.5.65](assets/releases-0.5.57-0.5.65.svg) · 16 December 2026
+## ![0.5.57–0.5.66](assets/releases-0.5.57-0.5.66.svg) · 16 December 2026
 
+- **Chat images.** Use the paperclip to preview an image before sending. Hover over a thumbnail to enlarge it. Chat expands into unused space below the channels.
 - **Plus.** The channel list is now 240 px wide, giving video and files 60 px more room. Standard stays at 300 px.
 - **Windows.** Fixed a crash when selecting a file in **Files → Upload**. Cancelling the screen picker keeps Respond on the same monitor.
 - **Screen sharing.** Share right after joining at up to 1440p and 30 fps by default. Right-click to switch sources, hide your preview or adjust someone else’s stream volume. Missing video reconnects automatically.
