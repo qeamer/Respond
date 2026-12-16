@@ -2,12 +2,9 @@
 
 [Download Respond](https://github.com/qeamer/Respond/releases/latest) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
-## Unreleased
+## ![0.5.57–0.5.64](assets/releases-0.5.57-0.5.64.svg) · 16 December 2026
 
-**Plus.** The channel list now matches the width of the sidebar in Standard, leaving more room for video.
-
-## ![0.5.57–0.5.63](assets/releases-0.5.57-0.5.63.svg) · 16 December 2026
-
+- **Plus.** The channel list now matches the width of the sidebar in Standard, leaving more room for video.
 - **Windows.** Fixed a crash when selecting a file in **Files → Upload**. Cancelling the screen picker keeps Respond on the same monitor.
 - **Screen sharing.** Share right after joining at up to 1440p and 30 fps by default. Right-click to switch sources, hide your preview or adjust someone else’s stream volume. Missing video reconnects automatically.
 - **Game audio.** Share the game window and select window audio when available. Full-screen sharing leaves out system audio to prevent echo.
