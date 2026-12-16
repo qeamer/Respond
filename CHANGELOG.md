@@ -2,29 +2,18 @@
 
 [Download Respond](https://github.com/qeamer/Respond/releases/latest) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
+## Unreleased
+
+**Plus.** The channel list now matches the width of the sidebar in Standard, leaving more room for video.
+
 ## ![0.5.57–0.5.63](assets/releases-0.5.57-0.5.63.svg) · 16 December 2026
 
-**Windows file uploads.** Fixed a crash when returning from the file picker in **Files → Upload**. You can double-click a file, select Open or cancel and stay connected.
-
-Right-click your screen share to switch windows or screens. Cancel and your current share stays live. Respond now starts at up to 1440p and 30 fps.
-
-For game audio, share the game window and select window audio if available. Full-screen shares leave out system sound so your friends won’t hear themselves. If a camera or share fails to appear, Respond retries automatically.
-
-You can start sharing as soon as you join. Right-click a shared screen to adjust its volume without changing voice levels.
-
-Open a camera in its own window to move it off the shared screen. Camera and sharing sounds are quieter. On Windows, cancelling the picker keeps Respond on the same monitor.
-
-When you share your screen in Standard or Plus, both cameras sit over the picture. Move either camera or drag any corner to resize it.
-
-If you both share, each screen gets half the space. Drag the divider to give one more room, or double-click it to reset. Only your view changes. Right-click your own preview to hide it while you keep sharing.
-
-You can open your inbox while sharing. Message text and photos stay hidden by default, and masked messages stay unread.
-
-Small gray notes in chat show who joined the lobby, came into your channel or left the server. They work in all eight languages and keep your place when you’re reading older messages.
-
-Clear channel history on your device and keep pinned messages. You can also remove a private conversation locally.
-
-The panels are a little lighter, the toolbar icons are clearer and the paperclip is for attachments. Nicknames and buttons now use the same Respond red. We also fixed the check mark on poll answers and made room for longer translations.
+- **Windows.** Fixed a crash when selecting a file in **Files → Upload**. Cancelling the screen picker keeps Respond on the same monitor.
+- **Screen sharing.** Share right after joining at up to 1440p and 30 fps by default. Right-click to switch sources, hide your preview or adjust someone else’s stream volume. Missing video reconnects automatically.
+- **Game audio.** Share the game window and select window audio when available. Full-screen sharing leaves out system audio to prevent echo.
+- **Cameras and layout.** Move, resize or pop out either camera. Drag the divider between two shares to adjust your view. Double-click to reset it. Camera and sharing alerts are quieter.
+- **Chat and privacy.** Private messages stay masked and unread by default while sharing. Clear local channel history without losing pins, or remove a private conversation on this device.
+- **Interface.** Lighter panels, clearer icons and a paperclip for attachments. Quiet chat notices show arrivals and departures in all eight languages.
 
 ## ![0.5.54–0.5.56](assets/releases-0.5.54-0.5.56.svg) · 13 December 2026
 
