@@ -2,6 +2,10 @@
 
 [Download Respond](https://github.com/qeamer/Respond/releases/latest) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
+## ![0.5.67](assets/releases-0.5.67.svg) · 17 December 2026
+
+- **Chat images.** Select one or more images with the paperclip to send them immediately. Pasted images still wait for confirmation. Incoming images stay in chat and enlarge on hover. A short chime alerts you to a new batch when sounds are enabled.
+
 ## ![0.5.57–0.5.66](assets/releases-0.5.57-0.5.66.svg) · 16 December 2026
 
 - **Chat images.** Use the paperclip to preview an image before sending. Hover over a thumbnail to enlarge it. Chat expands into unused space below the channels.
