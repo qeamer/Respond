@@ -3,7 +3,7 @@
   <img src="assets/respond-hero-light.png" alt="Respond+ voice chat for gaming and meetings, in Mini, Standard and Plus modes.">
 </picture>
 
-**Voice chat for your group, on your own server.** Keep Mini open while you play, share your screen in Standard or use Plus for tasks, polls and decisions.
+**Voice chat for your group, on your own server.** Switch to Mini while you play, share your screen in Standard or use Plus for tasks, polls and decisions.
 
 [What's new](CHANGELOG.md) · [Host a server](HOSTING.md) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
@@ -11,19 +11,19 @@
 
 ## ![Downloads](assets/section-titles/downloads.svg)
 
-**Current · 0.5.69**
+**Current · 0.5.70**
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.69/Respond-Setup-0.5.69.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.5.69 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.69/respond-node-0.5.69-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.5.69 Linux server-node for x64"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.70/Respond-Setup-0.5.70.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.5.70 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.70/respond-node-0.5.70-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.5.70 Linux server-node for x64"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.69/respond-0.5.69-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.69/respond-test_0.5.69-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.70/respond-0.5.70-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.70/respond-test_0.5.70-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.69/Respond-Android-0.5.69.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.70/Respond-Android-0.5.70.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
 
-- **Windows x64** · The 10.06 MB installer is unsigned. Windows may show an unknown-publisher warning.
+- **Windows x64** · The 10.43 MB installer is unsigned. Windows may show an unknown-publisher warning.
 - **Linux x64** · Arch and Ubuntu open Respond in your browser. Choose the standalone node for a dedicated server. [Linux setup](HOSTING.md)
 - **Mobile** · Android opens your server in the browser. On iPhone, [add Respond to your Home Screen](IOS.md). Microphone access and background calls depend on the browser and device.
 
-[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.69)
+[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.70)
 
 <a name="inside-respond"></a>
 
@@ -37,6 +37,8 @@
     <td valign="top"><a href="assets/plus.png"><img src="assets/plus.png" width="410" alt="Plus with channel chat and a meeting poll"></a></td>
   </tr>
 </table>
+
+On Windows, press **F9** to step down to Mini and **F10** to return to Standard. The compact bar keeps the same call open. Use **+** to jump straight to Plus.
 
 <p align="center">
   <img src="assets/focused-voice.png" width="460" alt="Ro+ · Focused Voice">
