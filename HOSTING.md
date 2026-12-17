@@ -1,12 +1,30 @@
-# Host a Respond server on Ubuntu
+# Respond on Linux
 
-From the download directory:
+## Join a server on Ubuntu or Arch
+
+Download the package for your desktop from [Downloads](README.md#downloads). Run the matching command in your download folder, then open Respond from the applications menu. Your browser will ask for microphone access.
+
+**Ubuntu x64**
+
+```sh
+sudo apt install ./respond-test_0.5.69-1_amd64.deb
+```
+
+**Arch x64**
+
+```sh
+sudo pacman -U ./respond-0.5.69-1-x86_64.pkg.tar.gz
+```
+
+## Host a dedicated server
+
+Use the standalone Linux x64 binary. For a local check, run these commands in the folder where you want to keep the database. To claim the first owner account, follow the setup steps below before anyone signs in.
 
 ```sh
 chmod +x respond-node-0.5.69-linux-amd64
 ./respond-node-0.5.69-linux-amd64 -addr 127.0.0.1:8080 -db ./respond.db
 ```
 
-To appoint the first owner on a new, empty server, start it privately with `-first-owner` and a private setup password in `RESPOND_SERVER_PASSWORD`. Sign in with your own nickname first. Restart without the flag and change the server password before inviting others. Owners and admins can assign moderators from the connection indicator context menu. Moderators can move guests between channels.
+On a new, empty server, press Ctrl+C to stop the local check. Set a private setup password in `RESPOND_SERVER_PASSWORD` and repeat the last command with `-first-owner` appended. Sign in at `http://127.0.0.1:8080` with your own nickname first. Restart without the flag and change the server password before inviting others. Owners and admins can assign moderators from the connection indicator context menu. Moderators can move guests between channels.
 
 Check `curl -fsS http://127.0.0.1:8080/api/v1/node/health`. For remote users, configure an HTTPS reverse proxy with WebSocket support, a persistent database, a reachable UDP port range for WebRTC media (set `RESPOND_UDP_PORT_RANGE` and allow it through the firewall), a stable secret in `RESPOND_TOKEN_SECRET` and a server password in `RESPOND_SERVER_PASSWORD`. Set `RESPOND_PUBLIC_IP` to the reachable public IP when hosting behind NAT. Use a dedicated service account for continuous hosting. Your server operator manages access and retention. The test server-node is invitation-only.

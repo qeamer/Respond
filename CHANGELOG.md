@@ -1,15 +1,12 @@
 # Changelog
 
-[Download Respond](https://github.com/qeamer/Respond/releases/latest) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
+[Download Respond](README.md#downloads) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
-## ![0.5.69](assets/releases-0.5.69.svg) · 17 December 2026
+## ![0.5.67–0.5.69](assets/releases-0.5.67-0.5.69.svg) · 17 December 2026
 
-- **Plus.** Create tasks, polls and decisions for each channel. Mark tasks complete or change your vote. Authors and admins can edit or delete entries. Editing a poll resets its votes. Update the server-node as well as the client.
-- **Chat.** Adjust the height in 30 px steps in Standard and Plus.
-
-- **0.5.68 · Quieter notifications.** Softer sounds for connecting, joining a channel, errors, private messages, cameras and screen sharing. Regular chat and Pling pling! keep their familiar levels.
-
-- **0.5.67 · Chat images.** Select one or more images with the paperclip to send them immediately. Pasted images still wait for confirmation. Incoming images stay in chat and enlarge on hover. A short chime alerts you to a new batch when sounds are enabled.
+- **0.5.69 · Plus and chat.** Create tasks, polls and decisions in each channel. Authors and admins can edit or delete entries. Editing a poll resets its votes. Update the node and client together. Chat height now changes in 30 px steps.
+- **0.5.68 · Notifications.** Softer sounds for connections, errors, private messages, cameras and screen sharing. Chat and Pling pling! keep their usual levels.
+- **0.5.67 · Chat images.** The paperclip sends selected images immediately. Pasted images wait for confirmation. Hover to enlarge a thumbnail. A short chime announces each new batch when sounds are on.
 
 ## ![0.5.57–0.5.66](assets/releases-0.5.57-0.5.66.svg) · 16 December 2026
 
@@ -72,4 +69,4 @@ Channel chat shows who connects, who arrives in your channel and who moved you. 
 
 **0.5.0–0.5.9 · 5–6 December.** The first builds had Mini, Standard and Plus, with voice, channels, chat and polls. Ro+ filtered the mic before Opus encoding, and each nickname had its own credentials. Downloads included Windows, a dedicated Linux node and an Android launcher preview. The browser client also ran on Ubuntu.
 
-[Current and previous downloads](README.md#downloads)
+[All available releases](https://github.com/qeamer/Respond/releases)
