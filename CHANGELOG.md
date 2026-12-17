@@ -2,8 +2,9 @@
 
 [Download Respond](README.md#downloads) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
-## ![0.5.67–0.5.70](assets/releases-0.5.67-0.5.70.svg) · 17 December 2026
+## ![0.5.67–0.5.71](assets/releases-0.5.67-0.5.71.svg) · 17 December 2026
 
+- **0.5.71 · Smaller Mini bar on Windows.** Mini opens in the center of your Respond window. Drag the **R** to move it. The bar stays where you put it when you switch modes, until you quit Respond.
 - **0.5.70 · Windows Mini.** Switch between Mini, Standard and Plus during a call. The native Windows bar gives you push-to-talk, voice activation, mic and speaker controls. On compatible default outputs, incoming speech uses a short adaptive buffer and shared WASAPI playback.
 - **Mobile and server.** Talk mode and camera controls are easier to reach. Respond warns you if the camera starts without sending video. The node forwards voice and speaking updates more efficiently, checks current admin permissions and includes a [Linux installer](HOSTING.md#set-up-a-private-node-on-linux-x64).
 - **0.5.69 · Plus and chat.** Create tasks, polls and decisions in each channel. Authors and admins can edit or delete entries. Editing a poll resets its votes. Update the node and client together. Chat height now changes in 30 px steps.

@@ -11,9 +11,9 @@
 
 ## ![Downloads](assets/section-titles/downloads.svg)
 
-**Current · 0.5.70**
+**Windows 0.5.71** · All other platforms and server-node **0.5.70**
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.70/Respond-Setup-0.5.70.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.5.70 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.70/respond-node-0.5.70-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.5.70 Linux server-node for x64"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.71/Respond-Setup-0.5.71.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.5.71 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.70/respond-node-0.5.70-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.5.70 Linux server-node for x64"></a>
 
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.70/respond-0.5.70-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.70/respond-test_0.5.70-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
 
@@ -23,7 +23,7 @@
 - **Linux x64** · Arch and Ubuntu open Respond in your browser. Choose the standalone node for a dedicated server. [Linux setup](HOSTING.md)
 - **Mobile** · Android opens your server in the browser. On iPhone, [add Respond to your Home Screen](IOS.md). Microphone access and background calls depend on the browser and device.
 
-[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.70)
+[Windows release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.71) · [Other downloads and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.70)
 
 <a name="inside-respond"></a>
 
