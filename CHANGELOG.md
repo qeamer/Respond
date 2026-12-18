@@ -2,6 +2,12 @@
 
 [Download Respond](README.md#downloads) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
+## ![0.5.72](assets/releases-0.5.72.svg) · 18 December 2026
+
+- **Windows Mini.** Click the R to connect, disconnect or switch favorites. Press Enter to choose the highlighted server. You can still drag the R to move Mini. It lights up when you speak.
+- **Window switching.** Mini draws its controls before the main window hides. The menu now responds to Enter even after switching servers.
+- **Other platforms.** This release also packages the Linux clients, server and Android launcher. iPhone users get the web client from their updated server.
+
 ## ![0.5.67–0.5.71](assets/releases-0.5.67-0.5.71.svg) · 17 December 2026
 
 - **0.5.71 · Smaller Mini bar on Windows.** Mini opens in the center of your Respond window. Drag the **R** to move it. The bar stays where you put it when you switch modes, until you quit Respond.

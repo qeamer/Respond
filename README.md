@@ -11,19 +11,19 @@
 
 ## ![Downloads](assets/section-titles/downloads.svg)
 
-**Windows 0.5.71** · All other platforms and server-node **0.5.70**
+**Respond 0.5.72**
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.71/Respond-Setup-0.5.71.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.5.71 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.70/respond-node-0.5.70-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.5.70 Linux server-node for x64"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.72/Respond-Setup-0.5.72.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.5.72 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.72/respond-node-0.5.72-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.5.72 Linux server-node for x64"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.70/respond-0.5.70-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.70/respond-test_0.5.70-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.72/respond-0.5.72-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.72/respond-test_0.5.72-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.70/Respond-Android-0.5.70.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.72/Respond-Android-0.5.72.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
 
-- **Windows x64** · The 10.43 MB installer is unsigned. Windows may show an unknown-publisher warning.
+- **Windows x64** · The 10.44 MB installer is unsigned. Windows may show an unknown-publisher warning.
 - **Linux x64** · Arch and Ubuntu open Respond in your browser. Choose the standalone node for a dedicated server. [Linux setup](HOSTING.md)
 - **Mobile** · Android opens your server in the browser. On iPhone, [add Respond to your Home Screen](IOS.md). Microphone access and background calls depend on the browser and device.
 
-[Windows release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.71) · [Other downloads and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.70)
+[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.72)
 
 <a name="inside-respond"></a>
 
@@ -32,13 +32,13 @@
 <table>
   <tr><th>Mini</th><th>Standard</th><th>Plus</th></tr>
   <tr>
-    <td valign="top"><a href="assets/mini-3x.png"><img src="assets/mini-3x.png" width="210" alt="Mini voice bar"></a></td>
+    <td valign="top"><a href="assets/mini-icons.png"><img src="assets/mini-icons.png" width="196" alt="Windows Mini at four display scales, showing mute and speaking states"></a></td>
     <td valign="top"><a href="assets/standard.png"><img src="assets/standard.png" width="180" alt="Standard with voice channels and chat"></a></td>
     <td valign="top"><a href="assets/plus.png"><img src="assets/plus.png" width="410" alt="Plus with channel chat and a meeting poll"></a></td>
   </tr>
 </table>
 
-On Windows, press **F9** to step down to Mini and **F10** to return to Standard. The compact bar keeps the same call open. Use **+** to jump straight to Plus.
+On Windows, press **F9** to step down to Mini and **F10** to return to Standard. The compact bar keeps the same call open. Click the **R** to switch servers or disconnect. Use the microphone to mute and the arrows to expand.
 
 <p align="center">
   <img src="assets/focused-voice.png" width="460" alt="Ro+ · Focused Voice">
