@@ -2,6 +2,10 @@
 
 [Download Respond](README.md#downloads) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
+## ![0.5.75](assets/releases-0.5.75.svg) · 19 December 2026
+
+- Windows Mini automatically reconnects to the same voice channel after an interrupted connection. A two-client internet test confirmed that speech returned without a click.
+
 ## ![0.5.74](assets/releases-0.5.74.svg) · 19 December 2026
 
 - **Channel switching on Windows.** Standard and Plus now move the native voice connection with the channel selection and refresh the chat history.
