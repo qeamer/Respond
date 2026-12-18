@@ -2,6 +2,11 @@
 
 [Download Respond](README.md#downloads) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
+## ![0.5.74](assets/releases-0.5.74.svg) · 19 December 2026
+
+- **Channel switching on Windows.** Standard and Plus now move the native voice connection with the channel selection and refresh the chat history.
+- **Push-to-talk and voice activation.** Respond applies your saved PTT key and input mode at sign-in. Both modes were tested with a game in focus before and after a channel change.
+
 ## ![0.5.73](assets/releases-0.5.73.svg) · 19 December 2026
 
 - **Voice on Windows.** Mini keeps the native voice connection running while the desktop view closes. Expand into Standard or Plus during a call. Microphone and speaker selection are independent.
