@@ -52,13 +52,13 @@ I built Ro+ to reduce noise before Opus encodes your voice. In our tests it work
 
 *Developed by Kent Nygjerdet. Kent and Ingvar Sivle use their own recordings to fine-tune how the M1 engine handles clicks during speech.*
 
-[![Respond features and a historical sign-in RAM comparison. Open the Windows benchmark for details.](assets/overview.svg)](benchmarks/README.md#windows-idle)
+![Respond features, including native Windows Mini, Ro+ M1 and screen sharing at 30 FPS.](assets/overview.svg)
 
 <a name="microphone"></a>
 
 ### ![Microphone](assets/section-titles/microphone.svg)
 
-Respond remembers your mic. **Automatic** prefers recognized headsets, then audio interfaces, then the Windows default. Choose a mic under **Settings → Audio**.
+On Windows, select your microphone and speakers separately under **Settings → Audio**. Leave either on the Windows default to use the corresponding system device.
 
 <a name="encrypted-private-messages"></a>
 
