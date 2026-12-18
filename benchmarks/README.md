@@ -2,6 +2,12 @@
 
 [Windows idle](#windows-idle) · [Dedicated server-node](#dedicated-server-node) · [Screen sharing](#source-screen-sharing) · [Voice latency](#microphone-to-headset)
 
+<a id="074-idle-node"></a>
+
+## 0.5.74 idle node
+
+19 December 2026. The running Linux service averaged 4.34 MiB of cgroup memory across 31 samples taken about one second apart (peak 4.34 MiB). CPU time divided by elapsed wall time averaged 0.078% of one core. The health endpoint reported zero connected users at every sample. This measures the node service and includes the sampling requests. Desktop clients, calls and media sharing require separate measurements.
+
 ## Windows idle
 
 5 December 2026 · 28 logical processors · fresh profiles · no call, game, camera or screen share. RAM is private working set in decimal MB for each client and its descendants. CPU is averaged over the entire PC.

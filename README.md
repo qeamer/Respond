@@ -54,6 +54,8 @@ I built Ro+ to reduce noise before Opus encodes your voice. In our tests it work
 
 ![Respond features, including native Windows Mini, Ro+ M1 and screen sharing at 30 FPS.](assets/overview.svg)
 
+**Server footprint.** With no users connected, the 0.5.74 Linux node averaged **4.34 MiB of memory** and **0.078% of one CPU core** in a 30-second check. [Measurement details](benchmarks/README.md#074-idle-node)
+
 <a name="microphone"></a>
 
 ### ![Microphone](assets/section-titles/microphone.svg)
