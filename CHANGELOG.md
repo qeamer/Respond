@@ -2,6 +2,12 @@
 
 [Download Respond](README.md#downloads) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
+## ![0.5.73](assets/releases-0.5.73.svg) · 19 December 2026
+
+- **Voice on Windows.** Mini keeps the native voice connection running while the desktop view closes. Expand into Standard or Plus during a call. Microphone and speaker selection are independent.
+- **Camera and screen sharing.** Share a game window with its audio. Screen sharing defaults to 1440p at 30 FPS, with 1080p and 4K options. Camera playback holds the last complete picture while recovering from packet loss.
+- **Server-node.** Hidden video streams can pause for individual viewers while voice continues.
+
 ## ![0.5.72](assets/releases-0.5.72.svg) · 18 December 2026
 
 - **Windows Mini.** Click the R to connect, disconnect or switch favorites. Press Enter to choose the highlighted server. You can still drag the R to move Mini. It lights up when you speak.
