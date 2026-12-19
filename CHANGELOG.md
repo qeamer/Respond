@@ -2,6 +2,10 @@
 
 [Download Respond](README.md#downloads) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
+## ![0.5.78](assets/releases-0.5.78.svg) · 19 December 2026
+
+- Windows Standard and Plus check for updates at startup and while connected. The update button has a clearer arrow. Desktop channel names use 10 px text and usernames use 9 px.
+
 ## ![0.5.77](assets/releases-0.5.77.svg) · 19 December 2026
 
 - Windows Mini retries when the connection closes without a status code. Standard shows the Meeting channel, desktop channel rows are more compact, and screen sharing loads two previews at a time. Chat follows incoming images as they load.
