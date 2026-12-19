@@ -2,9 +2,9 @@
 
 [Download Respond](README.md#downloads) · [Benchmarks](benchmarks/README.md) · [Host a server](HOSTING.md)
 
-Releases are grouped by calendar week. Small fixes share a short entry.
+**Changelog rule** — Keep all releases from Monday to Sunday in one weekly block. Put small fixes in short bullets under that week. Do not add a separate section for each patch version.
 
-## 14–20 December 2026 · 0.5.57–0.5.84
+<h2><img src="assets/section-titles/week-14-20-december.svg" alt="14–20 December 2026 · 0.5.57–0.5.84"></h2>
 
 - **Voice and Mini** — Native voice in Mini, reconnect after brief network loss, faster channel switching, and PTT or voice activation while a game is focused.
 - **Camera and screen sharing** — In-app source pickers, window previews, game audio, per-viewer controls, and recovery when video is interrupted. Windows sharing offers 1080p, 1440p and 4K at up to 30 FPS.
@@ -12,7 +12,7 @@ Releases are grouped by calendar week. Small fixes share a short entry.
 - **Interface** — Compact channel lists, updated icons and colors, quieter notices, and improved Mini controls.
 - **Reliability and updates** — Automatic update progress, device recovery improvements, and Windows security dependency updates.
 
-## 7–13 December 2026 · 0.5.37–0.5.56
+<h2><img src="assets/section-titles/week-7-13-december.svg" alt="7–13 December 2026 · 0.5.37–0.5.56"></h2>
 
 - **Audio** — Ro+ noise suppression controls, gentler filtering around speech, remembered audio devices, and bitrate adaptation during packet loss.
 - **Sharing** — Camera and screen controls for resolution, positioning and volume, with improved recovery and fullscreen behavior.
