@@ -2,6 +2,10 @@
 
 [Download Respond](README.md#downloads) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
+## ![0.5.84](assets/releases-0.5.84.svg) · 19 December 2026
+
+- **Windows voice** — Native voice is back. Versions 0.5.82 and 0.5.83 were built without it and used WebView audio. Update to 0.5.84.
+
 ## ![0.5.83](assets/releases-0.5.83.svg) · 19 December 2026
 
 - **Chat** — Pinned messages use a pushpin icon, and the header buttons sit closer together. Minus and plus resize the chat in larger steps.
