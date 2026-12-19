@@ -2,6 +2,10 @@
 
 [Download Respond](README.md#downloads) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
+## ![0.5.81](assets/releases-0.5.81.svg) · 19 December 2026
+
+- Toolbar icons, labels and borders now use the same Respond red as the mode underline. Pressed and active controls use a slightly brighter red.
+
 ## ![0.5.80](assets/releases-0.5.80.svg) · 19 December 2026
 
 - **Windows updates** — Follow installation progress and restart even when a separate test copy is running in another folder. Downloads started from 0.5.80 onward also show a red progress bar.
