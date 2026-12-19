@@ -2,6 +2,10 @@
 
 [Download Respond](README.md#downloads) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
+## ![0.5.77](assets/releases-0.5.77.svg) · 19 December 2026
+
+- Windows Mini retries when the connection closes without a status code. Standard shows the Meeting channel, desktop channel rows are more compact, and screen sharing loads two previews at a time. Chat follows incoming images as they load.
+
 ## ![0.5.76](assets/releases-0.5.76.svg) · 19 December 2026
 
 - Windows Standard and Plus have in-app camera and screen pickers with window previews for screen sharing. Channel changes reuse the playback device, and Mini resets its reconnect delay once voice returns.
