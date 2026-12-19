@@ -2,6 +2,12 @@
 
 [Download Respond](README.md#downloads) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
+## ![0.5.82](assets/releases-0.5.82.svg) · 19 December 2026
+
+- **Channel switching** — Windows Standard and Plus open a channel the moment you click it. Voice keeps its connection, and an active camera or screen share moves with you without restarting.
+- **Settings** — Space no longer reopens Settings after you opened and closed it with the mouse.
+- **Server hosts** — [Update the node](HOSTING.md) to 0.5.82 for the faster switching. Older nodes still work and switch as before.
+
 ## ![0.5.81](assets/releases-0.5.81.svg) · 19 December 2026
 
 - Toolbar icons, labels and borders now use the same Respond red as the mode underline. Pressed and active controls use a slightly brighter red.
