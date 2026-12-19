@@ -25,6 +25,16 @@
 
 [Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.81)
 
+<a name="windows-resource-use"></a>
+
+## ![Windows resource use](assets/section-titles/windows-resource-use.svg)
+
+[![Mini: 0.31% CPU, 9.0 MiB RAM · Standard: 0.33% CPU, 141.0 MiB RAM · Plus: 0.32% CPU, 139.5 MiB RAM](assets/windows-call.svg)](benchmarks/README.md#windows-voice-0580)
+
+**Per client, Respond 0.5.80.** Two clients in a local voice call. [Test details](benchmarks/README.md#windows-voice-0580)
+
+**Server footprint.** The Linux node averaged **4.34 MiB** and **0.078% of one CPU core** [with no users connected](benchmarks/README.md#074-idle-node).
+
 <a name="inside-respond"></a>
 
 ## ![Inside Respond](assets/section-titles/inside-respond.svg)
@@ -51,20 +61,6 @@ On Windows, use **F9** and **F10** to switch modes without leaving the call.
 | Screen sharing | 1440p by default, with 1080p, 4K and original size options. Target of 30 FPS. |
 | Mobile | Microphone access and background audio depend on the browser and device. |
 | [Server](HOSTING.md) | Linux x64 with SQLite. Windows video requires node 0.5.79 or later. |
-
-### Windows resource use
-
-**Per client, Respond 0.5.80.** Two Windows clients in one local channel, voice only.
-
-| Mode | Idle CPU | Idle RAM | Call CPU | Call RAM |
-| :--- | ---: | ---: | ---: | ---: |
-| Mini | 0.14% | 9.1 MiB | 0.31% | 9.0 MiB |
-| Standard | 0.15% | 139.4 MiB | 0.33% | 141.0 MiB |
-| Plus | 0.18% | 137.9 MiB | 0.32% | 139.5 MiB |
-
-Whole-PC CPU and private RAM, including WebView2 when open. [Test details](benchmarks/README.md#windows-voice-0580)
-
-**Server footprint.** The Linux node averaged 4.34 MiB and 0.078% of one CPU core in a [separate idle test on 0.5.74](benchmarks/README.md#074-idle-node).
 
 <details>
 <summary>Windows controls and shortcuts</summary>
