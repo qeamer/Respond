@@ -50,7 +50,7 @@
 
 On Windows, use **F9** and **F10** to switch modes without leaving the call.
 
-## Specifications
+## ![Specifications](assets/section-titles/specifications.svg)
 
 ![Respond features including native Windows Mini, Ro+ M1 and screen sharing.](assets/overview.svg)
 
