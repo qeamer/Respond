@@ -2,6 +2,10 @@
 
 [Download Respond](README.md#downloads) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
+## ![0.5.80](assets/releases-0.5.80.svg) · 19 December 2026
+
+- Windows updates show installation progress and check the target folder so a separate test copy no longer blocks restart. From this version, downloads show a red progress bar. The sign-in logo regains its soft glow and slow pulse.
+
 ## ![0.5.79](assets/releases-0.5.79.svg) · 19 December 2026
 
 - Windows keeps voice running in native Mini while Standard and Plus use WebView2 for camera and screen sharing. Mini releases the web interface. Update self-hosted nodes to 0.5.79 for video with these Windows clients.
