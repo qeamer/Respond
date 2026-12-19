@@ -1,4 +1,5 @@
 <picture>
+  <source media="(max-width: 767px)" srcset="assets/mobile/hero.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/respond-hero.png">
   <img src="assets/respond-hero-light.png" alt="Respond+ voice chat for gaming and meetings, in Mini, Standard and Plus modes.">
 </picture>
@@ -29,7 +30,7 @@
 
 ## ![Windows resource use](assets/section-titles/windows-resource-use.svg)
 
-[![Mini: 0.31% CPU, 9.0 MiB RAM · Standard: 0.33% CPU, 141.0 MiB RAM · Plus: 0.32% CPU, 139.5 MiB RAM](assets/windows-call.svg)](benchmarks/README.md#windows-voice-0580)
+<a href="benchmarks/README.md#windows-voice-0580"><picture><source media="(max-width: 767px)" srcset="assets/mobile/call.svg"><img src="assets/windows-call.svg" alt="Mini: 0.31% CPU, 9.0 MiB RAM · Standard: 0.33% CPU, 141.0 MiB RAM · Plus: 0.32% CPU, 139.5 MiB RAM"></picture></a>
 
 **Per client, Respond 0.5.80.** Two clients in a local voice call. [Test details](benchmarks/README.md#windows-voice-0580)
 
@@ -37,14 +38,14 @@
 
 <a name="inside-respond"></a>
 
-## ![Inside Respond](assets/section-titles/inside-respond.svg)
+## <picture><source media="(max-width: 767px)" srcset="assets/mobile/inside.svg"><img src="assets/section-titles/inside-respond.svg" alt="Inside Respond"></picture>
 
 <table>
   <tr><th>Mini</th><th>Standard</th><th>Plus</th></tr>
   <tr>
-    <td valign="top"><a href="assets/mini-icons.png"><img src="assets/mini-icons.png" width="196" alt="Windows Mini at four display scales, showing mute and speaking states"></a></td>
-    <td valign="top"><a href="assets/standard.png"><img src="assets/standard.png" width="180" alt="Standard with voice channels and chat"></a></td>
-    <td valign="top"><a href="assets/plus.png"><img src="assets/plus.png" width="410" alt="Plus with channel chat and a meeting poll"></a></td>
+    <td valign="top"><a href="assets/mini-icons.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/mini-icons.png" width="196" alt="Windows Mini at four display scales, showing mute and speaking states"></picture></a></td>
+    <td valign="top"><a href="assets/standard.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/standard.png" width="180" alt="Standard with voice channels and chat"></picture></a></td>
+    <td valign="top"><a href="assets/plus.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/plus.png" width="410" alt="Plus with channel chat and a meeting poll"></picture></a></td>
   </tr>
 </table>
 
@@ -52,7 +53,7 @@ On Windows, use **F9** and **F10** to switch modes without leaving the call.
 
 ## ![Specifications](assets/section-titles/specifications.svg)
 
-![Respond features including native Windows Mini, Ro+ M1 and screen sharing.](assets/overview.svg)
+<picture><source media="(max-width: 767px)" srcset="assets/mobile/overview.svg"><img src="assets/overview.svg" alt="Respond features including native Windows Mini, Ro+ M1 and screen sharing."></picture>
 
 | Platform | Technical details |
 | :--- | :--- |
