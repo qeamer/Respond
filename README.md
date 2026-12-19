@@ -3,7 +3,7 @@
   <img src="assets/respond-hero-light.png" alt="Respond+ voice chat for gaming and meetings, in Mini, Standard and Plus modes.">
 </picture>
 
-Join a group with its server address or invitation. On Windows, switch between Mini, Standard and Plus during a call. To run your own group, [set up a Linux node](HOSTING.md).
+**Voice chat for games and meetings.** Join with an invite or host your own server.
 
 [What's new](CHANGELOG.md) · [Host a server](HOSTING.md) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
@@ -20,10 +20,8 @@ Join a group with its server address or invitation. On Windows, switch between M
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.81/Respond-Android-0.5.81.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
 
 - **Windows x64** · The 44.17 MB installer is unsigned. Windows may show an unknown-publisher warning.
-- **Linux x64** · Arch and Ubuntu open Respond in your browser. Choose the standalone node for a dedicated server. [Linux setup](HOSTING.md)
-- **Mobile** · Android opens your server in the browser. On iPhone, [add Respond to your Home Screen](IOS.md). Microphone access and background calls depend on the browser and device.
-
-**Hosting your own server?** Use node 0.5.79 or later for camera and screen sharing with current Windows clients.
+- **Ubuntu, Arch and Android** · Launchers open Respond in your browser.
+- **iPhone** · [Add the web app to your Home Screen](IOS.md).
 
 [Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.81)
 
@@ -40,28 +38,23 @@ Join a group with its server address or invitation. On Windows, switch between M
   </tr>
 </table>
 
-The screenshots show example sessions. Select an image to enlarge it.
+On Windows, use **F9** and **F10** to switch modes without leaving the call.
 
-On Windows, press **F9** to step down to Mini and **F10** to return to Standard. The compact bar keeps the same call open. Click the **R** to switch servers or disconnect. Use the microphone to mute and the arrows to expand.
-
-<p align="center">
-  <img src="assets/focused-voice.png" width="460" alt="Ro+ · Focused Voice">
-</p>
-
-## Features and specifications
+## Specifications
 
 ![Respond features including native Windows Mini, Ro+ M1 and screen sharing.](assets/overview.svg)
 
-| Feature | What to expect |
+| Feature | Details |
 | :--- | :--- |
-| Windows voice | Native audio in all three modes. Mini closes WebView2. Standard and Plus use it for the interface, camera and screen sharing. |
-| Screen sharing | 2560 × 1440 by default. Choose 1920 × 1080, 3840 × 2160 or Source to keep the original size. Capture targets 30 FPS. Actual resolution and frame rate depend on the source, device and connection. |
-| Voice input | Push-to-talk or voice activation. Ro+ filters microphone noise before Opus encoding. |
-| Hosting | Linux x64 node with SQLite storage. [Ports and setup](HOSTING.md) |
+| Windows | Native voice in all modes. Mini closes WebView2 to save memory. |
+| Microphone | Push-to-talk or voice activation. Ro+ filters noise before Opus encoding. |
+| Screen sharing | 1440p by default, with 1080p, 4K and original size options. Target of 30 FPS. |
+| Mobile | Microphone access and background audio depend on the browser and device. |
+| [Server](HOSTING.md) | Linux x64 with SQLite. Windows video requires node 0.5.79 or later. |
 
 ### Windows resource use
 
-**Per client, Respond 0.5.80.** Two installed clients shared one local voice channel. Idle means connected with push-to-talk released. Call means both microphones used voice activation at a low threshold.
+**Per client, Respond 0.5.80.** Two Windows clients in one local channel, voice only.
 
 | Mode | Idle CPU | Idle RAM | Call CPU | Call RAM |
 | :--- | ---: | ---: | ---: | ---: |
@@ -69,32 +62,31 @@ On Windows, press **F9** to step down to Mini and **F10** to return to Standard.
 | Standard | 0.15% | 139.4 MiB | 0.33% | 141.0 MiB |
 | Plus | 0.18% | 137.9 MiB | 0.32% | 139.5 MiB |
 
-Includes all client processes, including WebView2 where used. CPU is a share of the whole PC. RAM counts private resident memory. No game, camera or screen sharing. [Test setup and individual results](benchmarks/README.md#windows-voice-0580)
+Whole-PC CPU and private RAM, including WebView2 when open. [Test details](benchmarks/README.md#windows-voice-0580)
 
 **Server footprint.** The Linux node averaged 4.34 MiB and 0.078% of one CPU core in a [separate idle test on 0.5.74](benchmarks/README.md#074-idle-node).
 
+<details>
+<summary>Windows controls and shortcuts</summary>
+
 <a name="microphone"></a>
 
-### ![Microphone](assets/section-titles/microphone.svg)
-
-On Windows, select your microphone and speakers separately under **Settings → Audio**. Leave either on the Windows default to use the corresponding system device.
+Choose your microphone and speakers separately in **Settings → Audio**. In Mini, click the **R** to switch servers or disconnect.
 
 <a name="encrypted-private-messages"></a>
 
-### ![Encrypted private messages](assets/section-titles/encrypted-private-messages.svg)
-
-Click an online nickname to send an encrypted message. Respond handles the key exchange for you.
+Select an online nickname to send an encrypted private message.
 
 <a name="keyboard-shortcuts"></a>
 
-### ![Keyboard shortcuts](assets/section-titles/keyboard-shortcuts.svg)
-
-| Shortcut | What it does |
+| Shortcut | Action |
 | :--- | :--- |
-| Hold <kbd>+</kbd> and tap <kbd>M</kbd> | Toggle microphone mute |
+| Hold <kbd>+</kbd> and tap <kbd>M</kbd> | Toggle mute |
 | Tap <kbd>+</kbd> | Raise volume by 5 points |
 | Hold <kbd>+</kbd> and tap <kbd>−</kbd> | Lower volume by 5 points |
 
-These Windows shortcuts pause while you type in chat. Change them under **Settings → General → Keyboard shortcuts**.
+These shortcuts pause while typing in chat. Customize them in **Settings → General → Keyboard shortcuts**.
+
+</details>
 
 [Privacy](PRIVACY.md) · [Third-party notices](Third-party-notices.txt) · [Contact Kent Nygjerdet](mailto:qeamer@gmail.com)
