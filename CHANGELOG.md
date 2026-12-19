@@ -2,6 +2,10 @@
 
 [Download Respond](README.md#downloads) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
+## ![0.5.79](assets/releases-0.5.79.svg) · 19 December 2026
+
+- Windows keeps voice running in native Mini while Standard and Plus use WebView2 for camera and screen sharing. Mini releases the web interface. Update self-hosted nodes to 0.5.79 for video with these Windows clients.
+
 ## ![0.5.78](assets/releases-0.5.78.svg) · 19 December 2026
 
 - Windows Standard and Plus check for updates at startup and while connected. The update button has a clearer arrow. Desktop channel names use 10 px text and usernames use 9 px.
