@@ -4,12 +4,12 @@
 <text x="166" y="55" fill="#C3CAD4" font-size="16" font-weight="400" text-anchor="start">Call RAM</text>
 <text x="16" y="84" fill="#F3F4F6" font-size="23" font-weight="600" text-anchor="start">0.31%</text>
 <text x="166" y="84" fill="#F3F4F6" font-size="23" font-weight="600" text-anchor="start">9.0 MiB</text>
-</g><g transform="translate(0 109)"><rect width="320" height="101" rx="10" fill="#1B1E23"/><path d="M3 3H21V17H12L7 22V17H3Z" transform="translate(14 9)" fill="none" stroke="#E03131" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="48" y="28" fill="#F3F4F6" font-size="20" font-weight="600" text-anchor="start">Standard</text>
+</g><g transform="translate(0 218)"><rect width="320" height="101" rx="10" fill="#1B1E23"/><path d="M3 3H21V17H12L7 22V17H3Z" transform="translate(14 9)" fill="none" stroke="#E03131" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="48" y="28" fill="#F3F4F6" font-size="20" font-weight="600" text-anchor="start">Standard</text>
 <text x="16" y="55" fill="#C3CAD4" font-size="16" font-weight="400" text-anchor="start">Call CPU</text>
 <text x="166" y="55" fill="#C3CAD4" font-size="16" font-weight="400" text-anchor="start">Call RAM</text>
 <text x="16" y="84" fill="#F3F4F6" font-size="23" font-weight="600" text-anchor="start">0.33%</text>
 <text x="166" y="84" fill="#F3F4F6" font-size="23" font-weight="600" text-anchor="start">141.0 MiB</text>
-</g><g transform="translate(0 218)"><rect width="320" height="101" rx="10" fill="#1B1E23"/><path d="M2 12H22M12 2V22" transform="translate(14 9)" fill="none" stroke="#E03131" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="48" y="28" fill="#F3F4F6" font-size="20" font-weight="600" text-anchor="start">Plus</text>
+</g><g transform="translate(0 109)"><rect width="320" height="101" rx="10" fill="#1B1E23"/><path d="M2 12H22M12 2V22" transform="translate(14 9)" fill="none" stroke="#E03131" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="48" y="28" fill="#F3F4F6" font-size="20" font-weight="600" text-anchor="start">Plus</text>
 <text x="16" y="55" fill="#C3CAD4" font-size="16" font-weight="400" text-anchor="start">Call CPU</text>
 <text x="166" y="55" fill="#C3CAD4" font-size="16" font-weight="400" text-anchor="start">Call RAM</text>
 <text x="16" y="84" fill="#F3F4F6" font-size="23" font-weight="600" text-anchor="start">0.32%</text>

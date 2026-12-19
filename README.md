@@ -34,7 +34,7 @@
 
 **Per client, Respond 0.5.80.** Two clients in a local voice call. [Test details](benchmarks/README.md#windows-voice-0580)
 
-**Server footprint.** The Linux node averaged **4.34 MiB** and **0.078% of one CPU core** [with no users connected](benchmarks/README.md#074-idle-node).
+**Server footprint.** The Linux node averaged **4.34 MiB** and **0.078% of one CPU core** while idle.
 
 <a name="inside-respond"></a>
 

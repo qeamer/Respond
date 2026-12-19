@@ -2,69 +2,79 @@
 
 [Download Respond](README.md#downloads) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
-## ![0.5.84](assets/releases-0.5.84.svg) · 19 December 2026
+Group every release from the same calendar week in one section. Add new versions under that week instead of creating repeated date sections.
+
+## Week of 14 December 2026
+
+### 19 December
+
+#### ![0.5.84](assets/releases-0.5.84.svg)
 
 - **Windows voice** — Native voice is back. Versions 0.5.82 and 0.5.83 were built without it and used WebView audio. Update to 0.5.84.
 
-## ![0.5.83](assets/releases-0.5.83.svg) · 19 December 2026
+#### ![0.5.83](assets/releases-0.5.83.svg)
 
 - **Chat** — Pinned messages use a pushpin icon, and the header buttons sit closer together. Minus and plus resize the chat in larger steps.
 - **Mini** — The R in the logo turns red while you speak.
 
-## ![0.5.82](assets/releases-0.5.82.svg) · 19 December 2026
+#### ![0.5.82](assets/releases-0.5.82.svg)
 
 - **Channel switching** — Windows Standard and Plus open a channel the moment you click it. Voice keeps its connection, and an active camera or screen share moves with you without restarting.
 - **Settings** — Space no longer reopens Settings after you opened and closed it with the mouse.
 - **Server hosts** — [Update the node](HOSTING.md) to 0.5.82 for the faster switching. Older nodes still work and switch as before.
 
-## ![0.5.81](assets/releases-0.5.81.svg) · 19 December 2026
+#### ![0.5.81](assets/releases-0.5.81.svg)
 
 - Toolbar icons, labels and borders now use the same Respond red as the mode underline. Pressed and active controls use a slightly brighter red.
 
-## ![0.5.80](assets/releases-0.5.80.svg) · 19 December 2026
+#### ![0.5.80](assets/releases-0.5.80.svg)
 
 - **Windows updates** — Follow installation progress and restart even when a separate test copy is running in another folder. Downloads started from 0.5.80 onward also show a red progress bar.
 - **Sign-in** — The wordmark glows again. A light moves across the plus sign unless reduced motion is enabled.
 
-## ![0.5.79](assets/releases-0.5.79.svg) · 19 December 2026
+#### ![0.5.79](assets/releases-0.5.79.svg)
 
 - **Windows voice** — Switch modes during a call. Mini closes WebView2 while native audio continues. Standard and Plus use WebView2 for camera and screen sharing.
 - **Server hosts** — [Update the node](HOSTING.md) to 0.5.79 or later for video with these Windows clients.
 
-## ![0.5.78](assets/releases-0.5.78.svg) · 19 December 2026
+#### ![0.5.78](assets/releases-0.5.78.svg)
 
 - Windows Standard and Plus check for updates at startup and while connected. The update button has a clearer arrow. Desktop channel names use 10 px text and usernames use 9 px.
 
-## ![0.5.77](assets/releases-0.5.77.svg) · 19 December 2026
+#### ![0.5.77](assets/releases-0.5.77.svg)
 
 - Windows Mini retries when the connection closes without a status code. Standard shows the Meeting channel, desktop channel rows are more compact, and screen sharing loads two previews at a time. Chat follows incoming images as they load.
 
-## ![0.5.76](assets/releases-0.5.76.svg) · 19 December 2026
+#### ![0.5.76](assets/releases-0.5.76.svg)
 
 - Windows Standard and Plus have in-app camera and screen pickers with window previews for screen sharing. Channel changes reuse the playback device, and Mini resets its reconnect delay once voice returns.
 
-## ![0.5.75](assets/releases-0.5.75.svg) · 19 December 2026
+#### ![0.5.75](assets/releases-0.5.75.svg)
 
 - Windows Mini automatically reconnects to the same voice channel after an interrupted connection. A two-client internet test confirmed that speech returned without a click.
 
-## ![0.5.74](assets/releases-0.5.74.svg) · 19 December 2026
+#### ![0.5.74](assets/releases-0.5.74.svg)
 
 - **Channel switching on Windows.** Standard and Plus now move the native voice connection with the channel selection and refresh the chat history.
 - **Push-to-talk and voice activation.** Respond applies your saved PTT key and input mode at sign-in. Both modes were tested with a game in focus before and after a channel change.
 
-## ![0.5.73](assets/releases-0.5.73.svg) · 19 December 2026
+#### ![0.5.73](assets/releases-0.5.73.svg)
 
 - **Voice on Windows.** Mini keeps the native voice connection running while the desktop view closes. Expand into Standard or Plus during a call. Microphone and speaker selection are independent.
 - **Camera and screen sharing.** Share a game window with its audio. Screen sharing defaults to 1440p at 30 FPS, with 1080p and 4K options. Camera playback holds the last complete picture while recovering from packet loss.
 - **Server-node.** Hidden video streams can pause for individual viewers while voice continues.
 
-## ![0.5.72](assets/releases-0.5.72.svg) · 18 December 2026
+### 18 December
+
+#### ![0.5.72](assets/releases-0.5.72.svg)
 
 - **Windows Mini.** Click the R to connect, disconnect or switch favorites. Press Enter to choose the highlighted server. You can still drag the R to move Mini. It lights up when you speak.
 - **Window switching.** Mini draws its controls before the main window hides. The menu now responds to Enter even after switching servers.
 - **Other platforms.** This release also packages the Linux clients, server and Android launcher. iPhone users get the web client from their updated server.
 
-## ![0.5.67–0.5.71](assets/releases-0.5.67-0.5.71.svg) · 17 December 2026
+### 17 December
+
+#### ![0.5.67–0.5.71](assets/releases-0.5.67-0.5.71.svg)
 
 - **0.5.71 · Smaller Mini bar on Windows.** Mini opens in the center of your Respond window. Drag the **R** to move it. The bar stays where you put it when you switch modes, until you quit Respond.
 - **0.5.70 · Windows Mini.** Switch between Mini, Standard and Plus during a call. The native Windows bar gives you push-to-talk, voice activation, mic and speaker controls. On compatible default outputs, incoming speech uses a short adaptive buffer and shared WASAPI playback.
@@ -73,7 +83,9 @@
 - **0.5.68 · Notifications.** Softer sounds for connections, errors, private messages, cameras and screen sharing. Chat and Pling pling! keep their usual levels.
 - **0.5.67 · Chat images.** The paperclip sends selected images immediately. Pasted images wait for confirmation. Hover to enlarge a thumbnail. A short chime announces each new batch when sounds are on.
 
-## ![0.5.57–0.5.66](assets/releases-0.5.57-0.5.66.svg) · 16 December 2026
+### 16 December
+
+#### ![0.5.57–0.5.66](assets/releases-0.5.57-0.5.66.svg)
 
 - **Chat images.** Use the paperclip to preview an image before sending. Hover over a thumbnail to enlarge it. Chat expands into unused space below the channels.
 - **Plus.** The channel list is now 240 px wide, giving video and files 60 px more room. Standard stays at 300 px.
@@ -84,7 +96,11 @@
 - **Chat and privacy.** Private messages stay masked and unread by default while sharing. Clear local channel history without losing pins, or remove a private conversation on this device.
 - **Interface.** Lighter panels, clearer icons and a paperclip for attachments. Quiet chat notices show arrivals and departures in all eight languages.
 
-## ![0.5.54–0.5.56](assets/releases-0.5.54-0.5.56.svg) · 13 December 2026
+## Week of 7 December 2026
+
+### 13 December
+
+#### ![0.5.54–0.5.56](assets/releases-0.5.54-0.5.56.svg)
 
 Noise suppression now has one switch. Turn it off to bypass both Ro+ and the extra filter. The microphone filter now fades out more gently after quiet speech to help keep word endings clear. Ro+ stays at 8 ms.
 
@@ -92,7 +108,9 @@ Respond recognizes more headsets and built-in microphones. If a saved speaker ge
 
 When packets go missing, Respond lowers the microphone bitrate to keep voice flowing. After 30 seconds of low loss, it restores your chosen rate.
 
-## ![0.5.43–0.5.53](assets/releases-0.5.43-0.5.53.svg) · 12 December 2026
+### 12 December
+
+#### ![0.5.43–0.5.53](assets/releases-0.5.43-0.5.53.svg)
 
 ![Screen sharing](assets/topic-screen-sharing.svg) Open the dark quality menu at the bottom right of your shared screen to switch between 1080p, 1440p and 4K while sharing. The menu skips resolutions above the selected source. Files closes when sharing starts. Your camera floats over the shared screen in Standard and Plus. Drag the top-left or bottom-right corner of a camera preview to resize it. Drag the picture itself to move it. Use the arrow to hide it. On Windows, resizing pauses while you choose a screen. The picker opens in the middle of the display and Respond stays visible when sharing starts.
 
@@ -108,7 +126,9 @@ Playing a game or typing in another Windows app now counts as activity. After an
 
 The sign-in logo has a soft red echo that stops when you connect and respects reduced motion. Saved servers and channel members have clearer arrows. We also tested Windows updates and nickname recovery after a clean install.
 
-## ![0.5.40–0.5.42](assets/releases-0.5.40-0.5.42.svg) · 11 December 2026
+### 11 December
+
+#### ![0.5.40–0.5.42](assets/releases-0.5.40-0.5.42.svg)
 
 ![Your nickname](assets/topic-your-nickname.svg) Windows reminds you to save a recovery file. It can also help you get your nickname back if Windows can no longer read the old device key. We tested the update from 0.5.41 to 0.5.42 and recovery after a clean install.
 
@@ -118,7 +138,9 @@ The sign-in logo has a soft red echo that stops when you connect and respects re
 
 ![Mini and private chat](assets/topic-mini-and-private-chat.svg) Switching to Mini keeps voice connected and stops your camera and screen share. Updated nodes also pause incoming video and shared audio. Click an online nickname to send an encrypted message. Both people and the node need 0.5.40 or later for automatic key exchange.
 
-## ![0.5.37–0.5.39](assets/releases-0.5.37-0.5.39.svg) · 10 December 2026
+### 10 December
+
+#### ![0.5.37–0.5.39](assets/releases-0.5.37-0.5.39.svg)
 
 Saved servers are together in the sign-in menu. From 0.5.39, you can save a single-use recovery code to disk and use it after reinstalling on a node that supports recovery.
 
