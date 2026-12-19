@@ -54,11 +54,9 @@ On Windows, use **F9** and **F10** to switch modes without leaving the call.
 
 ![Respond features including native Windows Mini, Ro+ M1 and screen sharing.](assets/overview.svg)
 
-| Feature | Details |
+| Platform | Technical details |
 | :--- | :--- |
-| Windows | Native voice in all modes. Mini closes WebView2 to save memory. |
-| Microphone | Push-to-talk or voice activation. Ro+ filters noise before Opus encoding. |
-| Screen sharing | 1440p by default, with 1080p, 4K and original size options. Target of 30 FPS. |
+| Windows audio | All three modes use the native voice engine. Ro+ filters microphone audio before Opus encoding. |
 | Mobile | Microphone access and background audio depend on the browser and device. |
 | [Server](HOSTING.md) | Linux x64 with SQLite. Windows video requires node 0.5.79 or later. |
 
