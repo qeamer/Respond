@@ -1,9 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/respond-hero.png">
-  <img src="assets/respond-hero-light.png" alt="Respond+ voice chat for gaming and meetings, in Mini, Standard and Plus modes.">
-</picture>
+![Respond+ — Voice chat on your own server. Mini for voice, Standard for chat and video, Plus for group tools.](assets/respond-banner.svg)
 
-**Voice chat for your group, on your own server.** Switch to Mini while you play, share your screen in Standard or use Plus for tasks, polls and decisions.
+Join a group with its server address or invitation. On Windows, switch between Mini, Standard and Plus during a call. To run your own group, [set up a Linux node](HOSTING.md).
 
 [What's new](CHANGELOG.md) · [Host a server](HOSTING.md) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
@@ -23,6 +20,8 @@
 - **Linux x64** · Arch and Ubuntu open Respond in your browser. Choose the standalone node for a dedicated server. [Linux setup](HOSTING.md)
 - **Mobile** · Android opens your server in the browser. On iPhone, [add Respond to your Home Screen](IOS.md). Microphone access and background calls depend on the browser and device.
 
+**Hosting your own server?** Use node 0.5.79 or later for camera and screen sharing with current Windows clients.
+
 [Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.80)
 
 <a name="inside-respond"></a>
@@ -38,11 +37,33 @@
   </tr>
 </table>
 
+The screenshots show example sessions. Select an image to enlarge it.
+
 On Windows, press **F9** to step down to Mini and **F10** to return to Standard. The compact bar keeps the same call open. Click the **R** to switch servers or disconnect. Use the microphone to mute and the arrows to expand.
 
 <p align="center">
   <img src="assets/focused-voice.png" width="460" alt="Ro+ · Focused Voice">
 </p>
+
+## Features and specifications
+
+![Respond features including native Windows Mini, Ro+ M1 and screen sharing.](assets/overview.svg)
+
+| Feature | What to expect |
+| :--- | :--- |
+| Windows voice | Native audio in all three modes. Mini closes WebView2. Standard and Plus use it for the interface, camera and screen sharing. |
+| Screen sharing | 2560 × 1440 by default. Choose 1920 × 1080, 3840 × 2160 or Source to keep the original size. Capture targets 30 FPS. Actual resolution and frame rate depend on the source, device and connection. |
+| Voice input | Push-to-talk or voice activation. Ro+ filters microphone noise before Opus encoding. |
+| Hosting | Linux x64 node with SQLite storage. [Ports and setup](HOSTING.md) |
+
+### Resource measurements
+
+| Test | Average memory | Average CPU |
+| :--- | ---: | ---: |
+| [Windows client at sign-in](benchmarks/README.md#windows-idle) · 5 Dec 2026 public build, no call | 146.8 MB private working set | 0.018% of the PC |
+| [Linux node 0.5.74](benchmarks/README.md#074-idle-node) · 30 seconds, no users | 4.34 MiB service memory | 0.078% of one core |
+
+These historical idle samples use different memory and CPU measures. They do not estimate current call or video usage. [Test methods and results](benchmarks/README.md)
 
 <a name="ro-keep-your-voice-clear"></a>
 
@@ -51,10 +72,6 @@ On Windows, press **F9** to step down to Mini and **F10** to return to Standard.
 I built Ro+ to reduce noise before Opus encodes your voice. In our tests it worked especially well on mechanical keyboard clicks between words.
 
 *Developed by Kent Nygjerdet. Kent and Ingvar Sivle use their own recordings to fine-tune how the M1 engine handles clicks during speech.*
-
-![Respond features, including native Windows Mini, Ro+ M1 and screen sharing at 30 FPS.](assets/overview.svg)
-
-**Server footprint.** With no users connected, the 0.5.74 Linux node averaged **4.34 MiB of memory** and **0.078% of one CPU core** in a 30-second check. [Measurement details](benchmarks/README.md#074-idle-node)
 
 <a name="microphone"></a>
 
