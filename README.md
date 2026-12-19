@@ -1,4 +1,7 @@
-![Respond+ — Voice chat on your own server. Mini for voice, Standard for chat and video, Plus for group tools.](assets/respond-banner.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/respond-hero.png">
+  <img src="assets/respond-hero-light.png" alt="Respond+ voice chat for gaming and meetings, in Mini, Standard and Plus modes.">
+</picture>
 
 Join a group with its server address or invitation. On Windows, switch between Mini, Standard and Plus during a call. To run your own group, [set up a Linux node](HOSTING.md).
 
@@ -56,22 +59,19 @@ On Windows, press **F9** to step down to Mini and **F10** to return to Standard.
 | Voice input | Push-to-talk or voice activation. Ro+ filters microphone noise before Opus encoding. |
 | Hosting | Linux x64 node with SQLite storage. [Ports and setup](HOSTING.md) |
 
-### Resource measurements
+### Windows resource use
 
-| Test | Average memory | Average CPU |
-| :--- | ---: | ---: |
-| [Windows client at sign-in](benchmarks/README.md#windows-idle) · 5 Dec 2026 public build, no call | 146.8 MB private working set | 0.018% of the PC |
-| [Linux node 0.5.74](benchmarks/README.md#074-idle-node) · 30 seconds, no users | 4.34 MiB service memory | 0.078% of one core |
+**Per client, Respond 0.5.80.** Two installed clients shared one local voice channel. Idle means connected with push-to-talk released. Call means both microphones used voice activation at a low threshold.
 
-These historical idle samples use different memory and CPU measures. They do not estimate current call or video usage. [Test methods and results](benchmarks/README.md)
+| Mode | Idle CPU | Idle RAM | Call CPU | Call RAM |
+| :--- | ---: | ---: | ---: | ---: |
+| Mini | 0.14% | 9.1 MiB | 0.31% | 9.0 MiB |
+| Standard | 0.15% | 139.4 MiB | 0.33% | 141.0 MiB |
+| Plus | 0.18% | 137.9 MiB | 0.32% | 139.5 MiB |
 
-<a name="ro-keep-your-voice-clear"></a>
+Includes all client processes, including WebView2 where used. CPU is a share of the whole PC. RAM counts private resident memory. No game, camera or screen sharing. [Test setup and individual results](benchmarks/README.md#windows-voice-0580)
 
-### ![Ro+ · Keep your voice clear](assets/section-titles/ro-keep-your-voice-clear.svg)
-
-I built Ro+ to reduce noise before Opus encodes your voice. In our tests it worked especially well on mechanical keyboard clicks between words.
-
-*Developed by Kent Nygjerdet. Kent and Ingvar Sivle use their own recordings to fine-tune how the M1 engine handles clicks during speech.*
+**Server footprint.** The Linux node averaged 4.34 MiB and 0.078% of one CPU core in a [separate idle test on 0.5.74](benchmarks/README.md#074-idle-node).
 
 <a name="microphone"></a>
 

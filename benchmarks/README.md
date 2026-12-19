@@ -1,6 +1,36 @@
 # Respond benchmarks
 
-[Windows idle](#windows-idle) · [Dedicated server-node](#dedicated-server-node) · [Screen sharing](#source-screen-sharing) · [Voice latency](#microphone-to-headset)
+[Windows voice 0.5.80](#windows-voice-0580) · [Windows idle](#windows-idle) · [Dedicated server-node](#dedicated-server-node) · [Screen sharing](#source-screen-sharing) · [Voice latency](#microphone-to-headset)
+
+## Windows voice 0.5.80
+
+19 December 2026 · Intel Core i7-14700KF · 28 logical processors · Windows x64
+
+| Mode | Idle CPU | Idle RAM | Call CPU | Call RAM |
+| :--- | ---: | ---: | ---: | ---: |
+| Mini | 0.14% | 9.1 MiB | 0.31% | 9.0 MiB |
+| Standard | 0.15% | 139.4 MiB | 0.33% | 141.0 MiB |
+| Plus | 0.18% | 137.9 MiB | 0.32% | 139.5 MiB |
+
+Each cell averages two clients on the same PC. Both ran the installed 0.5.80 desktop binaries with separate profiles against a local node. The node and measurement tools are excluded.
+
+- **Idle** — Both clients stayed in the channel with push-to-talk released. They still exchanged silence packets.
+- **Call** — Both clients used the same G6 microphone with voice activation set to −75 dBFS to keep the audio path busy. Windows muted the two playback sessions to prevent feedback. No audio was saved. The traffic measurement indicates audio activity, not speech quality.
+- **Sampling** — One complete interval per condition with stable process IDs. The call ran from Mini to Standard to Plus. Idle Plus was measured in a separate session with extra warm-up after WebView2 process turnover. Each mode ran for 30 seconds with 31 memory samples per client. CPU is the change in user and kernel CPU time divided by elapsed time and 28 logical processors. RAM sums unique resident memory (USS) across the client process tree. Shared pages are excluded.
+- **Scope** — No camera, screen share or game. Both clients ran on one machine. These are snapshots, not rankings. Window state, warm-up and WebView2 activity can change the results. The active test used live microphone input, not a scripted conversation.
+
+### Individual clients
+
+| Mode | Condition | CPU A / B | RAM A / B (MiB) | Node RTP (B/s) |
+| :--- | :--- | ---: | ---: | ---: |
+| Mini | Idle | 0.136% / 0.141% | 8.91 / 9.28 | 3,000 |
+| Mini | Call | 0.299% / 0.312% | 9.08 / 8.95 | 18,592 |
+| Standard | Idle | 0.165% / 0.126% | 137.26 / 141.54 | 3,000 |
+| Standard | Call | 0.314% / 0.344% | 142.00 / 140.09 | 18,621 |
+| Plus | Idle | 0.190% / 0.180% | 135.94 / 139.80 | 3,000 |
+| Plus | Call | 0.331% / 0.303% | 139.90 / 139.17 | 18,567 |
+
+The last column is the mean of ten samples of the local node’s aggregate incoming RTP byte rate per interval.
 
 <a id="074-idle-node"></a>
 
