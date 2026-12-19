@@ -2,6 +2,11 @@
 
 [Download Respond](README.md#downloads) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
+## ![0.5.83](assets/releases-0.5.83.svg) · 19 December 2026
+
+- **Chat** — Pinned messages use a pushpin icon, and the header buttons sit closer together. Minus and plus resize the chat in larger steps.
+- **Mini** — The R in the logo turns red while you speak.
+
 ## ![0.5.82](assets/releases-0.5.82.svg) · 19 December 2026
 
 - **Channel switching** — Windows Standard and Plus open a channel the moment you click it. Voice keeps its connection, and an active camera or screen share moves with you without restarting.

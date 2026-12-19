@@ -12,11 +12,11 @@
 
 ## ![Downloads](assets/section-titles/downloads.svg)
 
-**Respond 0.5.82**
+**Respond 0.5.83**
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.82/Respond-Setup-0.5.82.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.5.82 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.82/respond-node-0.5.82-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.5.82 Linux server-node for x64"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.83/Respond-Setup-0.5.83.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.5.83 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.83/respond-node-0.5.83-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.5.83 Linux server-node for x64"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.82/respond-0.5.82-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.82/respond-test_0.5.82-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.83/respond-0.5.83-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.83/respond-test_0.5.83-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
 
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.81/Respond-Android-0.5.81.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
 
@@ -24,7 +24,7 @@
 - **Ubuntu, Arch and Android** · Launchers open Respond in your browser.
 - **iPhone** · [Add the web app to your Home Screen](IOS.md).
 
-[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.82)
+[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.83)
 
 <a name="windows-resource-use"></a>
 
