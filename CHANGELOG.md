@@ -2,6 +2,10 @@
 
 [Download Respond](README.md#downloads) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
+## ![0.5.76](assets/releases-0.5.76.svg) · 19 December 2026
+
+- Windows Standard and Plus have in-app camera and screen pickers with window previews for screen sharing. Channel changes reuse the playback device, and Mini resets its reconnect delay once voice returns.
+
 ## ![0.5.75](assets/releases-0.5.75.svg) · 19 December 2026
 
 - Windows Mini automatically reconnects to the same voice channel after an interrupted connection. A two-client internet test confirmed that speech returned without a click.
