@@ -12,7 +12,7 @@
 - **Interface** — Compact channel lists, updated icons and colors, quieter notices, a smooth red Mini outline, and clearer microphone/headset mute markers.
 - **Reliability and updates** — Automatic update progress, device recovery improvements, and Windows security dependency updates.
 - **Android** — Signed 0.5.88 launcher, with the same signing identity as the previously emulator-tested 0.5.86.
-- **Ubuntu App Center** — Respond+ 0.5.87 is available as a signed [Snap package](https://snapcraft.io/respond-plus) on the stable channel. Upgrade from 0.5.86 to 0.5.87 verified in Ubuntu WSL.
+- **Ubuntu App Center** — Respond+ 0.5.88 is available as a signed [Snap package](https://snapcraft.io/respond-plus) on the stable channel. Upgrade from 0.5.87 to 0.5.88 verified in Ubuntu WSL.
 
 <h2><img src="assets/section-titles/week-7-13-december.svg" alt="7–13 December 2026 · 0.5.37–0.5.56"></h2>
 
