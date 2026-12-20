@@ -23,7 +23,7 @@
 <a href="https://snapcraft.io/respond-plus"><img src="assets/download-ubuntu-app-center.svg" width="238" alt="Get Respond+ from Ubuntu App Center"></a>
 
 - **Windows x64** · The 44.17 MB installer is unsigned. Windows may show an unknown-publisher warning.
-- **Ubuntu App Center** · Signed Snap, 10.3 MB. Install with `sudo snap install respond-plus`.
+- **Ubuntu App Center** · Signed Snap 0.5.86, 10.3 MB. Install with `sudo snap install respond-plus`.
 - **Ubuntu, Arch and Android** · Launchers open Respond in your browser.
 - **iPhone** · [Add the web app to your Home Screen](IOS.md).
 
