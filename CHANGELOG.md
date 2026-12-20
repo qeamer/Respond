@@ -4,15 +4,15 @@
 
 **Changelog rule** — Keep all releases from Monday to Sunday in one weekly block. Put small fixes in short bullets under that week. Do not add a separate section for each patch version.
 
-<h2><img src="assets/section-titles/week-14-20-december.svg" alt="14–20 December 2026 · 0.5.57–0.5.90"></h2>
+<h2><img src="assets/section-titles/week-14-20-december.svg" alt="14–20 December 2026 · 0.5.57–0.5.91"></h2>
 
 - **Voice and Mini** — Native voice in Mini, reconnect after brief network loss, faster channel switching, and PTT or voice activation while a game is focused. Windows Mini lights up while PTT is held, moves by dragging its controls, and reuses the active session on repeated launch. Individual voice volume saves automatically and every participant can be muted locally with a right-click.
 - **Camera and screen sharing** — In-app source pickers, window previews, game audio, per-viewer controls, and recovery when video is interrupted. Windows sharing offers 1080p, 1440p and 4K at up to 30 FPS.
 - **Chat and Plus** — Image previews, hover enlargement, safer file uploads, clearer pins, and editable tasks, polls and decisions.
 - **Interface** — Compact channel lists, updated icons and colors, quieter notices, a glass-finish Windows Mini with a red lower edge and a filled microphone that shows speech or mute, and clearer microphone/headset mute markers.
-- **Reliability and updates** — Automatic update progress, device recovery improvements, and Windows security dependency updates.
-- **Android** — Signed 0.5.90 launcher, with the same signing identity as the previously emulator-tested 0.5.86.
-- **Ubuntu App Center** — Respond+ 0.5.90 is available as a signed [Snap package](https://snapcraft.io/respond-plus) on the stable channel. Automatic upgrade from 0.5.89 verified in Ubuntu WSL.
+- **Reliability and updates** — Windows lets you choose the folder on first install and reuses it for updates. Also includes update progress, device recovery improvements and security dependency updates.
+- **Android** — Signed 0.5.91 launcher, with the same signing identity as the previously emulator-tested 0.5.86.
+- **Ubuntu App Center** — Respond+ 0.5.91 is available as a signed [Snap package](https://snapcraft.io/respond-plus) on the stable channel. Upgrade from 0.5.90 verified in Ubuntu WSL.
 
 <h2><img src="assets/section-titles/week-7-13-december.svg" alt="7–13 December 2026 · 0.5.37–0.5.56"></h2>
 
