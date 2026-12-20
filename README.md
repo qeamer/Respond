@@ -46,13 +46,13 @@
 <table>
   <tr><th>Mini</th><th>Standard</th><th>Plus</th></tr>
   <tr>
-    <td valign="top"><a href="assets/mini-icons.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/mini-icons.png" width="196" alt="Windows Mini at four display scales, showing mute and speaking states"></picture></a></td>
-    <td valign="top"><a href="assets/standard.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/standard.png" width="180" alt="Standard with voice channels and chat"></picture></a></td>
-    <td valign="top"><a href="assets/plus.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/plus.png" width="410" alt="Plus with channel chat and a meeting poll"></picture></a></td>
+    <td valign="top"><a href="assets/mini-icons.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/mini-icons.png" width="196" alt="Native Windows Mini 0.5.88 with smooth red outline, normal, muted and speaking states"></picture></a></td>
+    <td valign="top"><a href="assets/standard.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/standard.png" width="180" alt="Standard demo with fictional members ida, helg, bust and two more in Room.1, skuld, yama and hera in Room.2"></picture></a></td>
+    <td valign="top"><a href="assets/plus.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/plus.png" width="410" alt="Plus demo with fictional users, channel chat and editable polls"></picture></a></td>
   </tr>
 </table>
 
-On Windows, use **F9** and **F10** to switch modes without leaving the call.
+Screenshots use fictional demo accounts. On Windows, use **F9** and **F10** to switch modes without leaving the call.
 
 ## ![Specifications](assets/section-titles/specifications.svg)
 
