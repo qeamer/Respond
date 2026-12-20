@@ -12,22 +12,22 @@
 
 ## ![Downloads](assets/section-titles/downloads.svg)
 
-**Windows, Ubuntu, Arch, Android and server 0.5.89**
+**Windows, Ubuntu, Arch, Android and server 0.5.90**
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.89/Respond-Setup-0.5.89.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.5.89 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.89/respond-node-0.5.89-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.5.89 Linux server-node for x64"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.90/Respond-Setup-0.5.90.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.5.90 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.90/respond-node-0.5.90-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.5.90 Linux server-node for x64"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.89/respond-0.5.89-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.89/respond-test_0.5.89-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.90/respond-0.5.90-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.90/respond-test_0.5.90-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.89/Respond-Android-0.5.89.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.90/Respond-Android-0.5.90.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
 
 <a href="https://snapcraft.io/respond-plus"><img src="assets/download-ubuntu-app-center.svg" width="238" alt="Get Respond+ from Ubuntu App Center"></a>
 
 - **Windows x64** · The 44.17 MB installer is unsigned. Windows may show an unknown-publisher warning.
-- **Ubuntu App Center** · Signed Snap 0.5.89, 10.3 MB. Install with `sudo snap install respond-plus`.
+- **Ubuntu App Center** · Signed Snap 0.5.90, 10.3 MB. Install with `sudo snap install respond-plus`.
 - **Ubuntu, Arch and Android** · Launchers open Respond in your browser.
 - **iPhone** · [Add the web app to your Home Screen](IOS.md).
 
-[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.89)
+[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.90)
 
 <a name="windows-resource-use"></a>
 
@@ -46,7 +46,7 @@
 <table>
   <tr><th>Mini</th><th>Standard</th><th>Plus</th></tr>
   <tr>
-    <td valign="top"><a href="assets/mini-icons.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/mini-icons.png" width="196" alt="Native Windows Mini 0.5.89 with a red lower edge and a filled microphone shown ready, muted and speaking"></picture></a></td>
+    <td valign="top"><a href="assets/mini-icons.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/mini-icons.png" width="196" alt="Native Windows Mini with a red lower edge and a filled microphone shown ready, muted and speaking"></picture></a></td>
     <td valign="top"><a href="assets/standard.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/standard.png" width="180" alt="Standard demo with fictional members ida, helg, bust and two more in Room.1, skuld, yama and hera in Room.2"></picture></a></td>
     <td valign="top"><a href="assets/plus.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/plus.png" width="410" alt="Plus demo with fictional users, channel chat and editable polls"></picture></a></td>
   </tr>
