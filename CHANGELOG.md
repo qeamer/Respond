@@ -11,8 +11,8 @@
 - **Chat and Plus** — Image previews, hover enlargement, safer file uploads, clearer pins, and editable tasks, polls and decisions.
 - **Interface** — Compact channel lists, updated icons and colors, quieter notices, a thin red Mini outline, and distinct microphone/headset mute markers.
 - **Reliability and updates** — Automatic update progress, device recovery improvements, and Windows security dependency updates.
-- **Android** — Signed 0.5.86 launcher. Upgrade from 0.5.81 and opening an HTTPS server in Chrome were verified on a Pixel 9 emulator.
-- **Ubuntu App Center** — Respond+ 0.5.86 is available as a signed [Snap package](https://snapcraft.io/respond-plus) on the stable channel. Upgrade from 0.5.84 to 0.5.86 verified in Ubuntu WSL.
+- **Android** — Signed 0.5.87 launcher, with the same signing identity as the previously emulator-tested 0.5.86.
+- **Ubuntu App Center** — Respond+ 0.5.87 is available as a signed [Snap package](https://snapcraft.io/respond-plus) on the stable channel. Upgrade from 0.5.86 to 0.5.87 verified in Ubuntu WSL.
 
 <h2><img src="assets/section-titles/week-7-13-december.svg" alt="7–13 December 2026 · 0.5.37–0.5.56"></h2>
 
