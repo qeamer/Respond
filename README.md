@@ -12,22 +12,22 @@
 
 ## ![Downloads](assets/section-titles/downloads.svg)
 
-**Windows 0.5.85 · Linux and server 0.5.84**
+**Windows, Ubuntu, Arch and server 0.5.86**
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.85/Respond-Setup-0.5.85.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.5.85 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.84/respond-node-0.5.84-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.5.84 Linux server-node for x64"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.86/Respond-Setup-0.5.86.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.5.86 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.86/respond-node-0.5.86-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.5.86 Linux server-node for x64"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.5.84/respond-0.5.84-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.84/respond-test_0.5.84-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.5.86/respond-0.5.86-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.5.86/respond-test_0.5.86-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
 
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.81/Respond-Android-0.5.81.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
 
 <a href="https://snapcraft.io/respond-plus"><img src="assets/download-ubuntu-app-center.svg" width="238" alt="Get Respond+ from Ubuntu App Center"></a>
 
-- **Windows x64** · The 44.16 MB installer is unsigned. Windows may show an unknown-publisher warning.
+- **Windows x64** · The 44.17 MB installer is unsigned. Windows may show an unknown-publisher warning.
 - **Ubuntu App Center** · Signed Snap, 10.3 MB. Install with `sudo snap install respond-plus`.
 - **Ubuntu, Arch and Android** · Launchers open Respond in your browser.
 - **iPhone** · [Add the web app to your Home Screen](IOS.md).
 
-[Windows release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.85) · [Linux and server releases](https://github.com/qeamer/Respond/releases/tag/v0.5.84)
+[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.5.86)
 
 <a name="windows-resource-use"></a>
 
