@@ -47,7 +47,7 @@
   <tr><th>Mini</th><th>Standard</th><th>Plus</th></tr>
   <tr>
     <td valign="top"><a href="assets/mini-icons.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/mini-icons.png" width="196" alt="Native Windows Mini with a red lower edge and a filled microphone shown ready, muted and speaking"></picture></a></td>
-    <td valign="top"><a href="assets/standard.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/standard.png" width="180" alt="Standard demo with fictional members ida, helg, bust and two more in Room.1, skuld, yama and hera in Room.2"></picture></a></td>
+    <td valign="top"><a href="assets/standard.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/standard.png" width="180" alt="Standard demo with fictional members ida, helga, buster and two more in Room.1, skuld, yama and hera in Room.2"></picture></a></td>
     <td valign="top"><a href="assets/plus.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/plus.png" width="410" alt="Plus demo with fictional users, channel chat and editable polls"></picture></a></td>
   </tr>
 </table>
