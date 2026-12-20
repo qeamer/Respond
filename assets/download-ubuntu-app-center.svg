@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="238" height="64" viewBox="0 0 238 64">
+  <title>Ubuntu App Center</title>
+  <rect x=".5" y=".5" width="237" height="63" rx="9" fill="#191d24" stroke="#565e6a"/>
+  <g fill="none" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="14" y="24" width="27" height="25" rx="4"/>
+    <path d="M21 24v-4a6.5 6.5 0 0 1 13 0v4"/>
+    <circle cx="27.5" cy="36.5" r="6.5"/>
+  </g>
+  <g fill="#E03131" stroke="#191d24" stroke-width="1">
+    <circle cx="27.5" cy="30" r="2.7"/>
+    <circle cx="33.1" cy="39.8" r="2.7"/>
+    <circle cx="21.9" cy="39.8" r="2.7"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="53" y="26" font-size="12" fill="#c2c9d2">Get it from</text>
+    <text x="53" y="46" font-size="16" font-weight="600" fill="#ffffff">Ubuntu App Center</text>
+  </g>
+  <path d="M210 25h9v9m0-9-13 13" fill="none" stroke="#E03131" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

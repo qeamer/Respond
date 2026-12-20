@@ -20,7 +20,10 @@
 
 <a href="https://github.com/qeamer/Respond/releases/download/v0.5.81/Respond-Android-0.5.81.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
 
+<a href="https://snapcraft.io/respond-plus"><img src="assets/download-ubuntu-app-center.svg" width="238" alt="Get Respond+ from Ubuntu App Center"></a>
+
 - **Windows x64** · The 44.16 MB installer is unsigned. Windows may show an unknown-publisher warning.
+- **Ubuntu App Center** · Signed Snap, 10.3 MB. Install with `sudo snap install respond-plus`.
 - **Ubuntu, Arch and Android** · Launchers open Respond in your browser.
 - **iPhone** · [Add the web app to your Home Screen](IOS.md).
 

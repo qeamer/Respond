@@ -10,6 +10,8 @@
   - Verify sign-in, channel changes, two-way voice, push-to-talk, voice activation, chat and image uploads. Check camera and screen sharing in both directions where supported.
   - Test permissions, headset changes, sleep, screen lock and reconnection. Verify Linux node upgrades preserve existing data.
   - Publish results by platform and version, distinguishing passed, failed, untested and unsupported features.
+- **Ubuntu App Center** — [Respond+ 0.5.84 is published](https://snapcraft.io/respond-plus). Verify voice, media, updates and automatic browser launch on a full Ubuntu desktop.
+- **Arch Linux** — Publish the prepared AUR package when new maintainer registrations reopen.
 - Refine the Mini toolbar with clearer icons, more even spacing and easier-to-read mute and connection states. Keep it compact.
 - Keep incoming voices clear when you mute your mic or switch to Mini. Cut call delay and Mini’s background CPU and GPU use while gaming.
 - Keep small text readable when several people share over a busy home connection.
