@@ -4,6 +4,10 @@
 
 **Changelog rule** — Keep all releases from Monday to Sunday in one weekly block. Put small fixes in short bullets under that week. Do not add a separate section for each patch version.
 
+<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97"></h2>
+
+- **Privacy** — Removed central diagnostic requests. External image previews require a click; uploaded and node-hosted images still load automatically. Updated Norwegian and English notices.
+
 <h2><img src="assets/section-titles/week-14-20-december.svg" alt="14–20 December 2026 · 0.5.57–0.5.96"></h2>
 
 - **Voice and Mini** — Mini remembers an early Expand click while Standard is closing. The Windows receiver adapts to repeated network delays and shortens the buffer again when arrivals stabilize. Native voice in Mini, reconnect after brief network loss, faster channel switching, and PTT or voice activation while a game is focused. Windows Mini lights up while PTT is held, moves by dragging its controls, and reuses the active session on repeated launch. Two installed Windows clients verified that speech reached the receiver after switching between Sound BlasterX G6 and Realtek with Respond in the background, using both PTT and voice activation. The selected mode persisted after restart. Individual voice volume saves automatically and every participant can be muted locally with a right-click.
