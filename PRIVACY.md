@@ -1,4 +1,4 @@
-# Choosing a server
+# Respond+ privacy
 
 Downloading Respond and joining a voice server are separate steps. GitHub serves these release files and supplies aggregate download counts for each file. Multiple downloads by one person count separately. GitHub describes its own data handling in the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
@@ -8,7 +8,11 @@ For automatic AFK, the Windows app checks how long the session has been idle. Th
 
 On a shared PC, leave **Remember me on this PC** unchecked. Keep your personal recovery code private. Independent server operators may opt in to reporting aggregate concurrent-session counts.
 
-## Invitation-only server-node
+## Diagnostics in earlier versions
+
+Earlier clients, including the original 0.5.96 release, enabled central diagnostics by default. They can attempt to send Supabase a nickname, app version, Ro+ setting, event type, call duration, interruption count and optional error notes. These reports can identify a user. On older clients you can disable **Send testlogg** in Settings. Contact the operator about earlier reports. The Helsinki web app has removed this diagnostic sender.
+
+## Helsinki server-node
 
 Kent Nygjerdet operates the invitation-only test server-node. Its notices explain how it processes data, how long it keeps records and how to request access or deletion. For another server, contact its operator. [English notice](https://respond.5-222-37-123.sslip.io/assets/privacy-en.html) · [Norwegian notice](https://respond.5-222-37-123.sslip.io/assets/privacy-no.html)
 
