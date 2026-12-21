@@ -4,8 +4,9 @@
 
 **Changelog rule** — Keep all releases from Monday to Sunday in one weekly block. Put small fixes in short bullets under that week. Do not add a separate section for each patch version.
 
-<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.5.98"></h2>
+<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.5.99"></h2>
 
+- **Shortcuts** — Separate configurable microphone and headphone mute shortcuts, including Windows games and Mini. Settings remember both keys and reject conflicts.
 - **Mini** — Expand opens Standard on the first click, including when Windows changes focus during the handoff.
 - **Privacy** — Removed central diagnostic requests. External image previews require a click; uploaded and node-hosted images still load automatically. Updated Norwegian and English notices.
 
