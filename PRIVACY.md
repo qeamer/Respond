@@ -4,13 +4,15 @@ Downloading Respond and joining a voice server are separate steps. GitHub serves
 
 When you join a server, its operator receives your nickname, connection information and the content you choose to share. The operator controls access, logging, retention and any enabled recording. Ask your host for their privacy notice. The client offers microphone, camera and screen sharing. Its Ro+ microphone filter runs locally. WebRTC connection setup may contact a configured STUN service, which can receive your IP address.
 
+External image URLs in earlier versions can load automatically. The image host can receive your IP address and the requested URL. The planned client update makes external images opt-in per image; uploaded images and node-hosted images remain available. Desktop updates contact GitHub. If an independent operator configures TURN or external authentication, that service can receive connection or authentication metadata.
+
 For automatic AFK, the Windows app checks how long the session has been idle. The check stays on your PC. The server receives your away status and channel change.
 
 On a shared PC, leave **Remember me on this PC** unchecked. Keep your personal recovery code private. Independent server operators may opt in to reporting aggregate concurrent-session counts.
 
 ## Diagnostics in earlier versions
 
-Earlier clients, including the original 0.5.96 release, enabled central diagnostics by default. They can attempt to send Supabase a nickname, app version, Ro+ setting, event type, call duration, interruption count and optional error notes. These reports can identify a user. On older clients you can disable **Send testlogg** in Settings. Contact the operator about earlier reports. The Helsinki web app has removed this diagnostic sender.
+Earlier clients, including the original 0.5.96 release, enabled central diagnostics by default. They can attempt to send Supabase a nickname, app version, Ro+ setting, event type, call duration, interruption count and optional error notes. These reports can identify a user. On older clients you can disable **Send testlogg** in Settings. Contact the operator about earlier reports. The Helsinki web app has removed this diagnostic sender. On 21 December 2026 the central testlogg table was confirmed absent, so legacy write attempts cannot store reports there. Older installed clients may still attempt requests. Disable diagnostics in settings until an updated client is available.
 
 ## Helsinki server-node
 
