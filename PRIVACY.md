@@ -12,7 +12,7 @@ On a shared PC, leave **Remember me on this PC** unchecked. Keep your personal r
 
 ## Diagnostics in earlier versions
 
-Earlier clients, including the original 0.5.96 release, enabled central diagnostics by default. They can attempt to send Supabase a nickname, app version, Ro+ setting, event type, call duration, interruption count and optional error notes. These reports can identify a user. On older clients you can disable **Send testlogg** in Settings. Contact the operator about earlier reports. The Helsinki web app has removed this diagnostic sender. On 21 December 2026 the central testlogg table was confirmed absent, so legacy write attempts cannot store reports there. Older installed clients may still attempt requests. Update to Respond 0.5.97, which removes the diagnostic sender. Until you update, disable diagnostics in settings.
+Earlier clients, including the original 0.5.96 release, enabled central diagnostics by default. They can attempt to send Supabase a nickname, app version, Ro+ setting, event type, call duration, interruption count and optional error notes. These reports can identify a user. On older clients you can disable **Send testlogg** in Settings. Contact the operator about earlier reports. The Helsinki web app has removed this diagnostic sender. An earlier version of this notice said the central testlogg table was absent. That was wrong: it still accepted reports until 22 December 2026. Writing is now blocked, so legacy attempts can no longer store reports there. Older installed clients may still attempt requests. Update to Respond 0.5.97, which removes the diagnostic sender. Until you update, disable diagnostics in settings.
 
 ## Helsinki server-node
 
