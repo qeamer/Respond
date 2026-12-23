@@ -4,13 +4,13 @@
 
 **Changelog rule** — Keep all releases from Monday to Sunday in one weekly block. Put small fixes in short bullets under that week. Do not add a separate section for each patch version.
 
-<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.6.3"></h2>
+<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.6.4"></h2>
 
 - **Security (0.6.2)** — Update both the app and the server. Earlier versions let a hostile server run code in the app. The server also limits floods, password guesses and silent connections, and logs role changes, pauses and bans.
 - **People and rooms** — A new access panel behind the shield. Pick admins and moderators from one list, with undo, moderator for 12 hours and a 10 minute pause. Create, rename and lock rooms there too.
 - **Sound on Windows** — Much weaker typing, clicks, breathing, sniffing and headset bumps, without dampening laughter or adding delay. Trained mostly on one voice and headset; keys struck inside words can still be heard. Playback queues 15 ms instead of 30.
 - **Test microphone** — One button lets you hear yourself as others do, on Windows and in browsers.
-- **Icons (0.6.3)** — New filled icons that are easier to see. Red marks only what is off, active or added.
+- **Icons (0.6.3–0.6.4)** — New filled icons that are easier to see, also in Mini. Red marks only what is off, active or added.
 - **Interface** — Full names in the channel list when there is room, small icons for muted microphone and headphones, and a notice when a room is recorded. The first load is 207 KB instead of 639.
 - **Settings** — Clearer navigation, rounded controls and subtle Respond-red highlights. Fits the standard window.
 - **Shortcuts** — Click to learn independent Mic Mute and Speaker Mute keys, keyboard combinations and mouse buttons 3–5. Windows global shortcuts work across applications; bare mouse bindings also work while game modifiers are held. Settings remember keys and reject conflicts.
