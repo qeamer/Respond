@@ -12,24 +12,24 @@
 
 ## ![Downloads](assets/section-titles/downloads.svg)
 
-**Windows, Ubuntu, Arch, Android and server 0.6.4**
+**Windows, Ubuntu, Arch, Android and server 0.6.6**
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.6.4/Respond-Setup-0.6.4.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.6.4 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.6.4/respond-node-0.6.4-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.6.4 Linux server-node for x64"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.6.6/Respond-Setup-0.6.6.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.6.6 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.6.6/respond-node-0.6.6-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.6.6 Linux server-node for x64"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.6.4/respond-0.6.4-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.6.4/respond-test_0.6.4-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.6.6/respond-0.6.6-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.6.6/respond-test_0.6.6-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.6.4/Respond-Android-0.6.4.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.6.6/Respond-Android-0.6.6.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
 
 <a href="https://snapcraft.io/respond-plus"><img src="assets/download-ubuntu-app-center.svg" width="238" alt="Get Respond+ from Ubuntu App Center"></a>
 
-- **Windows x64** · The 44.37 MB installer is unsigned. Windows may show an unknown-publisher warning.
+- **Windows x64** · The 44.38 MB installer is unsigned. Windows may show an unknown-publisher warning.
 - **Ubuntu App Center** · Stable Snap package. Install with `sudo snap install respond-plus`.
 - **Ubuntu, Arch and Android** · Launchers open Respond in your browser.
 - **iPhone** · [Add the web app to your Home Screen](IOS.md).
 
 **Update both the app and your server.** Versions before 0.6.2 have important security holes.
 
-[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.6.4)
+[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.6.6)
 
 <a name="windows-resource-use"></a>
 
@@ -62,6 +62,19 @@ The shield beside **Channels** opens one list of everyone with an account. Pick 
 
 Screenshots use fictional demo accounts. On Windows, use **F9** and **F10** to switch modes without leaving the call.
 
+<a name="ro-plus"></a>
+
+## ![Ro+ · Keep your voice clear](assets/section-titles/ro-keep-your-voice-clear.svg)
+
+Ro+ is the noise filter inside Respond, made by Kent Nygjerdet with development support from Ingvar Sivle. It runs on your own device. This is what happened in 2026:
+
+- **May–June** · First version, as an Android app that filters the microphone live at 48 kHz.
+- **July** · A test bench with real recordings of typing, mouse clicks, coughing and breathing, so each change can be measured.
+- **September–October** · Better timing in the filter, and tests that check quiet word starts and endings.
+- **December** · Two small neural networks in the Windows app. They weaken typing, clicks, breathing and headset bumps without adding delay to the 8 ms filter. Every new version is also tested on laughter, so it is left alone.
+
+**Next:** keys struck in the middle of a word, and more voices and headsets.
+
 ## ![Specifications](assets/section-titles/specifications.svg)
 
 <picture><source media="(max-width: 767px)" srcset="assets/mobile/overview.svg"><img src="assets/overview.svg" alt="Respond features including native Windows Mini, the Ro+ noise filter and screen sharing."></picture>
@@ -71,6 +84,16 @@ Screenshots use fictional demo accounts. On Windows, use **F9** and **F10** to s
 | Windows audio | All three modes use the native voice engine. Ro+ filters microphone audio before Opus encoding. The filter is trained mostly on one voice and headset, and keys struck in the middle of a word can still be heard. |
 | Mobile | Microphone access and background audio depend on the browser and device. |
 | [Server](HOSTING.md) | Linux x64 with SQLite. Windows video requires node 0.5.79 or later. |
+
+**Latency on Windows, 0.6.6**
+
+| Step | Time |
+| :--- | ---: |
+| Ro+ noise filter | 8 ms |
+| Voice packet | 10 ms |
+| Received packet to the end of the Windows sound queue | about 27 ms, before 43 |
+
+The last row was measured with simulated packets on one PC with a Sound BlasterX G6. The network and the sound card's own delay come in addition. The full delay from microphone to headset has not been measured for this version. [Earlier measurements](benchmarks/README.md#microphone-to-headset)
 
 <details>
 <summary>Windows controls and shortcuts</summary>
