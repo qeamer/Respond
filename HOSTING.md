@@ -7,13 +7,13 @@ Download the package for your desktop from [Downloads](README.md#downloads). Run
 **Ubuntu x64**
 
 ```sh
-sudo apt install ./respond-test_0.5.84-1_amd64.deb
+sudo apt install ./respond-test_0.6.1-1_amd64.deb
 ```
 
 **Arch x64**
 
 ```sh
-sudo pacman -U ./respond-0.5.84-1-x86_64.pkg.tar.gz
+sudo pacman -U ./respond-0.6.1-1-x86_64.pkg.tar.gz
 ```
 
 ## Set up a private node on Linux x64
@@ -21,8 +21,8 @@ sudo pacman -U ./respond-0.5.84-1-x86_64.pkg.tar.gz
 Download the standalone node and run these commands from your download folder.
 
 ```sh
-chmod +x respond-node-0.5.84-linux-amd64
-./respond-node-0.5.84-linux-amd64 -install
+chmod +x respond-node-0.6.1-linux-amd64
+./respond-node-0.6.1-linux-amd64 -install
 ```
 
 Follow the terminal instructions to create the owner account. This setup listens on loopback and stores its files under `~/.local/share/respond-node/`. To update this installation, back up the folder, run the new binary with `-install` and restart the node. The installer replaces the program and keeps the database and passwords.
@@ -32,8 +32,8 @@ Follow the terminal instructions to create the owner account. This setup listens
 Use the standalone Linux x64 binary. For a local check, run these commands in the folder where you want to keep the database. To claim the first owner account, follow the setup steps below before anyone signs in.
 
 ```sh
-chmod +x respond-node-0.5.84-linux-amd64
-./respond-node-0.5.84-linux-amd64 -addr 127.0.0.1:8080 -db ./respond.db
+chmod +x respond-node-0.6.1-linux-amd64
+./respond-node-0.6.1-linux-amd64 -addr 127.0.0.1:8080 -db ./respond.db
 ```
 
 On a new, empty server, press Ctrl+C to stop the local check. Set a private setup password in `RESPOND_SERVER_PASSWORD` and repeat the last command with `-first-owner` appended. Sign in at `http://127.0.0.1:8080` with your own nickname first. Restart without the flag and change the server password before inviting others. Owners and admins can assign moderators from the connection indicator context menu. Moderators can move guests between channels.

@@ -83,7 +83,7 @@ Select an online nickname to send an encrypted private message.
 | Tap <kbd>+</kbd> | Raise volume by 5 points |
 | Hold <kbd>+</kbd> and tap <kbd>−</kbd> | Lower volume by 5 points |
 
-These shortcuts pause while typing in chat. Customize them in **Settings → General → Keyboard shortcuts**.
+These shortcuts pause while typing in chat. Customize them in **Settings → Keyboard shortcuts**, where you can also pick separate keys or mouse buttons for **Mic Mute** and **Speaker Mute**.
 
 </details>
 

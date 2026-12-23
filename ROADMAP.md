@@ -10,7 +10,8 @@
   - Verify sign-in, channel changes, two-way voice, push-to-talk, voice activation, chat and image uploads. Check camera and screen sharing in both directions where supported.
   - Test permissions, headset changes, sleep, screen lock and reconnection. Verify Linux node upgrades preserve existing data.
   - Publish results by platform and version, distinguishing passed, failed, untested and unsupported features.
-- **Ubuntu App Center** — [Respond+ 0.5.87 is published](https://snapcraft.io/respond-plus). Verify voice, media, updates and automatic browser launch on a full Ubuntu desktop.
+- **Ubuntu App Center** — [Respond+ 0.6.1 is published](https://snapcraft.io/respond-plus). Verify voice, media, updates and automatic browser launch on a full Ubuntu desktop.
+- **People and rooms** — One simple list where the owner picks admins and moderators, with undo, and where rooms get a name or password. In testing for the next release.
 - **Arch Linux** — Publish the prepared AUR package when new maintainer registrations reopen.
 - Refine the Mini toolbar with clearer icons, more even spacing and easier-to-read mute and connection states. Keep it compact.
 - Keep incoming voices clear when you mute your mic or switch to Mini. Cut call delay and Mini’s background CPU and GPU use while gaming.
@@ -24,6 +25,7 @@
 
 ### ![Audio](assets/section-titles/roadmap-audio.svg)
 
+- Suggest settings that suit your headset when Respond recognises the sound card.
 - Improve headset recovery across sleep and wake on different devices.
 - Soften mouse and keyboard clicks during speech without losing quiet consonants. Reduce room echo and hiss in pauses.
 - Let people record a short mic test and hear the same clip with Ro+ on and off. Keep it on the device and discard it when the test closes.
