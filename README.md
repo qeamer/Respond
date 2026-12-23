@@ -54,7 +54,7 @@
   </tr>
 </table>
 
-### People and rooms
+### ![People and rooms](assets/section-titles/people-and-rooms.svg)
 
 <a href="assets/access-panel.png"><img src="assets/access-panel.png" width="340" alt="Access panel with fictional accounts, listing one owner, one admin, two moderators and guests, with a Guest, Mod or Admin choice on each row"></a>
 
