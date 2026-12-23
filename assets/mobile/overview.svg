@@ -5,9 +5,9 @@
 </g><g transform="translate(0 110)"><rect width="320" height="102" rx="10" fill="#20242B"/><path d="M2 6h20v12H2z M6 12h1m3 0h1m6-2v4m-2-2h4" transform="translate(14 12)" stroke="#E03131" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none"/><text x="48" y="30" fill="#F3F4F6" font-size="19" font-weight="600" text-anchor="start">Mini mode</text>
 <text x="16" y="60" fill="#C3CAD4" font-size="17" font-weight="400" text-anchor="start">Mute, switch servers or expand</text>
 <text x="16" y="83" fill="#C3CAD4" font-size="17" font-weight="400" text-anchor="start">from the compact toolbar.</text>
-</g><g transform="translate(0 220)"><rect width="320" height="102" rx="10" fill="#20242B"/><path d="M2 11v2m4-6v10m4-14v18m4-14v10m4-8v6m4-4v2" transform="translate(14 12)" stroke="#E03131" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none"/><text x="48" y="30" fill="#F3F4F6" font-size="19" font-weight="600" text-anchor="start">Ro+ M1</text>
-<text x="16" y="60" fill="#C3CAD4" font-size="17" font-weight="400" text-anchor="start">Reduce keyboard clicks before</text>
-<text x="16" y="83" fill="#C3CAD4" font-size="17" font-weight="400" text-anchor="start">your voice is sent.</text>
+</g><g transform="translate(0 220)"><rect width="320" height="102" rx="10" fill="#20242B"/><path d="M2 11v2m4-6v10m4-14v18m4-14v10m4-8v6m4-4v2" transform="translate(14 12)" stroke="#E03131" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none"/><text x="48" y="30" fill="#F3F4F6" font-size="19" font-weight="600" text-anchor="start">Ro+ noise filter</text>
+<text x="16" y="60" fill="#C3CAD4" font-size="17" font-weight="400" text-anchor="start">Softens typing, clicks and</text>
+<text x="16" y="83" fill="#C3CAD4" font-size="17" font-weight="400" text-anchor="start">breathing on Windows.</text>
 </g><g transform="translate(0 330)"><rect width="320" height="102" rx="10" fill="#20242B"/><path d="M2 4h20v13H2z M8 21h8m-4-4v4 M9 11l3-3 3 3m-3-3v6" transform="translate(14 12)" stroke="#E03131" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none"/><text x="48" y="30" fill="#F3F4F6" font-size="19" font-weight="600" text-anchor="start">Screen sharing</text>
 <text x="16" y="60" fill="#C3CAD4" font-size="17" font-weight="400" text-anchor="start">1440p by default, up to 30 FPS.</text>
 <text x="16" y="83" fill="#C3CAD4" font-size="17" font-weight="400" text-anchor="start">Also 1080p, 4K or original size.</text>
@@ -18,8 +18,8 @@
 <text x="16" y="60" fill="#C3CAD4" font-size="17" font-weight="400" text-anchor="start">Select a nickname to start</text>
 <text x="16" y="83" fill="#C3CAD4" font-size="17" font-weight="400" text-anchor="start">an encrypted private chat.</text>
 </g><g transform="translate(0 660)"><rect width="320" height="102" rx="10" fill="#20242B"/><path d="M3 3h18v7H3z M3 14h18v7H3z M7 6.5h1m-1 11h1" transform="translate(14 12)" stroke="#E03131" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none"/><text x="48" y="30" fill="#F3F4F6" font-size="19" font-weight="600" text-anchor="start">Host your own server</text>
-<text x="16" y="60" fill="#C3CAD4" font-size="17" font-weight="400" text-anchor="start">Run a Linux node and manage</text>
-<text x="16" y="83" fill="#C3CAD4" font-size="17" font-weight="400" text-anchor="start">your own channels.</text>
+<text x="16" y="60" fill="#C3CAD4" font-size="17" font-weight="400" text-anchor="start">Run a Linux node and pick</text>
+<text x="16" y="83" fill="#C3CAD4" font-size="17" font-weight="400" text-anchor="start">admins from one list.</text>
 </g><g transform="translate(0 770)"><rect width="320" height="102" rx="10" fill="#20242B"/><path d="M4 20v-3m5 3v-7m5 7V9m5 11V4" transform="translate(14 12)" stroke="#E03131" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none"/><text x="48" y="30" fill="#F3F4F6" font-size="19" font-weight="600" text-anchor="start">Voice input</text>
 <text x="16" y="60" fill="#C3CAD4" font-size="17" font-weight="400" text-anchor="start">Use push-to-talk or turn on</text>
 <text x="16" y="83" fill="#C3CAD4" font-size="17" font-weight="400" text-anchor="start">voice activation.</text>

@@ -11,7 +11,6 @@
   - Test permissions, headset changes, sleep, screen lock and reconnection. Verify Linux node upgrades preserve existing data.
   - Publish results by platform and version, distinguishing passed, failed, untested and unsupported features.
 - **Ubuntu App Center** — [Respond+ 0.6.1 is published](https://snapcraft.io/respond-plus). Verify voice, media, updates and automatic browser launch on a full Ubuntu desktop.
-- **People and rooms** — One simple list where the owner picks admins and moderators, with undo, and where rooms get a name or password. In testing for the next release.
 - **Arch Linux** — Publish the prepared AUR package when new maintainer registrations reopen.
 - Refine the Mini toolbar with clearer icons, more even spacing and easier-to-read mute and connection states. Keep it compact.
 - Keep incoming voices clear when you mute your mic or switch to Mini. Cut call delay and Mini’s background CPU and GPU use while gaming.

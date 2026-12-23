@@ -2174,7 +2174,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 --------------------
 
-golang.org/x/net v0.63.0
+golang.org/x/net v0.64.0
 
 LICENSE
 Copyright 2009 The Go Authors.
@@ -2692,3 +2692,44 @@ https://datatracker.ietf.org/ipr/1914/
 
 Broadcom Corporation:
 https://datatracker.ietf.org/ipr/1526/
+
+--------------------
+
+Sound recordings used to train and test the Ro+ noise models
+
+No recording is included in Respond. The models were trained on the
+author's own recordings and on parts of these public collections:
+
+LibriSpeech (Panayotov, Chen, Povey, Khudanpur), CC BY 4.0
+https://www.openslr.org/12
+
+VCTK Corpus (Yamagishi, Veaux, MacDonald), CC BY 4.0, testing only
+https://doi.org/10.7488/ds/2645
+
+FSD50K (Fonseca, Favory, Pons, Font, Serra), clips under CC0 and CC BY
+https://doi.org/10.5281/zenodo.4060432
+
+FSD50K clips under CC BY, from Freesound:
+- "keyboard-rhymtic.wav" by Anton: https://freesound.org/people/Anton/sounds/136/
+- "keyboard-typing.wav" by Anton: https://freesound.org/people/Anton/sounds/137/
+- "computer_keyboard_hacking.aif" by cfork: https://freesound.org/people/cfork/sounds/7968/
+- "Keyboard Key Typing.MP3" by Percy Duke: https://freesound.org/people/Percy%20Duke/sounds/23444/
+- "malexmedia_frantic_typing.wav" by malexmedia: https://freesound.org/people/malexmedia/sounds/31817/
+- "Typing.wav" by mookie182: https://freesound.org/people/mookie182/sounds/52237/
+- "Cough01.wav" by LG: https://freesound.org/people/LG/sounds/17167/
+- "Cough02.wav" by LG: https://freesound.org/people/LG/sounds/17168/
+- "cough1.aiff" by Fratz: https://freesound.org/people/Fratz/sounds/19111/
+- "cough10.aiff" by Fratz: https://freesound.org/people/Fratz/sounds/19112/
+- "cough11.aiff" by Fratz: https://freesound.org/people/Fratz/sounds/19113/
+- "cough12.aiff" by Fratz: https://freesound.org/people/Fratz/sounds/19114/
+- "cough13.aiff" by Fratz: https://freesound.org/people/Fratz/sounds/19115/
+- "cough14.aiff" by Fratz: https://freesound.org/people/Fratz/sounds/19116/
+- "cough2.aiff" by Fratz: https://freesound.org/people/Fratz/sounds/19117/
+- "cough3.aiff" by Fratz: https://freesound.org/people/Fratz/sounds/19118/
+- "desk ventilator" by fresco: https://freesound.org/people/fresco/sounds/35627/
+- "20060221.box.fan.fast.wav" by dobroide: https://freesound.org/people/dobroide/sounds/48936/
+- "biz-bathroom-fan-03.wav" by aesqe: https://freesound.org/people/aesqe/sounds/138203/
+- "biz-bathroom-fan-02.wav" by aesqe: https://freesound.org/people/aesqe/sounds/138204/
+- "VentilationShaft.wav" by thegreenguerilla: https://freesound.org/people/thegreenguerilla/sounds/164309/
+- "fan sound" by ibm5155: https://freesound.org/people/ibm5155/sounds/174919/
+- "bathroom vent at work 2" by ChrisReierson: https://freesound.org/people/ChrisReierson/sounds/384016/

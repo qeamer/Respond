@@ -4,7 +4,7 @@
   <img src="assets/respond-hero-light.png" alt="Respond+ voice chat for gaming and meetings, in Mini, Standard and Plus modes.">
 </picture>
 
-**Voice chat for games and meetings.** Join with an invite or host your own server.
+**Voice chat for games and meetings.** Join with an invite or host your own server. The app speaks English, Norwegian, Swedish, Danish, German, French, Spanish and Dutch.
 
 [What's new](CHANGELOG.md) · [Host a server](HOSTING.md) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
@@ -12,22 +12,24 @@
 
 ## ![Downloads](assets/section-titles/downloads.svg)
 
-**Windows, Ubuntu, Arch, Android and server 0.6.1**
+**Windows, Ubuntu, Arch, Android and server 0.6.2**
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.6.1/Respond-Setup-0.6.1.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.6.1 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.6.1/respond-node-0.6.1-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.6.1 Linux server-node for x64"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.6.2/Respond-Setup-0.6.2.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.6.2 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.6.2/respond-node-0.6.2-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.6.2 Linux server-node for x64"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.6.1/respond-0.6.1-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.6.1/respond-test_0.6.1-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.6.2/respond-0.6.2-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.6.2/respond-test_0.6.2-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.6.1/Respond-Android-0.6.1.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.6.2/Respond-Android-0.6.2.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
 
 <a href="https://snapcraft.io/respond-plus"><img src="assets/download-ubuntu-app-center.svg" width="238" alt="Get Respond+ from Ubuntu App Center"></a>
 
-- **Windows x64** · The 44.20 MB installer is unsigned. Windows may show an unknown-publisher warning.
+- **Windows x64** · The 44.37 MB installer is unsigned. Windows may show an unknown-publisher warning.
 - **Ubuntu App Center** · Stable Snap package. Install with `sudo snap install respond-plus`.
 - **Ubuntu, Arch and Android** · Launchers open Respond in your browser.
 - **iPhone** · [Add the web app to your Home Screen](IOS.md).
 
-[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.6.1)
+**Update both the app and your server.** 0.6.2 closes important security holes.
+
+[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.6.2)
 
 <a name="windows-resource-use"></a>
 
@@ -47,20 +49,26 @@
   <tr><th>Mini</th><th>Standard</th><th>Plus</th></tr>
   <tr>
     <td valign="top"><a href="assets/mini-icons.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/mini-icons.png" width="196" alt="Native Windows Mini with a red lower edge and a filled microphone shown ready, muted and speaking"></picture></a></td>
-    <td valign="top"><a href="assets/standard.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/standard.png" width="180" alt="Standard demo with fictional members ida, helga, buster and two more in Room.1, skuld, yama and hera in Room.2"></picture></a></td>
+    <td valign="top"><a href="assets/standard.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/standard.png" width="180" alt="Standard demo with fictional members ida, orion, helga, buster and nova in Room.1, and skuld, yama and hera in Room.2. Small icons show who is muted."></picture></a></td>
     <td valign="top"><a href="assets/plus.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/plus.png" width="410" alt="Plus demo with fictional users, channel chat and editable polls"></picture></a></td>
   </tr>
 </table>
+
+### People and rooms
+
+<a href="assets/access-panel.png"><img src="assets/access-panel.png" width="340" alt="Access panel with fictional accounts, listing one owner, one admin, two moderators and guests, with a Guest, Mod or Admin choice on each row"></a>
+
+The shield beside **Channels** opens one list of everyone with an account. Pick who is a guest, moderator or admin, undo a mistake, or make someone a moderator for 12 hours. Rooms get their names and passwords in the same place.
 
 Screenshots use fictional demo accounts. On Windows, use **F9** and **F10** to switch modes without leaving the call.
 
 ## ![Specifications](assets/section-titles/specifications.svg)
 
-<picture><source media="(max-width: 767px)" srcset="assets/mobile/overview.svg"><img src="assets/overview.svg" alt="Respond features including native Windows Mini, Ro+ M1 and screen sharing."></picture>
+<picture><source media="(max-width: 767px)" srcset="assets/mobile/overview.svg"><img src="assets/overview.svg" alt="Respond features including native Windows Mini, the Ro+ noise filter and screen sharing."></picture>
 
 | Platform | Technical details |
 | :--- | :--- |
-| Windows audio | All three modes use the native voice engine. Ro+ filters microphone audio before Opus encoding. |
+| Windows audio | All three modes use the native voice engine. Ro+ filters microphone audio before Opus encoding. The filter is trained mostly on one voice and headset, and keys struck in the middle of a word can still be heard. |
 | Mobile | Microphone access and background audio depend on the browser and device. |
 | [Server](HOSTING.md) | Linux x64 with SQLite. Windows video requires node 0.5.79 or later. |
 
@@ -69,7 +77,7 @@ Screenshots use fictional demo accounts. On Windows, use **F9** and **F10** to s
 
 <a name="microphone"></a>
 
-Choose your microphone and speakers separately in **Settings → Audio**. In Mini, click the **R** to switch servers or disconnect.
+Choose your microphone and speakers separately in **Settings → Audio**. Press **Test microphone** to hear yourself as others do. In Mini, click the **R** to switch servers or disconnect.
 
 <a name="encrypted-private-messages"></a>
 
