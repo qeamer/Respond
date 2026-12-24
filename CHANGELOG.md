@@ -4,9 +4,14 @@
 
 **Changelog rule** — Keep all releases from Monday to Sunday in one weekly block. Put small fixes in short bullets under that week. Do not add a separate section for each patch version.
 
-<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.6.6"></h2>
+<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.6.7"></h2>
 
 - **Security (0.6.2)** — Update both the app and the server. Earlier versions let a hostile server run code in the app. The server also limits floods, password guesses and silent connections, and logs role changes, pauses and bans.
+- **Large groups and network drops (0.6.7)** — Update both the app and the server. Voice comes back by itself after a network drop, and the Windows app keeps the call in rooms with more than 25 people. The server sends far less traffic in rooms of ten or more. Tested with 64 simulated clients, not yet with that many people.
+- **Staying signed in (0.6.7)** — A session no longer ends after 12 hours while you are connected.
+- **Memory on Windows (0.6.7)** — A minimized window hands memory back: 237 to 138 MB for the whole app in one test.
+- **Sound quality (0.6.7)** — The choice is gone. Everyone gets 64 kbit/s with the lowest delay; Studio added 10 ms.
+- **Mini (0.6.7)** — Its own icon in Task Manager, smooth corners and a right-click menu.
 - **People and rooms** — A new access panel behind the shield. Pick admins and moderators from one list, with undo, moderator for 12 hours and a 10 minute pause. Create, rename and lock rooms there too.
 - **Sound on Windows** — Much weaker typing, clicks, breathing, sniffing and headset bumps, without dampening laughter or adding delay. Trained mostly on one voice and headset; keys struck inside words can still be heard.
 - **Less delay on Windows (0.6.6)** — Voices wait about 16 ms less before they are played, measured on one PC with a Sound BlasterX G6. Other sound cards may gain less.
