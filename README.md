@@ -12,13 +12,13 @@
 
 ## ![Downloads](assets/section-titles/downloads.svg)
 
-**Windows, Ubuntu, Arch, Android and server 0.6.8**
+**Windows, Ubuntu, Arch, Android and server 0.6.9**
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.6.8/Respond-Setup-0.6.8.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.6.8 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.6.8/respond-node-0.6.8-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.6.8 Linux server-node for x64"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.6.9/Respond-Setup-0.6.9.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.6.9 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.6.9/respond-node-0.6.9-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.6.9 Linux server-node for x64"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.6.8/respond-0.6.8-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.6.8/respond-test_0.6.8-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.6.9/respond-0.6.9-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.6.9/respond-test_0.6.9-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.6.8/Respond-Android-0.6.8.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.6.9/Respond-Android-0.6.9.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
 
 <a href="https://snapcraft.io/respond-plus"><img src="assets/download-ubuntu-app-center.svg" width="238" alt="Get Respond+ from Ubuntu App Center"></a>
 
@@ -29,7 +29,7 @@
 
 **Update both the app and your server.** Versions before 0.6.2 have important security holes.
 
-[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.6.8)
+[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.6.9)
 
 <a name="windows-resource-use"></a>
 
@@ -49,7 +49,7 @@
   <tr><th>Mini</th><th>Standard</th><th>Plus</th></tr>
   <tr>
     <td valign="top"><a href="assets/mini-icons.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/mini-icons.png" width="196" alt="Native Windows Mini with a red lower edge and a filled microphone shown ready, muted and speaking"></picture></a></td>
-    <td valign="top"><a href="assets/standard.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/standard.png" width="180" alt="Standard demo with fictional members ida, orion, helga, buster and nova in Room.1, and skuld, yama and hera in Room.2. Small icons show who is muted."></picture></a></td>
+    <td valign="top"><a href="assets/standard.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/standard.png" width="180" alt="Standard demo with fictional members ida, helga, nova, orion and buster in Room 1, and skuld, hera and yama in Room 2, shown as tiles."></picture></a></td>
     <td valign="top"><a href="assets/plus.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/plus.png" width="410" alt="Plus demo with fictional users, channel chat and editable polls"></picture></a></td>
   </tr>
 </table>

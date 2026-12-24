@@ -4,30 +4,39 @@
 
 **Changelog rule** — Keep all releases from Monday to Sunday in one weekly block. Put small fixes in short bullets under that week. Do not add a separate section for each patch version.
 
-<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.6.8"></h2>
+<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.6.9"></h2>
 
-- **Channel tiles (0.6.8)** — Rooms are now tiles with the names of the people inside. Your own room stands out with a red edge, and rooms with people are brighter than empty ones.
-- **Without a microphone or speakers (0.6.8)** — The Windows app connects anyway, and voice starts when you plug them in.
-- **Sign-in (0.6.8)** — A tidier page. Choosing a saved server fills in the fields.
-- **Rooms (0.6.8)** — Room 5 is back, and the full stop in the default room names is gone. Rooms you renamed keep their names.
-- **Text (0.6.8)** — The app uses the Titillium Web font, and red text is easier to read.
-- **Security (0.6.2)** — Update both the app and the server. Earlier versions let a hostile server run code in the app. The server also limits floods, password guesses and silent connections, and logs role changes, pauses and bans.
-- **Large groups and network drops (0.6.7)** — Update both the app and the server. Voice comes back by itself after a network drop, and the Windows app keeps the call in rooms with more than 25 people. The server sends far less traffic in rooms of ten or more. Tested with 64 simulated clients, not yet with that many people.
-- **Staying signed in (0.6.7)** — A session no longer ends after 12 hours while you are connected.
-- **Memory on Windows (0.6.7)** — A minimized window hands memory back: 237 to 138 MB for the whole app in one test.
-- **Sound quality (0.6.7)** — The choice is gone. Everyone gets 64 kbit/s with the lowest delay; Studio added 10 ms.
-- **Mini (0.6.7)** — Its own icon in Task Manager, smooth corners and a right-click menu.
-- **People and rooms** — A new access panel behind the shield. Pick admins and moderators from one list, with undo, moderator for 12 hours and a 10 minute pause. Create, rename and lock rooms there too.
-- **Sound on Windows** — Much weaker typing, clicks, breathing, sniffing and headset bumps, without dampening laughter or adding delay. Trained mostly on one voice and headset; keys struck inside words can still be heard.
-- **Less delay on Windows (0.6.6)** — Voices wait about 16 ms less before they are played, measured on one PC with a Sound BlasterX G6. Other sound cards may gain less.
-- **Test microphone** — One button lets you hear yourself as others do, on Windows and in browsers. From 0.6.6 it always uses voice activation, so you also hear what is held back, and you can adjust the sensitivity meanwhile.
-- **Voice activation (0.6.6)** — New Windows installs start at 25% sensitivity. Your own saved value is kept.
-- **Icons (0.6.3–0.6.4)** — New filled icons that are easier to see, also in Mini. Red marks only what is off, active or added.
-- **Interface** — Full names in the channel list when there is room, small icons for muted microphone and headphones, and a notice when a room is recorded. The first load is 207 KB instead of 639.
-- **Settings** — Clearer navigation, sliders and microphone test button, rounded controls and subtle Respond-red highlights. Fits the standard window.
-- **Shortcuts** — Click to learn independent Mic Mute and Speaker Mute keys, keyboard combinations and mouse buttons 3–5. Windows global shortcuts work across applications; bare mouse bindings also work while game modifiers are held. Settings remember keys and reject conflicts.
-- **Mini** — Expand opens Standard on the first click, including when Windows changes focus during the handoff.
-- **Privacy** — Removed central diagnostic requests. External image previews require a click; uploaded and node-hosted images still load automatically. Updated Norwegian and English notices.
+**Update both the app and the server.** Versions before 0.6.2 let a hostile server run code in the app.
+
+**New look**
+
+- **Channel tiles** — Rooms are tiles with the names of the people inside. Your own room has a red edge.
+- **Sign-in** — The blue background is back on a tidier page. Choosing a saved server fills in the fields.
+- **Icons and text** — Filled icons, the Titillium Web font and clearer red text. Red marks only what is off, active or added.
+- **Settings** — Clearer navigation and sliders. Everything fits the standard window.
+- **Mini** — Its own icon in Task Manager, smooth corners and a right-click menu. Expand opens Standard on the first click.
+
+**Voice**
+
+- **Noise filter on Windows** — Much weaker typing, clicks, breathing, sniffing and headset bumps, without dampening laughter or adding delay. Trained mostly on one voice and headset; keys struck inside words can still be heard.
+- **Less delay on Windows** — Voices wait about 16 ms less before they are played, measured on one PC with a Sound BlasterX G6. Other sound cards may gain less.
+- **No microphone or speakers** — The Windows app connects anyway, and voice starts when you plug them in.
+- **Test microphone** — One button lets you hear yourself as others do. New Windows installs start at 25% sensitivity; your own value is kept.
+- **Sound quality** — Everyone gets 64 kbit/s with the lowest delay. The choice is gone.
+- **Shortcuts** — Separate keys, combinations or mouse buttons 3–5 for microphone and speaker mute. They work inside games on Windows.
+
+**Rooms and server**
+
+- **People and rooms** — The shield opens one list for picking admins and moderators, with undo, moderator for 12 hours and a 10 minute pause. Create, rename and lock rooms there too.
+- **Room names** — Room 5 is back, and the default names have no full stop. Rooms you renamed keep their names.
+- **Large groups** — The Windows app keeps the call in rooms with more than 25 people, and the server sends far less traffic. Tested with 64 simulated clients, not yet with that many people.
+- **Network drops** — Voice comes back by itself, and you stay signed in past 12 hours while connected.
+
+**Security, privacy and memory**
+
+- **Security** — The server limits floods, password guesses and silent connections, and logs role changes, pauses and bans.
+- **Privacy** — No central diagnostic requests. External image previews need a click; uploaded and node-hosted images still load automatically. A notice shows when a room is recorded.
+- **Memory** — A minimized Windows window hands memory back: 237 to 138 MB for the whole app in one test. The first load is 207 KB instead of 639.
 
 <h2><img src="assets/section-titles/week-14-20-december.svg" alt="14–20 December 2026 · 0.5.57–0.5.96"></h2>
 
