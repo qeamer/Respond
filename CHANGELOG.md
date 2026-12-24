@@ -4,7 +4,7 @@
 
 **Changelog rule** — Keep all releases from Monday to Sunday in one weekly block. Put small fixes in short bullets under that week. Do not add a separate section for each patch version.
 
-<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.6.9"></h2>
+<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.7.0"></h2>
 
 **Update both the app and the server.** Versions before 0.6.2 let a hostile server run code in the app.
 
@@ -13,17 +13,19 @@
 - **Channel tiles** — Rooms are tiles with the names of the people inside. Your own room has a red edge.
 - **Sign-in** — The blue background is back on a tidier page. Choosing a saved server fills in the fields.
 - **Icons and text** — Filled icons, the Titillium Web font and clearer red text. Red marks only what is off, active or added.
+- **Invite** — The button is calm, and messages show below the buttons.
 - **Settings** — Clearer navigation and sliders. Everything fits the standard window.
-- **Mini** — Its own icon in Task Manager, smooth corners and a right-click menu. Expand opens Standard on the first click.
+- **Mini** — Its own icon in Task Manager, smooth corners and a right-click menu. It opens at once in the middle of the screen, no longer ends up behind the game after a switch, and uses the pinned Respond button on the taskbar.
 
 **Voice**
 
 - **Noise filter on Windows** — Much weaker typing, clicks, breathing, sniffing and headset bumps, without dampening laughter or adding delay. Trained mostly on one voice and headset; keys struck inside words can still be heard.
 - **Less delay on Windows** — Voices wait about 16 ms less before they are played, measured on one PC with a Sound BlasterX G6. Other sound cards may gain less.
+- **Start on Windows** — Respond no longer closes by itself or shows an empty window now and then when it opens.
 - **No microphone or speakers** — The Windows app connects anyway, and voice starts when you plug them in.
 - **Test microphone** — One button lets you hear yourself as others do. New Windows installs start at 25% sensitivity; your own value is kept.
 - **Sound quality** — Everyone gets 64 kbit/s with the lowest delay. The choice is gone.
-- **Shortcuts** — Separate keys, combinations or mouse buttons 3–5 for microphone and speaker mute. They work inside games on Windows.
+- **Shortcuts** — Separate keys, combinations or mouse buttons 3–5 for microphone and speaker mute. F8 switches between Mini and Standard. They work inside games on Windows.
 
 **Rooms and server**
 

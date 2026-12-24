@@ -12,13 +12,13 @@
 
 ## ![Downloads](assets/section-titles/downloads.svg)
 
-**Windows, Ubuntu, Arch, Android and server 0.6.9**
+**Windows, Ubuntu, Arch, Android and server 0.7.0**
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.6.9/Respond-Setup-0.6.9.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.6.9 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.6.9/respond-node-0.6.9-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.6.9 Linux server-node for x64"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.7.0/Respond-Setup-0.7.0.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.7.0 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.0/respond-node-0.7.0-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.7.0 Linux server-node for x64"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.6.9/respond-0.6.9-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.6.9/respond-test_0.6.9-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.7.0/respond-0.7.0-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.0/respond-test_0.7.0-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.6.9/Respond-Android-0.6.9.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.7.0/Respond-Android-0.7.0.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
 
 <a href="https://snapcraft.io/respond-plus"><img src="assets/download-ubuntu-app-center.svg" width="238" alt="Get Respond+ from Ubuntu App Center"></a>
 
@@ -29,7 +29,7 @@
 
 **Update both the app and your server.** Versions before 0.6.2 have important security holes.
 
-[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.6.9)
+[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.7.0)
 
 <a name="windows-resource-use"></a>
 

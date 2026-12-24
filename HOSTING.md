@@ -7,13 +7,13 @@ Download the package for your desktop from [Downloads](README.md#downloads). Run
 **Ubuntu x64**
 
 ```sh
-sudo apt install ./respond-test_0.6.9-1_amd64.deb
+sudo apt install ./respond-test_0.7.0-1_amd64.deb
 ```
 
 **Arch x64**
 
 ```sh
-sudo pacman -U ./respond-0.6.9-1-x86_64.pkg.tar.gz
+sudo pacman -U ./respond-0.7.0-1-x86_64.pkg.tar.gz
 ```
 
 ## Set up a private node on Linux x64
@@ -21,8 +21,8 @@ sudo pacman -U ./respond-0.6.9-1-x86_64.pkg.tar.gz
 Download the standalone node and run these commands from your download folder.
 
 ```sh
-chmod +x respond-node-0.6.9-linux-amd64
-./respond-node-0.6.9-linux-amd64 -install
+chmod +x respond-node-0.7.0-linux-amd64
+./respond-node-0.7.0-linux-amd64 -install
 ```
 
 Follow the terminal instructions to create the owner account. This setup listens on loopback and stores its files under `~/.local/share/respond-node/`. To update this installation, back up the folder, run the new binary with `-install` and restart the node. The installer replaces the program and keeps the database and passwords.
@@ -32,8 +32,8 @@ Follow the terminal instructions to create the owner account. This setup listens
 Use the standalone Linux x64 binary. For a local check, run these commands in the folder where you want to keep the database. To claim the first owner account, follow the setup steps below before anyone signs in.
 
 ```sh
-chmod +x respond-node-0.6.9-linux-amd64
-./respond-node-0.6.9-linux-amd64 -addr 127.0.0.1:8080 -db ./respond.db
+chmod +x respond-node-0.7.0-linux-amd64
+./respond-node-0.7.0-linux-amd64 -addr 127.0.0.1:8080 -db ./respond.db
 ```
 
 On a new, empty server, press Ctrl+C to stop the local check. Set a private setup password in `RESPOND_SERVER_PASSWORD` and repeat the last command with `-first-owner` appended. Sign in at `http://127.0.0.1:8080` with your own nickname first. Restart without the flag and change the server password before inviting others. The shield beside **Channels** opens the list of people and rooms. The owner picks admins, and owners and admins pick moderators. Moderators can move guests between channels and pause them for 10 minutes.
@@ -41,7 +41,7 @@ On a new, empty server, press Ctrl+C to stop the local check. Set a private setu
 To make an existing account the owner, stop the server and run this as the user that owns the database:
 
 ```sh
-./respond-node-0.6.9-linux-amd64 -db ./respond.db -owner "Name"
+./respond-node-0.7.0-linux-amd64 -db ./respond.db -owner "Name"
 ```
 
 Check `curl -fsS http://127.0.0.1:8080/api/v1/node/health`. For remote users, configure an HTTPS reverse proxy with WebSocket support, a persistent database, a reachable UDP port range for WebRTC media (set `RESPOND_UDP_PORT_RANGE` and allow it through the firewall), a stable secret in `RESPOND_TOKEN_SECRET` and a server password in `RESPOND_SERVER_PASSWORD`. Set `RESPOND_PUBLIC_IP` to the reachable public IP when hosting behind NAT. Use a dedicated service account for continuous hosting. Your server operator manages access and retention. The test server-node is invitation-only.
