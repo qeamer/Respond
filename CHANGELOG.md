@@ -4,8 +4,13 @@
 
 **Changelog rule** — Keep all releases from Monday to Sunday in one weekly block. Put small fixes in short bullets under that week. Do not add a separate section for each patch version.
 
-<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.6.7"></h2>
+<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.6.8"></h2>
 
+- **Channel tiles (0.6.8)** — Rooms are now tiles with the names of the people inside. Your own room stands out with a red edge, and rooms with people are brighter than empty ones.
+- **Without a microphone or speakers (0.6.8)** — The Windows app connects anyway, and voice starts when you plug them in.
+- **Sign-in (0.6.8)** — A tidier page. Choosing a saved server fills in the fields.
+- **Rooms (0.6.8)** — Room 5 is back, and the full stop in the default room names is gone. Rooms you renamed keep their names.
+- **Text (0.6.8)** — The app uses the Titillium Web font, and red text is easier to read.
 - **Security (0.6.2)** — Update both the app and the server. Earlier versions let a hostile server run code in the app. The server also limits floods, password guesses and silent connections, and logs role changes, pauses and bans.
 - **Large groups and network drops (0.6.7)** — Update both the app and the server. Voice comes back by itself after a network drop, and the Windows app keeps the call in rooms with more than 25 people. The server sends far less traffic in rooms of ten or more. Tested with 64 simulated clients, not yet with that many people.
 - **Staying signed in (0.6.7)** — A session no longer ends after 12 hours while you are connected.
