@@ -4,7 +4,7 @@
 
 **Changelog rule** — Keep all releases from Monday to Sunday in one weekly block. Put small fixes in short bullets under that week. Do not add a separate section for each patch version.
 
-<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.7.4"></h2>
+<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.7.5"></h2>
 
 **Update both the app and the server.** Versions before 0.6.2 let a hostile server run code in the app.
 
@@ -21,8 +21,9 @@
 - **Watch a share when you want** — A screen share waits until you press **Show** beside the name. Before that nothing is sent to you. Turn it off again with the small screen icon, or by right-clicking it. Its sound stops too.
 - **Shares stay** — Changing channel in the Windows app no longer loses the pictures in the new channel.
 - **Smoother games** — Shared games favour steady motion: about 30 pictures a second in a two-browser test with fast 1080p motion, up from 11–14. Each viewer receives up to 6 Mbit/s. A PC already at full load can still share unevenly.
-- **Move every camera** — Cameras can be moved over both screens when several people share, and they line up with each other. Buttons and names no longer cover each other.
-- **Repairs itself** — A voice or picture that stops for one person is renewed without changing channel.
+- **Move every camera** — Cameras can be moved over both screens when several people share, and they line up with each other. They shrink together in a smaller window, so they stay apart. Names on cameras are small and see-through.
+- **Repairs itself** — A voice or picture that stops for one person is renewed without changing channel. After a network drop, the Windows app also stops rebuilding its pictures at every later change of channel.
+- **Someone leaves** — A short, low sound tells when someone leaves your channel or loses the connection. It does not play in Mini.
 
 **Voice**
 
