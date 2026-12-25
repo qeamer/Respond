@@ -4,7 +4,7 @@
 
 **Changelog rule** — Keep all releases from Monday to Sunday in one weekly block. Put small fixes in short bullets under that week. Do not add a separate section for each patch version.
 
-<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.7.2"></h2>
+<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.7.3"></h2>
 
 **Update both the app and the server.** Versions before 0.6.2 let a hostile server run code in the app.
 
@@ -18,6 +18,7 @@
 - **Mini** — Its own icon in Task Manager, smooth corners and a right-click menu. It opens at once in the middle of the screen, no longer ends up behind the game after a switch, and uses the pinned Respond button on the taskbar.
 - **Screen share volume** — A speaker button on shares you watch, also in full screen and in the separate window, where the old one was greyed out.
 - **Black screen shares** — Camera and screen shares in the Windows app no longer go black now and then while someone talks.
+- **Hide a share** — A crossed-out eye hides a screen share or camera for you alone. It is then no longer sent to you, which saves network and PC power. **Show screen** beside the name brings it back.
 
 **Voice**
 
