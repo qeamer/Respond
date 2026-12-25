@@ -4,13 +4,13 @@
 
 **Changelog rule** — Keep all releases from Monday to Sunday in one weekly block. Put small fixes in short bullets under that week. Do not add a separate section for each patch version.
 
-<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.7.3"></h2>
+<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.7.4"></h2>
 
 **Update both the app and the server.** Versions before 0.6.2 let a hostile server run code in the app.
 
 **New look**
 
-- **Channel tiles** — Rooms are tiles with the names of the people inside. Your own room has a red edge.
+- **Channel tiles** — Rooms are tiles with the names of everyone inside. Your own room has a red edge.
 - **Sign-in** — The blue background is back on a tidier page. Choosing a saved server fills in the fields.
 - **Icons and text** — Filled icons, the Titillium Web font and clearer red text. Red marks only what is off, active or added.
 - **Invite** — The button is calm, and messages show below the buttons.
@@ -18,7 +18,11 @@
 - **Mini** — Its own icon in Task Manager, smooth corners and a right-click menu. It opens at once in the middle of the screen, no longer ends up behind the game after a switch, and uses the pinned Respond button on the taskbar.
 - **Screen share volume** — A speaker button on shares you watch, also in full screen and in the separate window, where the old one was greyed out.
 - **Black screen shares** — Camera and screen shares in the Windows app no longer go black now and then while someone talks.
-- **Hide a share** — A crossed-out eye hides a screen share or camera for you alone. It is then no longer sent to you, which saves network and PC power. **Show screen** beside the name brings it back.
+- **Watch a share when you want** — A screen share waits until you press **Show** beside the name. Before that nothing is sent to you. Turn it off again with the small screen icon, or by right-clicking it. Its sound stops too.
+- **Shares stay** — Changing channel in the Windows app no longer loses the pictures in the new channel.
+- **Smoother games** — Shared games favour steady motion: about 30 pictures a second in a two-browser test with fast 1080p motion, up from 11–14. Each viewer receives up to 6 Mbit/s. A PC already at full load can still share unevenly.
+- **Move every camera** — Cameras can be moved over both screens when several people share, and they line up with each other. Buttons and names no longer cover each other.
+- **Repairs itself** — A voice or picture that stops for one person is renewed without changing channel.
 
 **Voice**
 
