@@ -45,22 +45,28 @@
 
 ## <picture><source media="(max-width: 767px)" srcset="assets/mobile/inside.svg"><img src="assets/section-titles/inside-respond.svg" alt="Inside Respond"></picture>
 
+<a href="assets/sharing.png"><img src="assets/sharing.png" width="940" alt="Respond+ 0.7.6 screen share with Elin and Mika in the viewer list at the bottom left and viewing controls at the bottom right"></a>
+
+**Screen sharing** · See who opens your stream and hear a quiet chime when someone joins. Double-click a shared screen to enter or leave full screen.
+
 <table>
-  <tr><th>Mini</th><th>Standard</th><th>Plus</th></tr>
-  <tr>
-    <td valign="top"><a href="assets/mini-icons.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/mini-icons.png" width="196" alt="Native Windows Mini with a red lower edge and a filled microphone shown ready, muted and speaking"></picture></a></td>
-    <td valign="top"><a href="assets/standard.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/standard.png" width="180" alt="Standard demo with fictional members ida, helga, nova, orion and buster in Room 1, and skuld, hera and yama in Room 2, shown as tiles."></picture></a></td>
-    <td valign="top"><a href="assets/plus.png"><picture><source media="(max-width: 767px)" srcset="assets/mobile/open.svg"><img src="assets/plus.png" width="410" alt="Plus demo with fictional users, channel chat and editable polls"></picture></a></td>
-  </tr>
+<tr><th>Standard</th><th>Plus</th></tr>
+<tr>
+<td valign="top"><a href="assets/standard.png"><img src="assets/standard.png" width="190" alt="Voice channels, a pinned meeting point and the Trail crew conversation"></a></td>
+<td valign="top"><a href="assets/plus.png"><img src="assets/plus.png" width="650" alt="Two live polls in Plus to choose a coastal walk and a meeting time"></a><br><br><a href="assets/mini-icons.png"><img src="assets/mini-icons.png" width="98" alt="Windows Mini with microphone and expand controls"></a> &nbsp; <strong>Windows Mini</strong> · Press <kbd>F8</kbd> to switch between Standard and Mini during a call.</td>
+</tr>
 </table>
 
 ### ![People and rooms](assets/section-titles/people-and-rooms.svg)
 
-<a href="assets/access-panel.png"><img src="assets/access-panel.png" width="340" alt="Access panel with fictional accounts, listing one owner, one admin, two moderators and guests, with a Guest, Mod or Admin choice on each row"></a>
+<table>
+<tr><th>Sign in</th><th>Manage access</th></tr>
+<tr><td valign="top"><a href="assets/sign-in.png"><img src="assets/sign-in.png" width="270" alt="Sign in with a nickname and your server address"></a></td><td valign="top"><a href="assets/access-panel.png"><img src="assets/access-panel.png" width="362" alt="Owner controls for roles, one-time recovery codes, pauses and bans"></a></td></tr>
+</table>
 
-The shield beside **Channels** opens one list of everyone with an account. Pick who is a guest, moderator or admin, undo a mistake, or make someone a moderator for 12 hours. Rooms get their names and passwords in the same place.
+Open the shield beside **Channels** to manage roles and rooms. On an updated server, owners can generate a private recovery code for another member. Admins can help guests.
 
-Screenshots use fictional demo accounts. On Windows, use **F9** and **F10** to switch modes without leaving the call.
+*Respond+ 0.7.6 screenshots use fictional accounts and an example screen share. Select an image to see it at full size.*
 
 <a name="ro-plus"></a>
 
