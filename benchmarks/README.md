@@ -2,6 +2,41 @@
 
 [Windows voice 0.5.80](#windows-voice-0580) · [Windows idle](#windows-idle) · [Dedicated server-node](#dedicated-server-node) · [Screen sharing](#source-screen-sharing) · [Voice latency](#microphone-to-headset)
 
+## Results at a glance
+
+| Test | Result | Scope |
+| --- | --- | --- |
+| [4K capture · 26 Dec](#windows-capture-26-december) | 37.1–40.0 frames/s with Windows Graphics Capture | Capture only, before encoding |
+| [Windows voice · 0.5.80](#windows-voice-0580) | Mini averaged 0.31% CPU and 9.0 MiB in a call | Two local clients, no video |
+| [Resolution changes · 0.5.47](#switching-resolution-during-a-share) | 1080p → 1440p → 4K → 1080p | One stream, two Edge clients |
+| [Three shares · 0.5.40](#three-concurrent-screen-shares) | 18.42% mean server CPU and 60.27 MiB peak RSS | One vCPU, synthetic 720p sources, 60 seconds |
+
+### Reading a 4K desktop
+
+Calculated for a 3840 × 2160 desktop displayed in full at 16∶9. Each row assumes a viewer whose full-screen resolution matches the stream. The last column describes a 24-pixel-high letter in the original capture.
+
+| Stream and display | Pixels per frame | Share of 4K pixels | Letter height |
+| --- | ---: | ---: | ---: |
+| 1920 × 1080 | 2,073,600 | 25% | 12 px |
+| 2560 × 1440 | 3,686,400 | 44.4% | 16 px |
+| 3840 × 2160 | 8,294,400 | 100% | 24 px |
+
+On a fixed display the letter occupies the same fraction of the screen at every quality setting. More source detail can improve sharpness. Zooming the source app enlarges the text for everyone. Window borders, sidebars and letterboxing reduce the available image area.
+
+Fewer encoded pixels can reduce processing work. The 25% and 44.4% figures describe pixel counts only. We have no matched 0.7.6 measurements of CPU, GPU or bandwidth savings across these three settings.
+
+### Windows capture 26 December
+
+A game and other background tasks were running on one Windows PC. Each run captured the primary 3840 × 2160 display for 60 seconds after a two-second warm-up. The last column gives the longest gap observed across completed runs.
+
+| Capture method | Runs | Captured frames/s | Worst gap |
+| --- | ---: | ---: | ---: |
+| Windows Graphics Capture | 3 | 37.1–40.0 | 217 ms |
+| Desktop Duplication | 3 | 32.2–37.2 | 544 ms |
+| Edge | 2 | 12.9–15.2 | 517 ms |
+
+The final session was interrupted. Game scenes and background load varied. These samples exclude encoding, preview, network transport and receiver playback. They cannot establish the impact on game FPS. The 0.7.6 Windows primary-display path passed a separate local relay check with NVENC and VP8 fallback. A two-PC test under matched load is still pending.
+
 ## Windows voice 0.5.80
 
 19 December 2026 · Intel Core i7-14700KF · 28 logical processors · Windows x64

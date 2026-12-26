@@ -39,7 +39,7 @@
 
 **Per client, Respond 0.5.80.** Two clients in a local voice call. [Test details](benchmarks/README.md#windows-voice-0580)
 
-**Server footprint.** The Linux node averaged **4.34 MiB** and **0.078% of one CPU core** while idle.
+**Server footprint · [0.5.74](benchmarks/README.md#0574-idle-node).** The Linux node averaged **4.34 MiB** and **0.078% of one CPU core** while idle.
 
 <a name="inside-respond"></a>
 
@@ -47,7 +47,7 @@
 
 <a href="assets/sharing.png"><img src="assets/sharing.png" width="940" alt="Respond+ 0.7.6 screen share with Elin and Mika in the viewer list at the bottom left and viewing controls at the bottom right"></a>
 
-**Screen sharing** · See who opens your stream and hear a quiet chime when someone joins. Double-click a shared screen to enter or leave full screen.
+**Screen sharing** · See who opens your stream and hear a quiet chime when someone joins. Double-click a shared screen to enter or leave full screen. The viewer list and chime require **0.7.6 on both the sharing client and the node**.
 
 <table>
 <tr><th>Standard</th><th>Plus</th></tr>
@@ -85,11 +85,23 @@ Ro+ is the noise filter inside Respond, made by Kent Nygjerdet with development 
 
 <picture><source media="(max-width: 767px)" srcset="assets/mobile/overview.svg"><img src="assets/overview.svg" alt="Respond features including native Windows Mini, the Ro+ noise filter and screen sharing."></picture>
 
-| Platform | Technical details |
+| Feature | Respond+ 0.7.6 |
 | :--- | :--- |
 | Windows audio | All three modes use the native voice engine. Ro+ filters microphone audio before Opus encoding. The filter is trained mostly on one voice and headset, and keys struck in the middle of a word can still be heard. |
+| Windows primary display | Windows Graphics Capture with NVIDIA NVENC (H.264, 1080p) or VP8 fallback (720p). |
+| Browser screen capture | 1080p, 1440p, 4K or Source where supported. The default is 1440p with a target of 30 fps. Available sizes depend on the source. |
+| Viewing | Open a share with **Show**. Double-click for full screen. The full image keeps its aspect ratio, including ultrawide sources. |
+| Voice | Opus at 64 kbit/s with 10 ms packets on Windows. |
 | Mobile | Microphone access and background audio depend on the browser and device. |
-| [Server](HOSTING.md) | Linux x64 with SQLite. Windows video requires node 0.5.79 or later. |
+| [Server](HOSTING.md) | Linux x64 with SQLite. Use node 0.7.6 for viewer names, join alerts and admin-assisted recovery. |
+
+### Sharing a 4K desktop
+
+**The sender selects the outgoing quality.** If you send 4K and a viewer selects 1440p in their sharing settings, that choice affects their own outgoing share. Respond fits your picture to their viewing area.
+
+**For text**, enlarge the document or browser on the sharing PC, or share just its window. Try 150% for a 1440p viewer or 200% for a 1080p viewer. **For games**, start with 1080p and check motion with the viewer before increasing quality.
+
+Changing the stream resolution keeps the same area visible. A 24-pixel letter on a 4K desktop is about 12 pixels tall on a full-screen 1080p display, even if the stream arrives in 4K. [Compare resolutions and test results](benchmarks/README.md#reading-a-4k-desktop).
 
 **Latency on Windows, 0.6.6**
 

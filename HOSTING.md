@@ -27,7 +27,23 @@ chmod +x respond-node-0.7.6-linux-amd64
 
 Follow the terminal instructions to create the owner account. This setup listens on loopback and stores its files under `~/.local/share/respond-node/`. To update this installation, back up the folder, run the new binary with `-install` and restart the node. The installer replaces the program and keeps the database and passwords.
 
+### Upgrading from 0.7.5
+
+1. Arrange a short break in calls. Stop the node and back up the installed directory, including the database, settings and any separate data paths.
+2. Use the [0.7.6 Linux binary](https://github.com/qeamer/Respond/releases/tag/v0.7.6) and the install command above under the existing service account for a standard installation. Keep the existing public address, ports and credentials.
+3. Restart using your existing launcher. Check the running version with `/version` and ask a second client to open a share. The sender should see the viewer’s name and hear one chime.
+
 ### Admin commands
+
+| Where | Command | Purpose |
+| --- | --- | --- |
+| Running node | `/help` or `/guide` | Show command names or worked examples. |
+| Running node | `/members` | Review roles before granting access. |
+| Running node | `/check` → `/update` | Check first, then prepare a supported Linux update. |
+| Separate SSH session | `./start recover "NAME"` | Start private recovery for one verified member. |
+| Installed folder | `./start config` | Edit server settings. |
+
+**Lost nickname key?** Use member recovery. A configuration reset changes server settings and is unnecessary for this.
 
 Open [commandolines.txt](https://github.com/qeamer/Respond/releases/download/v0.7.6/commandolines.txt) or run `./start guide` in the installed folder. Use `./start config` to edit server.conf. In the running server console, use `/members` to check roles and `/recover NAME` to issue a one-time code after verifying identity. Confirm within 60 seconds with `/confirm`. Share the code privately. It expires after 15 minutes and grants access with the same role. The original key stays valid.
 

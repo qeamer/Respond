@@ -2,20 +2,35 @@
 
 [Download Respond](README.md#downloads) · [Benchmarks](benchmarks/README.md) · [Host a server](HOSTING.md)
 
-**Changelog rule** — Keep all releases from Monday to Sunday in one weekly block. Put small fixes in short bullets under that week. Do not add a separate section for each patch version.
+## Highlights · November and December 2026
+
+| When | Major change | What it means for you |
+| --- | --- | --- |
+| **26 Dec · 0.7.6** | **Screen sharing and account recovery** | See who watches, hear when someone joins and recover a member’s nickname without resetting the server. [Upgrade the node](HOSTING.md#admin-commands). |
+| **21–25 Dec** | **Watch on demand** | Choose which shares to open. Move cameras independently and keep your call through brief network interruptions. |
+| **14–20 Dec** | **Native Windows voice** | Keep talking in Mini while the main window is closed. Switch devices during a call. [See measured CPU and RAM](benchmarks/README.md#windows-voice-0580). |
+| **7–13 Dec** | **Live quality switching** | Change resolution mid-share. [See what reached the receiver](benchmarks/README.md#switching-resolution-during-a-share). |
+| **5–6 Dec** | **Public 0.5 launch** | Choose Mini, Standard or Plus for voice, chat and group planning. |
+| **November · development** | **Ro+ voice work** | Prepared Windows filter packaging and investigated why the start of a word could sound too quiet. |
+
+**In development** · Local 1.5× and 2× zoom for viewers, a clearer **Show** button and a separate indicator when the viewer list is unavailable. These changes are pending release.
+
+<!-- Keep Monday–Sunday releases together. Group small fixes under the relevant week. -->
 
 <h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.7.6"></h2>
 
 **Update both the app and the server.** Versions before 0.6.2 let a hostile server run code in the app.
+
+### 0.7.6 · Screen sharing and server tools
 
 - Double-click a remote screen share to enter or leave full screen. Controls stay at the bottom right. Camera corners are easier to see.
 - When you share, a small label shows who opened the stream. A quiet sound announces new viewers. Update the node and client for this feature.
 - Improved server favorites, sign-in feedback, image previews and pinned messages.
 - Windows primary display sharing offers NVENC with a VP8 fallback.
 - Server owners can issue a private, time-limited recovery code for one member.
-- Linux admins can use ./start guide or read commandolines.txt. The server console supports /check and /update.
+- Linux admins can use `./start guide` or read [commandolines.txt](https://github.com/qeamer/Respond/releases/download/v0.7.6/commandolines.txt). The server console supports `/check` and `/update`.
 
-**New look**
+### Desktop and Mini
 
 - **Channel tiles** — Rooms are tiles with the names of everyone inside. Your own room has a red edge.
 - **Sign-in** — The blue background is back on a tidier page. Choosing a saved server fills in the fields.
@@ -23,6 +38,9 @@
 - **Invite** — The button is calm, and messages show below the buttons.
 - **Settings** — Clearer navigation and sliders. Everything fits the standard window.
 - **Mini** — Its own icon in Task Manager, smooth corners and a right-click menu. It opens at once in the middle of the screen, no longer ends up behind the game after a switch, and uses the pinned Respond button on the taskbar.
+
+### Video and reconnects
+
 - **Screen share volume** — A speaker button on shares you watch, also in full screen and in the separate window, where the old one was greyed out.
 - **Black screen shares** — Camera and screen shares in the Windows app no longer go black now and then while someone talks.
 - **Watch a share when you want** — A screen share waits until you press **Show** beside the name. Before that nothing is sent to you. Turn it off again with the small screen icon, or by right-clicking it. Its sound stops too.
@@ -32,7 +50,7 @@
 - **Repairs itself** — A voice or picture that stops for one person is renewed without changing channel. After a network drop, the Windows app also stops rebuilding its pictures at every later change of channel.
 - **Someone leaves** — A short, low sound tells when someone leaves your channel or loses the connection. It does not play in Mini.
 
-**Voice**
+### Voice
 
 - **Noise filter on Windows** — Much weaker typing, clicks, breathing, sniffing and headset bumps, without dampening laughter or adding delay. Trained mostly on one voice and headset; keys struck inside words can still be heard.
 - **Less delay on Windows** — Voices wait about 16 ms less before they are played, measured on one PC with a Sound BlasterX G6. Other sound cards may gain less.
@@ -42,14 +60,14 @@
 - **Sound quality** — Everyone gets 64 kbit/s with the lowest delay. The choice is gone.
 - **Shortcuts** — Separate keys, combinations or mouse buttons 3–5 for microphone and speaker mute. F8 switches between Mini and Standard. They work inside games on Windows.
 
-**Rooms and server**
+### Rooms and server
 
 - **People and rooms** — The shield opens one list for picking admins and moderators, with undo, moderator for 12 hours and a 10 minute pause. Create, rename and lock rooms there too.
 - **Room names** — Room 5 is back, and the default names have no full stop. Rooms you renamed keep their names.
 - **Large groups** — The Windows app keeps the call in rooms with more than 25 people, and the server sends far less traffic. Tested with 64 simulated clients, not yet with that many people.
 - **Network drops** — Voice comes back by itself, and you stay signed in past 12 hours while connected.
 
-**Security, privacy and memory**
+### Security, privacy and memory
 
 - **Security** — The server limits floods, password guesses and silent connections, and logs role changes, pauses and bans.
 - **Privacy** — No central diagnostic requests. External image previews need a click; uploaded and node-hosted images still load automatically. A notice shows when a room is recorded.
