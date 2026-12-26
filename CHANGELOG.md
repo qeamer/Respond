@@ -6,6 +6,7 @@
 
 | When | Major change | What it means for you |
 | --- | --- | --- |
+| **26 Dec · 0.7.7** | **Adaptive viewing** | Choose viewing quality independently, zoom in on text and find server settings with `/config`. |
 | **26 Dec · 0.7.6** | **Screen sharing and account recovery** | See who watches, hear when someone joins and recover a member’s nickname without resetting the server. [Upgrade the node](HOSTING.md#admin-commands). |
 | **21–25 Dec** | **Watch on demand** | Choose which shares to open. Move cameras independently and keep your call through brief network interruptions. |
 | **14–20 Dec** | **Native Windows voice** | Keep talking in Mini while the main window is closed. Switch devices during a call. [See measured CPU and RAM](benchmarks/README.md#windows-voice-0580). |
@@ -13,13 +14,20 @@
 | **5–6 Dec** | **Public 0.5 launch** | Choose Mini, Standard or Plus for voice, chat and group planning. |
 | **November · development** | **Ro+ voice work** | Prepared Windows filter packaging and investigated why the start of a word could sound too quiet. |
 
-**In development** · Local 1.5× and 2× zoom for viewers, a clearer **Show** button and a separate indicator when the viewer list is unavailable. These changes are pending release.
-
 <!-- Keep Monday–Sunday releases together. Group small fixes under the relevant week. -->
 
-<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.7.6"></h2>
+<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.7.7"></h2>
 
 **Update both the app and the server.** Versions before 0.6.2 let a hostile server run code in the app.
+
+### 0.7.7 · Screen sharing, moderation and sound
+
+- **Viewers** can choose Auto, 1080p, 1440p or 4K within the available source quality. Zoom to 1.5× or 2× and pan to read small text. Opening **Show** starts receiving the share and its audio.
+- **Senders** can serve different resolutions over browser VP8 when needed. Windows Graphics Capture with NVENC still sends one stream. Upgrade both clients and the node for adaptive delivery.
+- **Linux hosts** get a missing `server.conf` beside the database even on manual startup. Existing files are preserved. Use `/config` to locate it and `/help` for commands.
+- **Moderators** can move admins between rooms. Owner protection and role permissions remain in place.
+- **Windows** previews playback volume immediately. Cancel restores the previous level.
+- **Android** remembers only the server origin, dropping invitation paths and parameters from saved addresses.
 
 ### 0.7.6 · Screen sharing and server tools
 

@@ -14,7 +14,7 @@ On a shared PC, leave **Remember me on this PC** unchecked. Keep your personal r
 
 When you open a screen share, the node associates the subscription with your account. Supported versions show your nickname to the person sharing and play a short sound when you start watching. Closing a share ends viewing. The viewer list cannot detect screen captures or people watching another person's display.
 
-**In development** · Clients with adaptive viewing send a requested resolution tier to the node. It sends the set of requested tiers to the sharing client and a source tier to viewers. The sender may infer a single viewer’s choice. Exact monitor dimensions, display scaling and pan coordinates stay on the device for this feature.
+**From 0.7.7** · Clients with adaptive viewing send a requested resolution tier to the node. It sends the set of requested tiers to the sharing client and a source tier to viewers. The sender may infer a single viewer’s choice. Exact monitor dimensions, display scaling and pan coordinates stay on the device for this feature.
 
 A permitted administrator can issue a single-use recovery code after checking your identity. It expires after 15 minutes. Your original key remains valid. Treat a lost or exposed key separately and contact the server operator. Keep all codes private.
 
@@ -24,7 +24,7 @@ A permitted administrator can issue a single-use recovery code after checking yo
 | --- | --- |
 | Windows | The desktop app can access the microphone, camera and a selected capture source. Sharing the entire display can reveal notifications and other windows. Remembered sign-in can keep a Windows-protected copy of the credential. Check saved logins before lending a PC to someone else. |
 | Ubuntu, Linux and Arch | Desktop launchers open a local browser interface. The browser controls microphone and camera permissions and can keep site data. The local node also has its own data directory. Clearing the browser alone does not clear that directory. |
-| Android | The 0.7.6 launcher opens an HTTPS address in a browser and saves the address you entered, including any invitation path or parameters. Use a plain server address. To remove it, clear launcher storage and check browser history separately. A change to remember only the origin is in development. |
+| Android | From 0.7.7 the launcher stores only the HTTPS server origin and removes previously saved invitation paths and parameters on launch. The browser may retain its own history. Clear browser history and launcher storage separately. |
 | iPhone and iPad | Respond opens as a website or Home Screen web app. Review site permissions and stored data on the device. A browser or web app can remember sign-in information separately from other devices. |
 
 **Before clearing data**, save your recovery code privately. Clearing local data can remove your only local sign-in credential. Ask the node operator about deleting server records. For the Helsinki test node, use the contact below.

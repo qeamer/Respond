@@ -12,13 +12,13 @@
 
 ## ![Downloads](assets/section-titles/downloads.svg)
 
-**Windows, Ubuntu, Arch, Android and server 0.7.6**
+**Windows, Ubuntu, Arch, Android and server 0.7.7**
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.7.6/Respond-Setup-0.7.6.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.7.6 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.6/respond-node-0.7.6-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.7.6 Linux server-node for x64"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.7.7/Respond-Setup-0.7.7.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.7.7 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.7/respond-node-0.7.7-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.7.7 Linux server-node for x64"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.7.6/respond-0.7.6-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.6/respond-test_0.7.6-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.7.7/respond-0.7.7-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.7/respond-test_0.7.7-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.7.6/Respond-Android-0.7.6.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.7.7/Respond-Android-0.7.7.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
 
 <a href="https://snapcraft.io/respond-plus"><img src="assets/download-ubuntu-app-center.svg" width="238" alt="Get Respond+ from Ubuntu App Center"></a>
 
@@ -29,7 +29,7 @@
 
 **Update both the app and your server.** Versions before 0.6.2 have important security holes.
 
-[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.7.6)
+[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.7.7)
 
 <a name="windows-resource-use"></a>
 
@@ -85,7 +85,7 @@ Ro+ is the noise filter inside Respond, made by Kent Nygjerdet with development 
 
 <picture><source media="(max-width: 767px)" srcset="assets/mobile/overview.svg"><img src="assets/overview.svg" alt="Respond features including native Windows Mini, the Ro+ noise filter and screen sharing."></picture>
 
-| Feature | Respond+ 0.7.6 |
+| Feature | Respond+ 0.7.7 |
 | :--- | :--- |
 | Windows audio | All three modes use the native voice engine. Ro+ filters microphone audio before Opus encoding. The filter is trained mostly on one voice and headset, and keys struck in the middle of a word can still be heard. |
 | Windows primary display | Windows Graphics Capture with NVIDIA NVENC (H.264, 1080p) or VP8 fallback (720p). |
@@ -93,11 +93,11 @@ Ro+ is the noise filter inside Respond, made by Kent Nygjerdet with development 
 | Viewing | Open a share with **Show**. Double-click for full screen. The full image keeps its aspect ratio, including ultrawide sources. |
 | Voice | Opus at 64 kbit/s with 10 ms packets on Windows. |
 | Mobile | Microphone access and background audio depend on the browser and device. |
-| [Server](HOSTING.md) | Linux x64 with SQLite. Use node 0.7.6 for viewer names, join alerts and admin-assisted recovery. |
+| [Server](HOSTING.md) | Linux x64 with SQLite. Use node 0.7.7 for viewer names, join alerts and admin-assisted recovery. |
 
 ### Sharing a 4K desktop
 
-**The sender selects the outgoing quality.** If you send 4K and a viewer selects 1440p in their sharing settings, that choice affects their own outgoing share. Respond fits your picture to their viewing area.
+**Each viewer can select Auto, 1080p, 1440p or 4K.** The sender sets the maximum. Browser VP8 can supply different resolutions to different viewers. Native Windows NVENC sends one stream. For small text, zoom locally to 1.5× or 2× and pan without affecting other viewers.
 
 **For text**, enlarge the document or browser on the sharing PC, or share just its window. Try 150% for a 1440p viewer or 200% for a 1080p viewer. **For games**, start with 1080p and check motion with the viewer before increasing quality.
 
