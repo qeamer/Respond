@@ -4,9 +4,16 @@
 
 **Changelog rule** — Keep all releases from Monday to Sunday in one weekly block. Put small fixes in short bullets under that week. Do not add a separate section for each patch version.
 
-<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.7.5"></h2>
+<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.7.6"></h2>
 
 **Update both the app and the server.** Versions before 0.6.2 let a hostile server run code in the app.
+
+- Double-click a remote screen share to enter or leave full screen. Controls stay at the bottom right. Camera corners are easier to see.
+- When you share, a small label shows who opened the stream. A quiet sound announces new viewers. Update the node and client for this feature.
+- Improved server favorites, sign-in feedback, image previews and pinned messages.
+- Windows primary display sharing offers NVENC with a VP8 fallback.
+- Server owners can issue a private, time-limited recovery code for one member.
+- Linux admins can use ./start guide or read commandolines.txt. The server console supports /check and /update.
 
 **New look**
 
