@@ -6,6 +6,7 @@
 
 | When | Major change | What it means for you |
 | --- | --- | --- |
+| **27 Dec · 0.7.8** | **Camera layout** | Resize your solo preview or stack group cameras at equal sizes. |
 | **26 Dec · 0.7.7** | **Adaptive viewing** | Choose viewing quality independently, zoom in on text and find server settings with `/config`. |
 | **26 Dec · 0.7.6** | **Screen sharing and account recovery** | See who watches, hear when someone joins and recover a member’s nickname without resetting the server. [Upgrade the node](HOSTING.md#admin-commands). |
 | **21–25 Dec** | **Watch on demand** | Choose which shares to open. Move cameras independently and keep your call through brief network interruptions. |
@@ -16,9 +17,16 @@
 
 <!-- Keep Monday–Sunday releases together. Group small fixes under the relevant week. -->
 
-<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.7.7"></h2>
+<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.7.8"></h2>
 
 **Update both the app and the server.** Versions before 0.6.2 let a hostile server run code in the app.
+
+### 0.7.8 · Camera layout
+
+- **Solo preview** starts centred. Drag it to move it or use the red corners to resize.
+- **Group cameras** stack at equal sizes with your own preview last. Double-click a camera to restore the automatic layout after manual adjustments.
+- **Screen sharing** keeps camera overlays compact. The stacked layout returns when sharing ends.
+- **Server compatibility** · The native Windows camera layout works with 0.7.6 and 0.7.7 nodes. Upgrade the node to 0.7.8 for the web interface, including browser-based mobile clients. No database or protocol changes since 0.7.7. Moving admins as a moderator still requires a 0.7.7 or later node.
 
 ### 0.7.7 · Screen sharing, moderation and sound
 

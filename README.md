@@ -12,13 +12,13 @@
 
 ## ![Downloads](assets/section-titles/downloads.svg)
 
-**Windows, Ubuntu, Arch, Android and server 0.7.7**
+**Windows, Ubuntu, Arch, Android and server 0.7.8**
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.7.7/Respond-Setup-0.7.7.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.7.7 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.7/respond-node-0.7.7-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.7.7 Linux server-node for x64"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.7.8/Respond-Setup-0.7.8.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.7.8 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.8/respond-node-0.7.8-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.7.8 Linux server-node for x64"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.7.7/respond-0.7.7-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.7/respond-test_0.7.7-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.7.8/respond-0.7.8-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.8/respond-test_0.7.8-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.7.7/Respond-Android-0.7.7.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.7.8/Respond-Android-0.7.8.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
 
 <a href="https://snapcraft.io/respond-plus"><img src="assets/download-ubuntu-app-center.svg" width="238" alt="Get Respond+ from Ubuntu App Center"></a>
 
@@ -29,7 +29,7 @@
 
 **Update both the app and your server.** Versions before 0.6.2 have important security holes.
 
-[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.7.7)
+[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.7.8)
 
 <a name="windows-resource-use"></a>
 
@@ -46,6 +46,8 @@
 ## <picture><source media="(max-width: 767px)" srcset="assets/mobile/inside.svg"><img src="assets/section-titles/inside-respond.svg" alt="Inside Respond"></picture>
 
 <a href="assets/sharing.png"><img src="assets/sharing.png" width="940" alt="Respond+ 0.7.6 screen share with Elin and Mika in the viewer list at the bottom left and viewing controls at the bottom right"></a>
+
+**Cameras** · Move and resize your preview even when alone. Group cameras stack at equal sizes. Double-click one to restore the layout.
 
 **Screen sharing** · See who opens your stream and hear a quiet chime when someone joins. Double-click a shared screen to enter or leave full screen. The viewer list and chime require **0.7.6 on both the sharing client and the node**.
 
@@ -85,7 +87,7 @@ Ro+ is the noise filter inside Respond, made by Kent Nygjerdet with development 
 
 <picture><source media="(max-width: 767px)" srcset="assets/mobile/overview.svg"><img src="assets/overview.svg" alt="Respond features including native Windows Mini, the Ro+ noise filter and screen sharing."></picture>
 
-| Feature | Respond+ 0.7.7 |
+| Feature | Respond+ 0.7.8 |
 | :--- | :--- |
 | Windows audio | All three modes use the native voice engine. Ro+ filters microphone audio before Opus encoding. The filter is trained mostly on one voice and headset, and keys struck in the middle of a word can still be heard. |
 | Windows primary display | Windows Graphics Capture with NVIDIA NVENC (H.264, 1080p) or VP8 fallback (720p). |
@@ -93,7 +95,7 @@ Ro+ is the noise filter inside Respond, made by Kent Nygjerdet with development 
 | Viewing | Open a share with **Show**. Double-click for full screen. The full image keeps its aspect ratio, including ultrawide sources. |
 | Voice | Opus at 64 kbit/s with 10 ms packets on Windows. |
 | Mobile | Microphone access and background audio depend on the browser and device. |
-| [Server](HOSTING.md) | Linux x64 with SQLite. Use node 0.7.7 for viewer names, join alerts and admin-assisted recovery. |
+| [Server](HOSTING.md) | Linux x64 with SQLite. Use node 0.7.8 for viewer names, join alerts and admin-assisted recovery. |
 
 ### Sharing a 4K desktop
 
