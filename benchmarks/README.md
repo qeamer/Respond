@@ -1,15 +1,42 @@
 # Respond benchmarks
 
-[Windows voice 0.5.80](#windows-voice-0580) · [Windows idle](#windows-idle) · [Dedicated server-node](#dedicated-server-node) · [Screen sharing](#source-screen-sharing) · [Voice latency](#microphone-to-headset)
+[Windows voice 0.5.80](#windows-voice-0580) · [Windows idle](#windows-idle) · [Dedicated server-node](#dedicated-server-node) · [Screen sharing](#source-screen-sharing) · [Voice latency](#voice-timing)
 
 ## Results at a glance
 
 | Test | Result | Scope |
 | --- | --- | --- |
+| [Ro+ · Windows 0.7.8](#voice-timing) | 8 ms filter delay at 48 kHz | Native filter only |
 | [4K capture · 26 Dec](#windows-capture-26-december) | 37.1–40.0 frames/s with Windows Graphics Capture | Capture only, before encoding |
 | [Windows voice · 0.5.80](#windows-voice-0580) | Mini averaged 0.31% CPU and 9.0 MiB in a call | Two local clients, no video |
 | [Resolution changes · 0.5.47](#switching-resolution-during-a-share) | 1080p → 1440p → 4K → 1080p | One stream, two Edge clients |
 | [Three shares · 0.5.40](#three-concurrent-screen-shares) | 18.42% mean server CPU and 60.27 MiB peak RSS | One vCPU, synthetic 720p sources, 60 seconds |
+
+<a name="voice-timing"></a>
+
+## Ro+ and voice latency
+
+**Respond+ 0.7.8 · 27 December 2026.** These measurements compare the timing of a filter with the timing of packets. Neither number tells you how long it takes someone to hear a word.
+
+| Component | Result at 48 kHz | What the number means |
+| --- | ---: | --- |
+| Native Windows Ro+ M1 | 384 samples · **8.00 ms** | Delay between an input impulse and its filtered output |
+| Browser Ro+ M1 | 384 samples · **8.00 ms** | Seven impulses at different positions in 128-sample blocks. Strength 0.55, click reduction enabled. This isolates the filter from the browser and sound devices. |
+| Native Windows Opus | 480 samples · **10 ms** | Audio in each mono packet at a target of 64 kbit/s |
+
+### Windows test build · six calls
+
+**Experimental build 14, separate from the 0.7.8 release.** Six one-minute runs used a Windows PC, G6 playback and a test peer in Helsinki. The video runs added a camera, a 1440p NVENC screen share and a local preview. Each cell below is the average of one run. Round-trip network time ranged from 30.59 to 30.77 ms.
+
+| Microphone | Estimated one-way voice delay | With camera and screen sharing |
+| --- | ---: | ---: |
+| Realtek | 47.6 ms | 49.8 ms |
+| Sound BlasterX G6 | 55.8 ms | 52.6 ms |
+| Antlion USB | 56.5 ms | 48.3 ms |
+
+We added the estimated capture-to-send interval, half the network round trip and the time from local receipt to scheduled playback. This assumes a symmetric route and similar playback at the other end. The test peer returned silence. These estimates cannot establish physical mouth-to-ear delay, speech quality, or a benefit from enabling video. The Windows numbers do not apply to Ubuntu or other browser clients.
+
+One video run had a **92.6 ms gap** between incoming packets, followed by nine packets within about 3.1 ms. All 6,000 packets arrived in each direction in that run. Averages can hide short pauses. The data cannot isolate the cause of that gap.
 
 ### Reading a 4K desktop
 

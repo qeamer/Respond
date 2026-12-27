@@ -6,7 +6,7 @@
 
 **Voice chat for games and meetings.** Join with an invite or host your own server. The app speaks English, Norwegian, Swedish, Danish, German, French, Spanish and Dutch.
 
-[What's new](CHANGELOG.md) · [Host a server](HOSTING.md) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
+[What's new](CHANGELOG.md) · [Host a server](HOSTING.md) · [Ro+ and latency](#ro-plus) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
 <a name="downloads"></a>
 
@@ -45,11 +45,13 @@
 
 ## <picture><source media="(max-width: 767px)" srcset="assets/mobile/inside.svg"><img src="assets/section-titles/inside-respond.svg" alt="Inside Respond"></picture>
 
-<a href="assets/sharing.png"><img src="assets/sharing.png" width="940" alt="Respond+ 0.7.6 screen share with Elin and Mika in the viewer list at the bottom left and viewing controls at the bottom right"></a>
-
-**Cameras** · Move and resize your preview even when alone. Group cameras stack at equal sizes. Double-click one to restore the layout.
-
-**Screen sharing** · See who opens your stream and hear a quiet chime when someone joins. Double-click a shared screen to enter or leave full screen. The viewer list and chime require **0.7.6 on both the sharing client and the node**.
+<table>
+<tr><th>Group cameras</th><th>Screen sharing</th></tr>
+<tr>
+<td width="46%" valign="top"><a href="assets/cameras.png"><img src="assets/cameras.png" alt="Respond+ 0.7.8 with two equal camera tiles and the channel chat"></a><br><br>Drag your preview or resize it from the red corners. Double-click a camera to restore equal sizes.</td>
+<td width="54%" valign="top"><a href="assets/sharing.png"><img src="assets/sharing.png" alt="Respond+ 0.7.8 showing a shared screen and viewer names"></a><br><br>Double-click the share for full screen. The sender can see who is watching and hear a chime when someone joins. Viewer names and the chime require 0.7.6 or later on both the sender and the node.</td>
+</tr>
+</table>
 
 <table>
 <tr><th>Standard</th><th>Plus</th></tr>
@@ -68,20 +70,32 @@
 
 Open the shield beside **Channels** to manage roles and rooms. On an updated server, owners can generate a private recovery code for another member. Admins can help guests.
 
-*Respond+ 0.7.6 screenshots use fictional accounts and an example screen share. Select an image to see it at full size.*
+*Respond+ 0.7.8 screenshots use fictional accounts, anonymous silhouettes and an example screen share. Select an image to see it at full size.*
 
 <a name="ro-plus"></a>
 
 ## ![Ro+ · Keep your voice clear](assets/section-titles/ro-keep-your-voice-clear.svg)
 
-Ro+ is the noise filter inside Respond, made by Kent Nygjerdet with development support from Ingvar Sivle. It runs on your own device. This is what happened in 2026:
+<a href="assets/roplus.png"><img align="right" width="225" src="assets/roplus.png" alt="Respond+ audio settings with the Ro+ noise filter enabled"></a>
+
+Ro+ reduces keyboard taps, mouse clicks and breath noise on your device before Respond sends your voice. Open **Settings → Audio** to switch the filter on or off. A key pressed while you speak can still be audible.
+
+**How much delay does Ro+ add?** At 48 kHz, the 0.7.8 Windows and browser M1 filters each added **8 ms** in tests with click reduction enabled. Windows sends voice in **10 ms Opus packets**. The sound devices, network and playback queue also affect when another person hears you.
+
+[Compare filter measurements, call estimates and physical tests](benchmarks/README.md#voice-timing)
+
+<details>
+<summary>How Ro+ was developed</summary>
+
+Kent Nygjerdet developed Ro+ with support from Ingvar Sivle.
 
 - **May–June** · First version, as an Android app that filters the microphone live at 48 kHz.
 - **July** · A test bench with real recordings of typing, mouse clicks, coughing and breathing, so each change can be measured.
 - **September–October** · Better timing in the filter, and tests that check quiet word starts and endings.
-- **December** · Two small neural networks in the Windows app. They weaken typing, clicks, breathing and headset bumps without adding delay to the 8 ms filter. Every new version is also tested on laughter, so it is left alone.
+- **December** · The native Windows filter uses two small neural networks. The test set includes quiet speech, clicks and laughter.
 
-**Next:** keys struck in the middle of a word, and more voices and headsets.
+</details>
+<br clear="right">
 
 ## ![Specifications](assets/section-titles/specifications.svg)
 
@@ -90,10 +104,12 @@ Ro+ is the noise filter inside Respond, made by Kent Nygjerdet with development 
 | Feature | Respond+ 0.7.8 |
 | :--- | :--- |
 | Windows audio | All three modes use the native voice engine. Ro+ filters microphone audio before Opus encoding. The filter is trained mostly on one voice and headset, and keys struck in the middle of a word can still be heard. |
-| Windows primary display | Windows Graphics Capture with NVIDIA NVENC (H.264, 1080p) or VP8 fallback (720p). |
+| Windows primary display | Windows Graphics Capture with NVIDIA NVENC (H.264, 1080p) or VP8 fallback (720p). This path targets up to 30 fps. |
 | Browser screen capture | 1080p, 1440p, 4K or Source where supported. The default is 1440p with a target of 30 fps. Available sizes depend on the source. |
 | Viewing | Open a share with **Show**. Double-click for full screen. The full image keeps its aspect ratio, including ultrawide sources. |
-| Voice | Opus at 64 kbit/s with 10 ms packets on Windows. |
+| Windows voice | 48 kHz mono, Opus at a target of 64 kbit/s, 480 samples per 10 ms packet. |
+| Ubuntu and Arch | Launch Respond in your browser. Voice uses WebRTC and Opus. Device support and timing depend on the browser. |
+| Cameras | Move or resize a solo preview, stack cameras at equal sizes, and keep them compact during a share. |
 | Mobile | Microphone access and background audio depend on the browser and device. |
 | [Server](HOSTING.md) | Linux x64 with SQLite. Use node 0.7.8 for viewer names, join alerts and admin-assisted recovery. |
 
@@ -105,15 +121,11 @@ Ro+ is the noise filter inside Respond, made by Kent Nygjerdet with development 
 
 Changing the stream resolution keeps the same area visible. A 24-pixel letter on a 4K desktop is about 12 pixels tall on a full-screen 1080p display, even if the stream arrives in 4K. [Compare resolutions and test results](benchmarks/README.md#reading-a-4k-desktop).
 
-**Latency on Windows, 0.6.6**
+### What affects voice latency?
 
-| Step | Time |
-| :--- | ---: |
-| Ro+ noise filter | 8 ms |
-| Voice packet | 10 ms |
-| Received packet to the end of the Windows sound queue | about 27 ms, before 43 |
+The microphone delivers audio in blocks. Ro+ processes those samples locally, then the encoder sends each completed packet. The server forwards the encoded audio. The listener keeps a short queue to cover uneven arrivals. Reducing that queue too far can cut into words when packets arrive late.
 
-The last row was measured with simulated packets on one PC with a Sound BlasterX G6. The network and the sound card's own delay come in addition. The full delay from microphone to headset has not been measured for this version. [Earlier measurements](benchmarks/README.md#microphone-to-headset)
+[See the 0.7.8 filter results and the separate Windows test build](benchmarks/README.md#voice-timing) · [Older microphone-to-headset measurements](benchmarks/README.md#microphone-to-headset)
 
 <details>
 <summary>Windows controls and shortcuts</summary>

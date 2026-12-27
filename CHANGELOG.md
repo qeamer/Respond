@@ -23,6 +23,8 @@
 
 ### 0.7.8 · Camera layout
 
+[View the 0.7.8 gallery](README.md#inside-respond) · [Ro+ specifications and voice timing](benchmarks/README.md#voice-timing)
+
 - **Solo preview** starts centred. Drag it to move it or use the red corners to resize.
 - **Group cameras** stack at equal sizes with your own preview last. Double-click a camera to restore the automatic layout after manual adjustments.
 - **Screen sharing** keeps camera overlays compact. The stacked layout returns when sharing ends.
