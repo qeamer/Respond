@@ -24,6 +24,21 @@
 | Browser Ro+ M1 | 384 samples · **8.00 ms** | Seven impulses at different positions in 128-sample blocks. Strength 0.55, click reduction enabled. This isolates the filter from the browser and sound devices. |
 | Native Windows Opus | 480 samples · **10 ms** | Audio in each mono packet at a target of 64 kbit/s |
 
+<a name="low-microphone-latency"></a>
+
+### Low microphone latency
+
+**27 December 2026.** One Antlion USB microphone was opened twice at the same time on one Windows PC, with and without the effects Windows adds. Both streams heard the same person speaking during a call. The test program compared arrival times in short sections of speech. Nothing was recorded to disk.
+
+| Measurement | Run 1 · 40 s | Run 2 · 25 s |
+| --- | ---: | ---: |
+| Earlier without Windows effects, median | **30.01 ms** | **30.00 ms** |
+| Matching sections of speech | 36 of 36 | 21 of 21 |
+| Noise in pauses before Ro+, with / without effects | −67.3 / −43.4 dBFS | −62.5 / −45.0 dBFS |
+| Noise in pauses after Ro+, with / without effects | −73.9 / −75.6 dBFS | −62.7 / −63.9 dBFS |
+
+This covers the path into Respond on one microphone. It does not measure sound quality, echo through speakers or the delay heard by the other person. A microphone without Windows effects may gain little.
+
 ### Windows test build · six calls
 
 **Experimental build 14, separate from the 0.7.8 release.** Six one-minute runs used a Windows PC, G6 playback and a test peer in Helsinki. The video runs added a camera, a 1440p NVENC screen share and a local preview. Each cell below is the average of one run. Round-trip network time ranged from 30.59 to 30.77 ms.

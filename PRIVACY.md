@@ -4,7 +4,7 @@ Downloading Respond and joining a voice server are separate steps. GitHub serves
 
 When you join a server, its operator receives your nickname, connection information and the content you choose to share. The operator controls access, logging, retention and any enabled recording. Ask your host for their privacy notice. The client offers microphone, camera and screen sharing. Its Ro+ microphone filter runs locally. WebRTC connection setup may contact a configured STUN service, which can receive your IP address.
 
-External image URLs in earlier versions can load automatically. The image host can receive your IP address and the requested URL. Respond 0.5.97 makes external images opt-in per image; uploaded images and node-hosted images remain available. Desktop updates contact GitHub. If an independent operator configures TURN or external authentication, that service can receive connection or authentication metadata.
+External image URLs in earlier versions can load automatically. The image host can receive your IP address and the requested URL. Downloading an external image also contacts its host. Respond 0.5.97 makes external images opt-in per image; uploaded images and node-hosted images remain available. Desktop updates contact GitHub. If an independent operator configures TURN or external authentication, that service can receive connection or authentication metadata.
 
 For automatic AFK, the Windows app checks how long the session has been idle. The check stays on your PC. The server receives your away status and channel change.
 

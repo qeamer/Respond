@@ -12,11 +12,11 @@
 
 ## ![Downloads](assets/section-titles/downloads.svg)
 
-**Windows, Ubuntu, Arch, Android and server 0.7.8**
+**Windows, Ubuntu, Arch and server 0.7.9 · Android 0.7.8**
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.7.8/Respond-Setup-0.7.8.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.7.8 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.8/respond-node-0.7.8-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.7.8 Linux server-node for x64"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.7.9/Respond-Setup-0.7.9.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.7.9 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.9/respond-node-0.7.9-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.7.9 Linux server-node for x64"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.7.8/respond-0.7.8-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.8/respond-test_0.7.8-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.7.9/respond-0.7.9-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.9/respond-test_0.7.9-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
 
 <a href="https://github.com/qeamer/Respond/releases/download/v0.7.8/Respond-Android-0.7.8.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
 
@@ -29,7 +29,7 @@
 
 **Update both the app and your server.** Versions before 0.6.2 have important security holes.
 
-[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.7.8)
+[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.7.9)
 
 <a name="windows-resource-use"></a>
 
@@ -101,17 +101,17 @@ Kent Nygjerdet developed Ro+ with support from Ingvar Sivle.
 
 <picture><source media="(max-width: 767px)" srcset="assets/mobile/overview.svg"><img src="assets/overview.svg" alt="Respond features including native Windows Mini, the Ro+ noise filter and screen sharing."></picture>
 
-| Feature | Respond+ 0.7.8 |
+| Feature | Respond+ 0.7.9 |
 | :--- | :--- |
 | Windows audio | All three modes use the native voice engine. Ro+ filters microphone audio before Opus encoding. The filter is trained mostly on one voice and headset, and keys struck in the middle of a word can still be heard. |
-| Windows primary display | Windows Graphics Capture with NVIDIA NVENC (H.264, 1080p) or VP8 fallback (720p). This path targets up to 30 fps. |
+| Windows primary display | Windows Graphics Capture with H.264 from NVIDIA NVENC, AMD AMF or Intel QSV, 1440p by default, or VP8 fallback (720p). This path targets up to 30 fps. Encoding on AMD and Intel hardware has not been tested yet. |
 | Browser screen capture | 1080p, 1440p, 4K or Source where supported. The default is 1440p with a target of 30 fps. Available sizes depend on the source. |
 | Viewing | Open a share with **Show**. Double-click for full screen. The full image keeps its aspect ratio, including ultrawide sources. |
-| Windows voice | 48 kHz mono, Opus at a target of 64 kbit/s, 480 samples per 10 ms packet. |
+| Windows voice | 48 kHz mono, Opus at a target of 64 kbit/s, 480 samples per 10 ms packet. The microphone skips effects added by Windows when possible. Ro+ is always on. |
 | Ubuntu and Arch | Launch Respond in your browser. Voice uses WebRTC and Opus. Device support and timing depend on the browser. |
 | Cameras | Move or resize a solo preview, stack cameras at equal sizes, and keep them compact during a share. |
 | Mobile | Microphone access and background audio depend on the browser and device. |
-| [Server](HOSTING.md) | Linux x64 with SQLite. Use node 0.7.8 for viewer names, join alerts and admin-assisted recovery. |
+| [Server](HOSTING.md) | Linux x64 with SQLite. Use node 0.7.6 or later for viewer names, join alerts and admin-assisted recovery. |
 
 ### Sharing a 4K desktop
 
@@ -124,6 +124,8 @@ Changing the stream resolution keeps the same area visible. A 24-pixel letter on
 ### What affects voice latency?
 
 The microphone delivers audio in blocks. Ro+ processes those samples locally, then the encoder sends each completed packet. The server forwards the encoded audio. The listener keeps a short queue to cover uneven arrivals. Reducing that queue too far can cut into words when packets arrive late.
+
+Windows can also add its own effects to a microphone. Respond 0.7.9 skips them when possible. On one Antlion USB microphone this saved **30 ms**. [See the test](benchmarks/README.md#low-microphone-latency).
 
 [See the 0.7.8 filter results and the separate Windows test build](benchmarks/README.md#voice-timing) · [Older microphone-to-headset measurements](benchmarks/README.md#microphone-to-headset)
 
