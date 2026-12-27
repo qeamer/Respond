@@ -12,11 +12,11 @@
 
 ## ![Downloads](assets/section-titles/downloads.svg)
 
-**Windows, Ubuntu, Arch and server 0.7.9 · Android 0.7.8**
+**Windows, Ubuntu, Arch and server 0.7.10 · Android 0.7.8**
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.7.9/Respond-Setup-0.7.9.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.7.9 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.9/respond-node-0.7.9-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.7.9 Linux server-node for x64"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/Respond-Setup-0.7.10.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.7.10 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-node-0.7.10-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.7.10 Linux server-node for x64"></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.7.9/respond-0.7.9-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.9/respond-test_0.7.9-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-0.7.10-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-test_0.7.10-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
 
 <a href="https://github.com/qeamer/Respond/releases/download/v0.7.8/Respond-Android-0.7.8.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
 
@@ -29,7 +29,7 @@
 
 **Update both the app and your server.** Versions before 0.6.2 have important security holes.
 
-[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.7.9)
+[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.7.10)
 
 <a name="windows-resource-use"></a>
 
@@ -78,7 +78,7 @@ Open the shield beside **Channels** to manage roles and rooms. On an updated ser
 
 <a href="assets/roplus.png"><img align="right" width="225" src="assets/roplus.png" alt="Respond+ audio settings with the Ro+ noise filter enabled"></a>
 
-Ro+ reduces keyboard taps, mouse clicks and breath noise on your device before Respond sends your voice. Open **Settings → Audio** to switch the filter on or off. A key pressed while you speak can still be audible.
+Ro+ reduces keyboard taps, mouse clicks and breath noise on your device before Respond sends your voice. It is always on. A key pressed while you speak can still be audible.
 
 **How much delay does Ro+ add?** At 48 kHz, the 0.7.8 Windows and browser M1 filters each added **8 ms** in tests with click reduction enabled. Windows sends voice in **10 ms Opus packets**. The sound devices, network and playback queue also affect when another person hears you.
 
@@ -101,7 +101,7 @@ Kent Nygjerdet developed Ro+ with support from Ingvar Sivle.
 
 <picture><source media="(max-width: 767px)" srcset="assets/mobile/overview.svg"><img src="assets/overview.svg" alt="Respond features including native Windows Mini, the Ro+ noise filter and screen sharing."></picture>
 
-| Feature | Respond+ 0.7.9 |
+| Feature | Respond+ 0.7.10 |
 | :--- | :--- |
 | Windows audio | All three modes use the native voice engine. Ro+ filters microphone audio before Opus encoding. The filter is trained mostly on one voice and headset, and keys struck in the middle of a word can still be heard. |
 | Windows primary display | Windows Graphics Capture with H.264 from NVIDIA NVENC, AMD AMF or Intel QSV, 1440p by default, or VP8 fallback (720p). This path targets up to 30 fps. Encoding on AMD and Intel hardware has not been tested yet. |

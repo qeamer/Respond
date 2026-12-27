@@ -6,6 +6,7 @@
 
 | When | Major change | What it means for you |
 | --- | --- | --- |
+| **27 Dec · 0.7.10** | **One window for sharing** | Pick a screen or program from pictures on Windows. Sound is on from the start. |
 | **27 Dec · 0.7.9** | **Sharper sharing and a faster microphone** | Share at 1440p with a live preview, cut microphone delay on some devices and download chat images. |
 | **27 Dec · 0.7.8** | **Camera layout** | Resize your solo preview or stack group cameras at equal sizes. |
 | **26 Dec · 0.7.7** | **Adaptive viewing** | Choose viewing quality independently, zoom in on text and find server settings with `/config`. |
@@ -18,9 +19,19 @@
 
 <!-- Keep Monday–Sunday releases together. Group small fixes under the relevant week. -->
 
-<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.7.9"></h2>
+<h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.7.10"></h2>
 
 **Update both the app and the server.** Versions before 0.6.2 let a hostile server run code in the app.
+
+### 0.7.10 · One window for sharing on Windows
+
+- **Choose what to share** in one window. Whole screens and programs sit side by side with pictures, and your primary screen is already chosen. Double-click a picture to share it at once.
+- **Sound is on from the start.** A program shares its own sound, including its other windows and tabs. A whole screen shares everything the PC plays except Respond. Turn it off with **Share sound** before you start.
+- **Programs use the graphics card** like whole screens, up to 4K. The share stops when you close the program.
+- **Surround setups** share sound at the right level. Windows made stereo sound far too quiet on a 7.1 output.
+- **Testing** · Capture and sound were tested on one Windows PC with NVIDIA graphics. Sound has not been tested in a call yet.
+- **Correction to 0.7.9** · Those notes said a shared window included sound by default. That change did not reach the window most people use. It works from 0.7.10.
+- **Server compatibility** · No server changes. A 0.7.9 node does not need this update.
 
 ### 0.7.9 · Screen sharing and microphone latency
 
@@ -31,7 +42,7 @@
 - **Voice** packets leave at a steadier pace after the microphone opens, and the last fade at the end of speech is kept.
 - **Large video calls** use a gallery. Cameras use less bandwidth during screen sharing with 8–14 visible cameras.
 - **Memory** · Video buffers are reused. A local test node used 276 MiB instead of 311 MiB with 10 cameras and 10 shares. This saving needs the 0.7.9 node.
-- **Sharing a window** on Windows now includes the program’s sound by default. You can turn it off before sharing. The entire screen is still shared without sound.
+- **Sharing a window** · Correction: sound was not on by default in 0.7.9. This is fixed in 0.7.10.
 - **Microphone test** shows a live level again. Green is loud enough for others to hear, red is below the threshold.
 - **Chat images** can be downloaded from the thumbnail or the large view.
 - **Server compatibility** · No database or protocol changes since 0.7.7. The Windows app can be updated on its own. Viewer names and join alerts still need node 0.7.6 or later. Upgrade the node to 0.7.9 for the updated web interface, which the Ubuntu, Arch, Android and iPhone clients use.
