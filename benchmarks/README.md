@@ -36,7 +36,9 @@
 
 We added the estimated capture-to-send interval, half the network round trip and the time from local receipt to scheduled playback. This assumes a symmetric route and similar playback at the other end. The test peer returned silence. These estimates cannot establish physical mouth-to-ear delay, speech quality, or a benefit from enabling video. The Windows numbers do not apply to Ubuntu or other browser clients.
 
-One video run had a **92.6 ms gap** between incoming packets, followed by nine packets within about 3.1 ms. All 6,000 packets arrived in each direction in that run. Averages can hide short pauses. The data cannot isolate the cause of that gap.
+One video run had a **92.6 ms gap** between incoming packets, followed by nine packets within about 3.1 ms. All 6,000 packets arrived in each direction in that run. The sender logged the same two packets 9.64 ms apart. The logs cannot isolate where the delay occurred.
+
+The G6 video run showed a different issue. The PC logged 6,000 outgoing packet attempts. The peer received 5,997 matching packets. The three missing packets were separate events. The sender recorded each attempt before the send call returned, so the logs cannot locate the loss.
 
 ### Reading a 4K desktop
 
