@@ -14,22 +14,21 @@
 
 **Windows, Ubuntu, Arch and server 0.7.10 · Android 0.7.8**
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/Respond-Setup-0.7.10.exe"><img src="assets/download-windows.svg" width="238" alt="Download Respond 0.7.10 for Windows x64"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-node-0.7.10-linux-amd64"><img src="assets/download-node.svg" width="238" alt="Download Respond 0.7.10 Linux server-node for x64"></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/Respond-Setup-0.7.10.exe"><picture><source media="(max-width: 767px)" srcset="assets/mobile/download-windows.svg"><img src="assets/download-windows.svg" alt="Download Respond 0.7.10 for Windows x64"></picture></a> <a href="https://snapcraft.io/respond-plus"><picture><source media="(max-width: 767px)" srcset="assets/mobile/download-ubuntu-app-center.svg"><img src="assets/download-ubuntu-app-center.svg" alt="Get Respond+ from Ubuntu App Center"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.8/Respond-Android-0.7.8.apk"><picture><source media="(max-width: 767px)" srcset="assets/mobile/download-android.svg"><img src="assets/download-android.svg" alt="Download · Android"></picture></a> <a href="IOS.md"><picture><source media="(max-width: 767px)" srcset="assets/mobile/download-ios.svg"><img src="assets/download-ios.svg" alt="Install guide · iPhone / iOS"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-test_0.7.10-1_amd64.deb"><picture><source media="(max-width: 767px)" srcset="assets/mobile/download-ubuntu.svg"><img src="assets/download-ubuntu.svg" alt="Download · Ubuntu"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-0.7.10-1-x86_64.pkg.tar.gz"><picture><source media="(max-width: 767px)" srcset="assets/mobile/download-arch.svg"><img src="assets/download-arch.svg" alt="Download · Arch Linux"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-node-0.7.10-linux-amd64"><picture><source media="(max-width: 767px)" srcset="assets/mobile/download-node.svg"><img src="assets/download-node.svg" alt="Download Respond 0.7.10 Linux server-node for x64"></picture></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-0.7.10-1-x86_64.pkg.tar.gz"><img src="assets/download-arch.svg" width="238" alt="Download · Arch Linux"></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-test_0.7.10-1_amd64.deb"><img src="assets/download-ubuntu.svg" width="238" alt="Download · Ubuntu"></a>
+**Update both the app and your server.** Versions before 0.6.2 have important security holes.
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.7.8/Respond-Android-0.7.8.apk"><img src="assets/download-android.svg" width="238" alt="Download · Android"></a> <a href="IOS.md"><img src="assets/download-ios.svg" width="238" alt="Install guide · iPhone / iOS"></a>
-
-<a href="https://snapcraft.io/respond-plus"><img src="assets/download-ubuntu-app-center.svg" width="238" alt="Get Respond+ from Ubuntu App Center"></a>
+<details>
+<summary>Before you install</summary>
 
 - **Windows x64** · The installer is unsigned. Windows may show an unknown-publisher warning.
 - **Ubuntu App Center** · Stable Snap package. Install with `sudo snap install respond-plus`.
 - **Ubuntu, Arch and Android** · Launchers open Respond in your browser.
 - **iPhone** · [Add the web app to your Home Screen](IOS.md).
 
-**Update both the app and your server.** Versions before 0.6.2 have important security holes.
-
 [Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.7.10)
+
+</details>
 
 <a name="windows-resource-use"></a>
 
@@ -37,19 +36,17 @@
 
 <a href="benchmarks/README.md#windows-voice-0710"><picture><source media="(max-width: 767px)" srcset="assets/mobile/call.svg"><img src="assets/windows-call.svg" alt="Mini: 0.23% CPU, 11.5 MiB RAM · Standard: 0.82% CPU, 214.8 MiB RAM · Plus: 1.27% CPU, 213.6 MiB RAM"></picture></a>
 
-**Respond+ 0.7.10.** One client in a real voice call with its window visible, no camera or screen share. CPU is a share of the whole PC. [Test details](benchmarks/README.md#windows-voice-0710)
-
-**Server footprint · [0.5.74](benchmarks/README.md#0574-idle-node).** The Linux node averaged **4.34 MiB** and **0.078% of one CPU core** while idle.
+Respond+ 0.7.10 in a real voice call, without video. CPU is a share of the whole PC. [Test details](benchmarks/README.md#windows-voice-0710) · [Server](benchmarks/README.md#0574-idle-node)
 
 <a name="inside-respond"></a>
 
-## <picture><source media="(max-width: 767px)" srcset="assets/mobile/inside.svg"><img src="assets/section-titles/inside-respond.svg" alt="Inside Respond"></picture>
+## ![Inside Respond](assets/section-titles/inside-respond.svg)
 
 <table>
 <tr><th>Group cameras</th><th>Screen sharing</th></tr>
 <tr>
-<td width="46%" valign="top"><a href="assets/cameras.png"><img src="assets/cameras.png" alt="Respond+ 0.7.8 with two equal camera tiles and the channel chat"></a><br><br>Drag your preview or resize it from the red corners. Double-click a camera to restore equal sizes.</td>
-<td width="54%" valign="top"><a href="assets/sharing.png"><img src="assets/sharing.png" alt="Respond+ 0.7.8 showing a shared screen and viewer names"></a><br><br>Double-click the share for full screen. The sender can see who is watching and hear a chime when someone joins. Viewer names and the chime require 0.7.6 or later on both the sender and the node.</td>
+<td width="46%" valign="top"><a href="assets/cameras.png"><img src="assets/cameras.png" alt="Respond+ 0.7.8 with two equal camera tiles and the channel chat"></a><br><br>Drag and resize your preview.</td>
+<td width="54%" valign="top"><a href="assets/sharing.png"><img src="assets/sharing.png" alt="Respond+ 0.7.8 showing a shared screen and viewer names"></a><br><br>Double-click for full screen. See who is watching.</td>
 </tr>
 </table>
 
@@ -61,28 +58,29 @@
 </tr>
 </table>
 
-### ![People and rooms](assets/section-titles/people-and-rooms.svg)
+<details>
+<summary>More screenshots: sign in, access and Ro+</summary>
 
 <table>
-<tr><th>Sign in</th><th>Manage access</th></tr>
-<tr><td valign="top"><a href="assets/sign-in.png"><img src="assets/sign-in.png" width="270" alt="Sign in with a nickname and your server address"></a></td><td valign="top"><a href="assets/access-panel.png"><img src="assets/access-panel.png" width="362" alt="Owner controls for roles, one-time recovery codes, pauses and bans"></a></td></tr>
+<tr><th>Sign in</th><th>Manage access</th><th>Ro+ in settings</th></tr>
+<tr><td valign="top"><a href="assets/sign-in.png"><img src="assets/sign-in.png" width="270" alt="Sign in with a nickname and your server address"></a></td><td valign="top"><a href="assets/access-panel.png"><img src="assets/access-panel.png" width="362" alt="Owner controls for roles, one-time recovery codes, pauses and bans"></a></td><td valign="top"><a href="assets/roplus.png"><img width="225" src="assets/roplus.png" alt="Respond+ audio settings with the Ro+ noise filter enabled"></a></td></tr>
 </table>
 
 Open the shield beside **Channels** to manage roles and rooms. On an updated server, owners can generate a private recovery code for another member. Admins can help guests.
 
 *Respond+ 0.7.8 screenshots use fictional accounts, anonymous silhouettes and an example screen share. Select an image to see it at full size.*
 
+</details>
+
 <a name="ro-plus"></a>
 
 ## ![Ro+ · Keep your voice clear](assets/section-titles/ro-keep-your-voice-clear.svg)
 
-<a href="assets/roplus.png"><img align="right" width="225" src="assets/roplus.png" alt="Respond+ audio settings with the Ro+ noise filter enabled"></a>
-
 Ro+ reduces keyboard taps, mouse clicks and breath noise on your device before Respond sends your voice. It is always on. A key pressed while you speak can still be audible.
 
-**How much delay does Ro+ add?** At 48 kHz, the 0.7.8 Windows and browser M1 filters each added **8 ms** in tests with click reduction enabled. Windows sends voice in **10 ms Opus packets**. The sound devices, network and playback queue also affect when another person hears you.
+The filter adds **8 ms**, measured in 0.7.8. Your sound devices, the network and the playback queue add more.
 
-[Compare filter measurements, call estimates and physical tests](benchmarks/README.md#voice-timing)
+[Compare filter measurements and physical tests](benchmarks/README.md#voice-timing)
 
 <details>
 <summary>How Ro+ was developed</summary>
@@ -95,11 +93,13 @@ Kent Nygjerdet developed Ro+ with support from Ingvar Sivle.
 - **December** · The native Windows filter uses two small neural networks. The test set includes quiet speech, clicks and laughter.
 
 </details>
-<br clear="right">
 
 ## ![Specifications](assets/section-titles/specifications.svg)
 
 <picture><source media="(max-width: 767px)" srcset="assets/mobile/overview.svg"><img src="assets/overview.svg" alt="Respond features including native Windows Mini, the Ro+ noise filter and screen sharing."></picture>
+
+<details>
+<summary>Full specifications</summary>
 
 | Feature | Respond+ 0.7.10 |
 | :--- | :--- |
@@ -113,7 +113,12 @@ Kent Nygjerdet developed Ro+ with support from Ingvar Sivle.
 | Mobile | Microphone access and background audio depend on the browser and device. |
 | [Server](HOSTING.md) | Linux x64 with SQLite. Use node 0.7.6 or later for viewer names, join alerts and admin-assisted recovery. |
 
-### Sharing a 4K desktop
+</details>
+
+<a name="sharing-a-4k-desktop"></a>
+
+<details>
+<summary>Sharing a 4K desktop</summary>
 
 **Each viewer can select Auto, 1080p, 1440p or 4K.** The sender sets the maximum. Browser VP8 can supply different resolutions to different viewers. Native Windows NVENC sends one stream. For small text, zoom locally to 1.5× or 2× and pan without affecting other viewers.
 
@@ -121,13 +126,20 @@ Kent Nygjerdet developed Ro+ with support from Ingvar Sivle.
 
 Changing the stream resolution keeps the same area visible. A 24-pixel letter on a 4K desktop is about 12 pixels tall on a full-screen 1080p display, even if the stream arrives in 4K. [Compare resolutions and test results](benchmarks/README.md#reading-a-4k-desktop).
 
-### What affects voice latency?
+</details>
+
+<a name="what-affects-voice-latency"></a>
+
+<details>
+<summary>What affects voice latency?</summary>
 
 The microphone delivers audio in blocks. Ro+ processes those samples locally, then the encoder sends each completed packet. The server forwards the encoded audio. The listener keeps a short queue to cover uneven arrivals. Reducing that queue too far can cut into words when packets arrive late.
 
 Windows can also add its own effects to a microphone. Respond 0.7.9 skips them when possible. On one Antlion USB microphone this saved **30 ms**. [See the test](benchmarks/README.md#low-microphone-latency).
 
 [See the 0.7.8 filter results and the separate Windows test build](benchmarks/README.md#voice-timing) · [Older microphone-to-headset measurements](benchmarks/README.md#microphone-to-headset)
+
+</details>
 
 <details>
 <summary>Windows controls and shortcuts</summary>

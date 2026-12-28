@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="46" viewBox="0 0 150 46">
+  <title>Download Linux server-node</title>
+  <rect x=".5" y=".5" width="149" height="45" rx="9" fill="#191d24" stroke="#565e6a"/>
+  <g transform="translate(-3 -5) scale(.86)"><g fill="none" stroke="#f1f3f6" stroke-width="1.6"><rect x="18" y="22" width="21" height="8" rx="2"/><rect x="18" y="34" width="21" height="8" rx="2"/></g><path stroke="#E03131" stroke-width="2.5" d="M22 26h3m-3 12h3"/></g>
+  <text x="41" y="28.5" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#ffffff">Linux server</text>
+</svg>
