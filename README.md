@@ -8,40 +8,7 @@
 
 [What's new](CHANGELOG.md) · [Host a server](HOSTING.md) · [Ro+ and latency](#ro-plus) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
-<a name="downloads"></a>
-
-## ![Downloads](assets/section-titles/downloads.svg)
-
-<a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/Respond-Setup-0.7.10.exe"><picture><source media="(min-width: 768px)" srcset="assets/download-windows.svg"><img src="assets/mobile/get-windows.svg" alt="Download Respond 0.7.10 for Windows x64"></picture></a> <a href="https://snapcraft.io/respond-plus"><picture><source media="(min-width: 768px)" srcset="assets/download-ubuntu-app-center.svg"><img src="assets/mobile/get-ubuntu-app-center.svg" alt="Get Respond+ from Ubuntu App Center"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.8/Respond-Android-0.7.8.apk"><picture><source media="(min-width: 768px)" srcset="assets/download-android.svg"><img src="assets/mobile/get-android.svg" alt="Download · Android"></picture></a> <a href="IOS.md"><picture><source media="(min-width: 768px)" srcset="assets/download-ios.svg"><img src="assets/mobile/get-ios.svg" alt="Install guide · iPhone / iOS"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-test_0.7.10-1_amd64.deb"><picture><source media="(min-width: 768px)" srcset="assets/download-ubuntu.svg"><img src="assets/mobile/get-ubuntu.svg" alt="Download · Ubuntu"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-0.7.10-1-x86_64.pkg.tar.gz"><picture><source media="(min-width: 768px)" srcset="assets/download-arch.svg"><img src="assets/mobile/get-arch.svg" alt="Download · Arch Linux"></picture></a>
-
-**0.7.10** · Android 0.7.8 · [Linux server](https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-node-0.7.10-linux-amd64)
-
-**Update both the app and your server.** Versions before 0.6.2 have important security holes.
-
-<details>
-<summary>Before you install</summary>
-
-- **Languages** · English, Norwegian, Swedish, Danish, German, French, Spanish and Dutch.
-- **Windows x64** · The installer is unsigned. Windows may show an unknown-publisher warning.
-- **Ubuntu App Center** · Stable Snap package. Install with `sudo snap install respond-plus`.
-- **Ubuntu, Arch and Android** · Launchers open Respond in your browser.
-- **iPhone** · [Add the web app to your Home Screen](IOS.md).
-
-[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.7.10)
-
-</details>
-
-<a name="windows-resource-use"></a>
-
-## ![Windows resource use](assets/section-titles/windows-resource-use.svg)
-
-<a href="benchmarks/README.md#windows-voice-0710"><picture><source media="(min-width: 768px)" srcset="assets/windows-call.svg"><img src="assets/mobile/call.svg" alt="Mini: 0.23% CPU, 11.5 MiB RAM · Standard: 0.82% CPU, 214.8 MiB RAM · Plus: 1.27% CPU, 213.6 MiB RAM"></picture></a>
-
-Respond+ 0.7.10 in a real voice call, without video. CPU is a share of the whole PC. [Test details](benchmarks/README.md#windows-voice-0710) · [Server](benchmarks/README.md#0574-idle-node)
-
 <a name="inside-respond"></a>
-
-## ![Inside Respond](assets/section-titles/inside-respond.svg)
 
 <a href="assets/sharing.png"><img src="assets/sharing.png" width="640" alt="Respond+ 0.7.8 showing a shared screen and viewer names"></a>
 
@@ -73,6 +40,37 @@ Open the shield beside **Channels** to manage roles and rooms. On an updated ser
 *Respond+ 0.7.8 screenshots use fictional accounts, anonymous silhouettes and an example screen share. Select an image to see it at full size.*
 
 </details>
+
+<a name="downloads"></a>
+
+## ![Downloads](assets/section-titles/downloads.svg)
+
+<a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/Respond-Setup-0.7.10.exe"><picture><source media="(min-width: 768px)" srcset="assets/download-windows.svg"><img src="assets/mobile/get-windows.svg" alt="Download Respond 0.7.10 for Windows x64"></picture></a> <a href="https://snapcraft.io/respond-plus"><picture><source media="(min-width: 768px)" srcset="assets/download-ubuntu-app-center.svg"><img src="assets/mobile/get-ubuntu-app-center.svg" alt="Get Respond+ from Ubuntu App Center"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.8/Respond-Android-0.7.8.apk"><picture><source media="(min-width: 768px)" srcset="assets/download-android.svg"><img src="assets/mobile/get-android.svg" alt="Download · Android"></picture></a> <a href="IOS.md"><picture><source media="(min-width: 768px)" srcset="assets/download-ios.svg"><img src="assets/mobile/get-ios.svg" alt="Install guide · iPhone / iOS"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-test_0.7.10-1_amd64.deb"><picture><source media="(min-width: 768px)" srcset="assets/download-ubuntu.svg"><img src="assets/mobile/get-ubuntu.svg" alt="Download · Ubuntu"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-0.7.10-1-x86_64.pkg.tar.gz"><picture><source media="(min-width: 768px)" srcset="assets/download-arch.svg"><img src="assets/mobile/get-arch.svg" alt="Download · Arch Linux"></picture></a>
+
+**0.7.10** · Android 0.7.8 · [Linux server](https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-node-0.7.10-linux-amd64)
+
+**Update both the app and your server.** Versions before 0.6.2 have important security holes.
+
+<details>
+<summary>Before you install</summary>
+
+- **Languages** · English, Norwegian, Swedish, Danish, German, French, Spanish and Dutch.
+- **Windows x64** · The installer is unsigned. Windows may show an unknown-publisher warning.
+- **Ubuntu App Center** · Stable Snap package. Install with `sudo snap install respond-plus`.
+- **Ubuntu, Arch and Android** · Launchers open Respond in your browser.
+- **iPhone** · [Add the web app to your Home Screen](IOS.md).
+
+[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.7.10)
+
+</details>
+
+<a name="windows-resource-use"></a>
+
+## ![Windows resource use](assets/section-titles/windows-resource-use.svg)
+
+<a href="benchmarks/README.md#windows-voice-0710"><picture><source media="(min-width: 768px)" srcset="assets/windows-call.svg"><img src="assets/mobile/call.svg" alt="Mini: 0.23% CPU, 11.5 MiB RAM · Standard: 0.82% CPU, 214.8 MiB RAM · Plus: 1.27% CPU, 213.6 MiB RAM"></picture></a>
+
+Respond+ 0.7.10 in a real voice call, without video. CPU is a share of the whole PC. [Test details](benchmarks/README.md#windows-voice-0710) · [Server](benchmarks/README.md#0574-idle-node)
 
 <a name="ro-plus"></a>
 
