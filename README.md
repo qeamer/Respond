@@ -4,7 +4,7 @@
   <img src="assets/respond-hero-light.png" alt="Respond+ voice chat for gaming and meetings, in Mini, Standard and Plus modes.">
 </picture>
 
-**Voice chat for games and meetings.** Join with an invite or host your own server. The app speaks English, Norwegian, Swedish, Danish, German, French, Spanish and Dutch.
+**Voice chat for games and meetings.** Join with an invite or host your own server. Available in eight languages.
 
 [What's new](CHANGELOG.md) · [Host a server](HOSTING.md) · [Ro+ and latency](#ro-plus) · [Roadmap](ROADMAP.md) · [Benchmarks](benchmarks/README.md)
 
@@ -12,15 +12,16 @@
 
 ## ![Downloads](assets/section-titles/downloads.svg)
 
-**Windows, Ubuntu, Arch and server 0.7.10 · Android 0.7.8**
+<a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/Respond-Setup-0.7.10.exe"><picture><source media="(max-width: 767px)" srcset="assets/mobile/get-windows.svg"><img src="assets/download-windows.svg" alt="Download Respond 0.7.10 for Windows x64"></picture></a> <a href="https://snapcraft.io/respond-plus"><picture><source media="(max-width: 767px)" srcset="assets/mobile/get-ubuntu-app-center.svg"><img src="assets/download-ubuntu-app-center.svg" alt="Get Respond+ from Ubuntu App Center"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.8/Respond-Android-0.7.8.apk"><picture><source media="(max-width: 767px)" srcset="assets/mobile/get-android.svg"><img src="assets/download-android.svg" alt="Download · Android"></picture></a> <a href="IOS.md"><picture><source media="(max-width: 767px)" srcset="assets/mobile/get-ios.svg"><img src="assets/download-ios.svg" alt="Install guide · iPhone / iOS"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-test_0.7.10-1_amd64.deb"><picture><source media="(max-width: 767px)" srcset="assets/mobile/get-ubuntu.svg"><img src="assets/download-ubuntu.svg" alt="Download · Ubuntu"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-0.7.10-1-x86_64.pkg.tar.gz"><picture><source media="(max-width: 767px)" srcset="assets/mobile/get-arch.svg"><img src="assets/download-arch.svg" alt="Download · Arch Linux"></picture></a>
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/Respond-Setup-0.7.10.exe"><picture><source media="(max-width: 767px)" srcset="assets/mobile/download-windows.svg"><img src="assets/download-windows.svg" alt="Download Respond 0.7.10 for Windows x64"></picture></a> <a href="https://snapcraft.io/respond-plus"><picture><source media="(max-width: 767px)" srcset="assets/mobile/download-ubuntu-app-center.svg"><img src="assets/download-ubuntu-app-center.svg" alt="Get Respond+ from Ubuntu App Center"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.8/Respond-Android-0.7.8.apk"><picture><source media="(max-width: 767px)" srcset="assets/mobile/download-android.svg"><img src="assets/download-android.svg" alt="Download · Android"></picture></a> <a href="IOS.md"><picture><source media="(max-width: 767px)" srcset="assets/mobile/download-ios.svg"><img src="assets/download-ios.svg" alt="Install guide · iPhone / iOS"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-test_0.7.10-1_amd64.deb"><picture><source media="(max-width: 767px)" srcset="assets/mobile/download-ubuntu.svg"><img src="assets/download-ubuntu.svg" alt="Download · Ubuntu"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-0.7.10-1-x86_64.pkg.tar.gz"><picture><source media="(max-width: 767px)" srcset="assets/mobile/download-arch.svg"><img src="assets/download-arch.svg" alt="Download · Arch Linux"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-node-0.7.10-linux-amd64"><picture><source media="(max-width: 767px)" srcset="assets/mobile/download-node.svg"><img src="assets/download-node.svg" alt="Download Respond 0.7.10 Linux server-node for x64"></picture></a>
+**0.7.10** · Android 0.7.8 · [Linux server](https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-node-0.7.10-linux-amd64)
 
 **Update both the app and your server.** Versions before 0.6.2 have important security holes.
 
 <details>
 <summary>Before you install</summary>
 
+- **Languages** · English, Norwegian, Swedish, Danish, German, French, Spanish and Dutch.
 - **Windows x64** · The installer is unsigned. Windows may show an unknown-publisher warning.
 - **Ubuntu App Center** · Stable Snap package. Install with `sudo snap install respond-plus`.
 - **Ubuntu, Arch and Android** · Launchers open Respond in your browser.
@@ -42,11 +43,15 @@ Respond+ 0.7.10 in a real voice call, without video. CPU is a share of the whole
 
 ## ![Inside Respond](assets/section-titles/inside-respond.svg)
 
+<a href="assets/sharing.png"><img src="assets/sharing.png" width="640" alt="Respond+ 0.7.8 showing a shared screen and viewer names"></a>
+
+<details>
+<summary>More screenshots</summary>
+
 <table>
-<tr><th>Group cameras</th><th>Screen sharing</th></tr>
+<tr><th>Group cameras</th></tr>
 <tr>
-<td width="46%" valign="top"><a href="assets/cameras.png"><img src="assets/cameras.png" alt="Respond+ 0.7.8 with two equal camera tiles and the channel chat"></a><br><br>Drag and resize your preview.</td>
-<td width="54%" valign="top"><a href="assets/sharing.png"><img src="assets/sharing.png" alt="Respond+ 0.7.8 showing a shared screen and viewer names"></a><br><br>Double-click for full screen. See who is watching.</td>
+<td valign="top"><a href="assets/cameras.png"><img src="assets/cameras.png" width="480" alt="Respond+ 0.7.8 with two equal camera tiles and the channel chat"></a><br><br>Drag and resize your preview.</td>
 </tr>
 </table>
 
@@ -57,9 +62,6 @@ Respond+ 0.7.10 in a real voice call, without video. CPU is a share of the whole
 <td valign="top"><a href="assets/plus.png"><img src="assets/plus.png" width="650" alt="Two live polls in Plus to choose a coastal walk and a meeting time"></a><br><br><a href="assets/mini-icons.png"><img src="assets/mini-icons.png" width="98" alt="Windows Mini with microphone and expand controls"></a> &nbsp; <strong>Windows Mini</strong> · Press <kbd>F8</kbd> to switch between Standard and Mini during a call.</td>
 </tr>
 </table>
-
-<details>
-<summary>More screenshots: sign in, access and Ro+</summary>
 
 <table>
 <tr><th>Sign in</th><th>Manage access</th><th>Ro+ in settings</th></tr>
@@ -96,10 +98,10 @@ Kent Nygjerdet developed Ro+ with support from Ingvar Sivle.
 
 ## ![Specifications](assets/section-titles/specifications.svg)
 
-<picture><source media="(max-width: 767px)" srcset="assets/mobile/overview.svg"><img src="assets/overview.svg" alt="Respond features including native Windows Mini, the Ro+ noise filter and screen sharing."></picture>
-
 <details>
-<summary>Full specifications</summary>
+<summary>Features and specifications</summary>
+
+<picture><source media="(max-width: 767px)" srcset="assets/mobile/overview.svg"><img src="assets/overview.svg" alt="Respond features including native Windows Mini, the Ro+ noise filter and screen sharing."></picture>
 
 | Feature | Respond+ 0.7.10 |
 | :--- | :--- |

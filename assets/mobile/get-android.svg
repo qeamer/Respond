@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="36" viewBox="0 0 90 36">
+  <title>Download Android</title>
+  <rect x=".5" y=".5" width="89" height="35" rx="8" fill="#191d24" stroke="#565e6a"/>
+  <g transform="translate(-3 -1.5) scale(.6)"><path d="M18 35a10 10 0 0 1 20 0z M22 24l-3-4m15 4 3-4" fill="none" stroke="#f1f3f6" stroke-width="2" stroke-linejoin="round"/></g>
+  <text x="25" y="22.5" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" fill="#ffffff">Android</text>
+</svg>
