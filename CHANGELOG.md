@@ -6,6 +6,7 @@
 
 | When | Major change | What it means for you |
 | --- | --- | --- |
+| **29 Dec · 0.7.11** | **A tidier chat** | See which day a message is from, get more room for text and read all pinned messages at a glance. |
 | **27 Dec · 0.7.10** | **One window for sharing** | Pick a screen or program from pictures on Windows. Sound is on from the start. |
 | **27 Dec · 0.7.9** | **Sharper sharing and a faster microphone** | Share at 1440p with a live preview, cut microphone delay on some devices and download chat images. |
 | **27 Dec · 0.7.8** | **Camera layout** | Resize your solo preview or stack group cameras at equal sizes. |
@@ -18,6 +19,20 @@
 | **November · development** | **Ro+ voice work** | Prepared Windows filter packaging and investigated why the start of a word could sound too quiet. |
 
 <!-- Keep Monday–Sunday releases together. Group small fixes under the relevant week. -->
+
+<h2><img src="assets/section-titles/week-28-december-3-january.svg" alt="28 December 2026 – 3 January 2027 · 0.7.11"></h2>
+
+### 0.7.11 · A tidier chat and calmer window
+
+- **Days in the chat.** Lines mark today, yesterday and earlier days, in channels and private messages.
+- **More room for text.** Messages from the same person are grouped and use the full width. Point at a message to see its time. Phones always show it.
+- **Find yourself quickly.** Your own name is red in the chat. Everyone else is white.
+- **Pinned messages** are listed above the chat, up to three at once. Before, only the newest was visible.
+- **Right-click menu** with clearer text. Access, pause and ban are set apart. Change someone’s volume there, or click their row.
+- **Moving people** as an admin no longer says a request was sent, since they move at once.
+- **Audio settings** are grouped in cards, and push-to-talk keys look like keyboard keys.
+- **Less work for the PC.** The connection light glows steadily instead of pulsing, so an idle window no longer redraws all the time. It brightens when you point at it.
+- **Server compatibility** · The Windows app needs no server update. Browsers and phones get the new look when the server is updated to 0.7.11. The protocol and database are unchanged.
 
 <h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.7.10"></h2>
 
