@@ -12,7 +12,7 @@
 
 ## ![Downloads](assets/section-titles/downloads.svg)
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/Respond-Setup-0.7.10.exe"><picture><source media="(max-width: 767px)" srcset="assets/mobile/get-windows.svg"><img src="assets/download-windows.svg" alt="Download Respond 0.7.10 for Windows x64"></picture></a> <a href="https://snapcraft.io/respond-plus"><picture><source media="(max-width: 767px)" srcset="assets/mobile/get-ubuntu-app-center.svg"><img src="assets/download-ubuntu-app-center.svg" alt="Get Respond+ from Ubuntu App Center"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.8/Respond-Android-0.7.8.apk"><picture><source media="(max-width: 767px)" srcset="assets/mobile/get-android.svg"><img src="assets/download-android.svg" alt="Download · Android"></picture></a> <a href="IOS.md"><picture><source media="(max-width: 767px)" srcset="assets/mobile/get-ios.svg"><img src="assets/download-ios.svg" alt="Install guide · iPhone / iOS"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-test_0.7.10-1_amd64.deb"><picture><source media="(max-width: 767px)" srcset="assets/mobile/get-ubuntu.svg"><img src="assets/download-ubuntu.svg" alt="Download · Ubuntu"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-0.7.10-1-x86_64.pkg.tar.gz"><picture><source media="(max-width: 767px)" srcset="assets/mobile/get-arch.svg"><img src="assets/download-arch.svg" alt="Download · Arch Linux"></picture></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/Respond-Setup-0.7.10.exe"><picture><source media="(min-width: 768px)" srcset="assets/download-windows.svg"><img src="assets/mobile/get-windows.svg" alt="Download Respond 0.7.10 for Windows x64"></picture></a> <a href="https://snapcraft.io/respond-plus"><picture><source media="(min-width: 768px)" srcset="assets/download-ubuntu-app-center.svg"><img src="assets/mobile/get-ubuntu-app-center.svg" alt="Get Respond+ from Ubuntu App Center"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.8/Respond-Android-0.7.8.apk"><picture><source media="(min-width: 768px)" srcset="assets/download-android.svg"><img src="assets/mobile/get-android.svg" alt="Download · Android"></picture></a> <a href="IOS.md"><picture><source media="(min-width: 768px)" srcset="assets/download-ios.svg"><img src="assets/mobile/get-ios.svg" alt="Install guide · iPhone / iOS"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-test_0.7.10-1_amd64.deb"><picture><source media="(min-width: 768px)" srcset="assets/download-ubuntu.svg"><img src="assets/mobile/get-ubuntu.svg" alt="Download · Ubuntu"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-0.7.10-1-x86_64.pkg.tar.gz"><picture><source media="(min-width: 768px)" srcset="assets/download-arch.svg"><img src="assets/mobile/get-arch.svg" alt="Download · Arch Linux"></picture></a>
 
 **0.7.10** · Android 0.7.8 · [Linux server](https://github.com/qeamer/Respond/releases/download/v0.7.10/respond-node-0.7.10-linux-amd64)
 
@@ -35,7 +35,7 @@
 
 ## ![Windows resource use](assets/section-titles/windows-resource-use.svg)
 
-<a href="benchmarks/README.md#windows-voice-0710"><picture><source media="(max-width: 767px)" srcset="assets/mobile/call.svg"><img src="assets/windows-call.svg" alt="Mini: 0.23% CPU, 11.5 MiB RAM · Standard: 0.82% CPU, 214.8 MiB RAM · Plus: 1.27% CPU, 213.6 MiB RAM"></picture></a>
+<a href="benchmarks/README.md#windows-voice-0710"><picture><source media="(min-width: 768px)" srcset="assets/windows-call.svg"><img src="assets/mobile/call.svg" alt="Mini: 0.23% CPU, 11.5 MiB RAM · Standard: 0.82% CPU, 214.8 MiB RAM · Plus: 1.27% CPU, 213.6 MiB RAM"></picture></a>
 
 Respond+ 0.7.10 in a real voice call, without video. CPU is a share of the whole PC. [Test details](benchmarks/README.md#windows-voice-0710) · [Server](benchmarks/README.md#0574-idle-node)
 
@@ -101,7 +101,7 @@ Kent Nygjerdet developed Ro+ with support from Ingvar Sivle.
 <details>
 <summary>Features and specifications</summary>
 
-<picture><source media="(max-width: 767px)" srcset="assets/mobile/overview.svg"><img src="assets/overview.svg" alt="Respond features including native Windows Mini, the Ro+ noise filter and screen sharing."></picture>
+<picture><source media="(min-width: 768px)" srcset="assets/overview.svg"><img src="assets/mobile/overview.svg" alt="Respond features including native Windows Mini, the Ro+ noise filter and screen sharing."></picture>
 
 | Feature | Respond+ 0.7.10 |
 | :--- | :--- |
