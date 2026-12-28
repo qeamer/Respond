@@ -1,6 +1,6 @@
 # Respond benchmarks
 
-[Windows voice 0.5.80](#windows-voice-0580) · [Windows idle](#windows-idle) · [Dedicated server-node](#dedicated-server-node) · [Screen sharing](#source-screen-sharing) · [Voice latency](#voice-timing)
+[Windows voice 0.7.10](#windows-voice-0710) · [0.5.80](#windows-voice-0580) · [Windows idle](#windows-idle) · [Dedicated server-node](#dedicated-server-node) · [Screen sharing](#source-screen-sharing) · [Voice latency](#voice-timing)
 
 ## Results at a glance
 
@@ -8,6 +8,7 @@
 | --- | --- | --- |
 | [Ro+ · Windows 0.7.8](#voice-timing) | 8 ms filter delay at 48 kHz | Native filter only |
 | [4K capture · 26 Dec](#windows-capture-26-december) | 37.1–40.0 frames/s with Windows Graphics Capture | Capture only, before encoding |
+| [Windows voice · 0.7.10](#windows-voice-0710) | 0.23% CPU and 11.5 MiB in Mini, 0.82% and 214.8 MiB in Standard, 1.27% and 213.6 MiB in Plus | One client in a real call, no video |
 | [Windows voice · 0.5.80](#windows-voice-0580) | Mini averaged 0.31% CPU and 9.0 MiB in a call | Two local clients, no video |
 | [Resolution changes · 0.5.47](#switching-resolution-during-a-share) | 1080p → 1440p → 4K → 1080p | One stream, two Edge clients |
 | [Three shares · 0.5.40](#three-concurrent-screen-shares) | 18.42% mean server CPU and 60.27 MiB peak RSS | One vCPU, synthetic 720p sources, 60 seconds |
@@ -80,6 +81,24 @@ A game and other background tasks were running on one Windows PC. Each run captu
 | Edge | 2 | 12.9–15.2 | 517 ms |
 
 The final session was interrupted. Game scenes and background load varied. These samples exclude encoding, preview, network transport and receiver playback. They cannot establish the impact on game FPS. The 0.7.6 Windows primary-display path passed a separate local relay check with NVENC and VP8 fallback. A two-PC test under matched load is still pending.
+
+<a name="windows-voice-0710"></a>
+
+## Windows voice 0.7.10
+
+28 December 2026 · Intel Core i7-14700KF · 28 logical processors · Windows 11 x64
+
+| Mode | Call CPU | Call RAM | Peak RAM |
+| :--- | ---: | ---: | ---: |
+| Mini | 0.23% | 11.5 MiB | 11.8 MiB |
+| Standard | 0.82% | 214.8 MiB | 216.0 MiB |
+| Plus | 1.27% | 213.6 MiB | 217.3 MiB |
+
+- **Setup** — One installed client in a real voice call. The app window stayed visible. No camera, screen share or game was in use, as set up by the tester. Speech was not scripted and network traffic was not recorded.
+- **Sampling** — One 30-second interval per mode with 30 memory samples and stable process IDs, in the order Mini, Standard, Plus. CPU is user and kernel time divided by elapsed time and 28 logical processors. RAM sums unique resident memory (USS) across the client and its WebView2 processes.
+- **Warm-up** — Standard and Plus are reported after at least 45 seconds in the mode. An earlier Standard interval, taken just after the window opened, averaged 1.10% and 234.2 MiB.
+- **Where it goes** — The native voice process used 0.23–0.27% in every mode. In Standard and Plus most of the remaining CPU time went to the WebView2 graphics process (0.45% and 0.72%).
+- **Compared with 0.5.80** — Mini used less CPU and slightly more RAM. Standard and Plus used more of both. The setups differ, so the size of the change is approximate.
 
 ## Windows voice 0.5.80
 

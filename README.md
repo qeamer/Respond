@@ -35,9 +35,9 @@
 
 ## ![Windows resource use](assets/section-titles/windows-resource-use.svg)
 
-<a href="benchmarks/README.md#windows-voice-0580"><picture><source media="(max-width: 767px)" srcset="assets/mobile/call.svg"><img src="assets/windows-call.svg" alt="Mini: 0.31% CPU, 9.0 MiB RAM · Standard: 0.33% CPU, 141.0 MiB RAM · Plus: 0.32% CPU, 139.5 MiB RAM"></picture></a>
+<a href="benchmarks/README.md#windows-voice-0710"><picture><source media="(max-width: 767px)" srcset="assets/mobile/call.svg"><img src="assets/windows-call.svg" alt="Mini: 0.23% CPU, 11.5 MiB RAM · Standard: 0.82% CPU, 214.8 MiB RAM · Plus: 1.27% CPU, 213.6 MiB RAM"></picture></a>
 
-**Per client, Respond 0.5.80.** Two clients in a local voice call. [Test details](benchmarks/README.md#windows-voice-0580)
+**Respond+ 0.7.10.** One client in a real voice call with its window visible, no camera or screen share. CPU is a share of the whole PC. [Test details](benchmarks/README.md#windows-voice-0710)
 
 **Server footprint · [0.5.74](benchmarks/README.md#0574-idle-node).** The Linux node averaged **4.34 MiB** and **0.078% of one CPU core** while idle.
 
