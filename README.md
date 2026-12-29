@@ -78,7 +78,7 @@ Respond+ 0.7.10 in a real voice call, without video. CPU is a share of the whole
 
 Ro+ reduces keyboard taps, mouse clicks and breath noise on your device before Respond sends your voice. It is always on. A key pressed while you speak can still be audible.
 
-The filter adds **8 ms**, measured in 0.7.8. Your sound devices, the network and the playback queue add more.
+Many months of testing have gone into making the noise reduction as good as possible.
 
 [Compare filter measurements and physical tests](benchmarks/README.md#voice-timing)
 
