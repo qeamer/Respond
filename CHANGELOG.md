@@ -6,6 +6,7 @@
 
 | When | Major change | What it means for you |
 | --- | --- | --- |
+| **29 Dec · 0.7.12** | **Stereo sound when you share** | Hear games, music and video in stereo with higher quality. Push-to-talk can also work in programs that run as administrator. |
 | **29 Dec · 0.7.11** | **A tidier chat** | See which day a message is from, get more room for text and read all pinned messages at a glance. |
 | **27 Dec · 0.7.10** | **One window for sharing** | Pick a screen or program from pictures on Windows. Sound is on from the start. |
 | **27 Dec · 0.7.9** | **Sharper sharing and a faster microphone** | Share at 1440p with a live preview, cut microphone delay on some devices and download chat images. |
@@ -20,7 +21,15 @@
 
 <!-- Keep Monday–Sunday releases together. Group small fixes under the relevant week. -->
 
-<h2><img src="assets/section-titles/week-28-december-3-january.svg" alt="28 December 2026 – 3 January 2027 · 0.7.11"></h2>
+<h2><img src="assets/section-titles/week-28-december-3-january.svg" alt="28 December 2026 – 3 January 2027 · 0.7.11–0.7.12"></h2>
+
+### 0.7.12 · Better sound when you share, and push-to-talk in more programs
+
+- <img src="assets/tags/big-improvement.svg" alt="Big improvement:" height="18"> **Share sound in stereo.** Games, music and video are sent at 160 kbit/s in stereo instead of about 65 kbit/s in mono. Everyone who listens needs 0.7.12 to hear stereo. Older versions still hear mono.
+- <img src="assets/tags/important.svg" alt="Important:" height="18"> **Push-to-talk in administrator programs.** Windows hides your talk key while a program that runs as administrator is in front, and Respond now tells you so. You can also turn on **Also in programs that run as administrator** in the audio settings. Windows then asks for permission when you sign in. Respond itself does not run as administrator, and mute and other shortcuts are not covered.
+- **Sharing starts more reliably.** A busy PC gets more time before Respond falls back to 720p. The VP8 choice is gone, and stays as the automatic fallback.
+- **Cleaner quality changes.** Changing resolution during a share no longer risks a broken picture.
+- **Server compatibility** · The Windows app needs no server update. Browsers and phones get stereo when the server is updated to 0.7.12. The protocol and database are unchanged.
 
 ### 0.7.11 · A tidier chat and calmer window
 
