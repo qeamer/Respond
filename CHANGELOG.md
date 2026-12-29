@@ -31,7 +31,7 @@
 - **Cleaner quality changes.** Changing resolution during a share no longer risks a broken picture.
 - **Files open as administrator too.** The file window did not open from the paperclip or **Files** when Respond ran as administrator. Now it does.
 - **Upload sound.** A short sound tells you when your file is uploaded.
-- **Windows installer replaced on 29 December.** The first 0.7.12 installer lacks the two changes above. The app does not offer the new file by itself if you already have 0.7.12. [Download it again](https://github.com/qeamer/Respond/releases/download/v0.7.12/Respond-Setup-0.7.12.exe) and install it over the old one.
+- **Windows installer replaced on 29 December.** The first 0.7.12 installer lacks the two changes above. The app does not offer the new file by itself if you already have 0.7.12. [Download it again](https://github.com/qeamer/Respond/releases/download/v0.7.12/Respond-Setup-0.7.12.exe) and install it over the old one. The Linux files were replaced the same day and add the upload sound.
 - **Server compatibility** · The Windows app needs no server update. Browsers and phones get stereo when the server is updated to 0.7.12. The protocol and database are unchanged.
 
 ### 0.7.11 · A tidier chat and calmer window
