@@ -26,9 +26,12 @@
 ### 0.7.12 · Better sound when you share, and push-to-talk in more programs
 
 - <img src="assets/tags/big-improvement.svg" alt="Big improvement:" height="18"> **Share sound in stereo.** Games, music and video are sent at 160 kbit/s in stereo instead of about 65 kbit/s in mono. Everyone who listens needs 0.7.12 to hear stereo. Older versions still hear mono.
-- <img src="assets/tags/important.svg" alt="Important:" height="18"> **Push-to-talk in administrator programs.** Windows hides your talk key while a program that runs as administrator is in front, and Respond now tells you so. You can also turn on **Also in programs that run as administrator** in the audio settings. Windows then asks for permission when you sign in. Respond itself does not run as administrator, and mute and other shortcuts are not covered.
+- <img src="assets/tags/important.svg" alt="Important:" height="18"> **Push-to-talk in administrator programs.** Windows hides your talk key while a program that runs as administrator is in front, and Respond now tells you so. You can also turn on **Make push-to-talk work in more programs** in the audio settings. Windows may then ask for permission when you sign in. Respond itself does not run as administrator, and mute and other shortcuts are not covered.
 - **Sharing starts more reliably.** A busy PC gets more time before Respond falls back to 720p. The VP8 choice is gone, and stays as the automatic fallback.
 - **Cleaner quality changes.** Changing resolution during a share no longer risks a broken picture.
+- **Files open as administrator too.** The file window did not open from the paperclip or **Files** when Respond ran as administrator. Now it does.
+- **Upload sound.** A short sound tells you when your file is uploaded.
+- **Windows installer replaced on 29 December.** The first 0.7.12 installer lacks the two changes above. The app does not offer the new file by itself if you already have 0.7.12. [Download it again](https://github.com/qeamer/Respond/releases/download/v0.7.12/Respond-Setup-0.7.12.exe) and install it over the old one.
 - **Server compatibility** · The Windows app needs no server update. Browsers and phones get stereo when the server is updated to 0.7.12. The protocol and database are unchanged.
 
 ### 0.7.11 · A tidier chat and calmer window

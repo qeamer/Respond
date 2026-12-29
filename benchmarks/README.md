@@ -143,10 +143,9 @@ The last column is the mean of ten samples of the local node’s aggregate incom
 | Run | Mean RAM | Peak RAM | Mean CPU |
 | --- | ---: | ---: | ---: |
 | Respond 0.5 public Windows build | 146.8 MB | 147.0 MB | 0.018% |
-| Respond shortcut-enabled candidate, paired run | 147.4 MB | 148.0 MB | 0.007% |
-| TeamSpeak 6 (file version 6.0.0.0), paired run | 353.9 MB | 358.6 MB | 1.48% |
+| Respond shortcut-enabled candidate | 147.4 MB | 148.0 MB | 0.007% |
 
-The paired run used separate launches on the same machine. The reduction was `1 − 147.4 / 353.9 = 58.35%`. For the public binary we repeated the Respond side. The paired run has retained summary values only. The [release samples](respond-0.5.json) include timestamps relative to startup sampling, memory, CPU ticks and process counts. Respond's measured executable SHA-256 was `bd8f890488da84d98333ed61aee7db9e44080a71b08b4caf408004a3f830704c`.
+The candidate run has retained summary values only. The [release samples](respond-0.5.json) include timestamps relative to startup sampling, memory, CPU ticks and process counts. Respond's measured executable SHA-256 was `bd8f890488da84d98333ed61aee7db9e44080a71b08b4caf408004a3f830704c`.
 
 ### 12 December sign-in check
 
@@ -158,15 +157,14 @@ One fresh-profile run per Windows build on the same 28-thread PC, using the scri
 | Respond 0.5.50 | 138.7 MB | 143.4 MB | 0.018% |
 | Respond 0.5.51 | 151.6 MB | 152.0 MB | 0.007% |
 
-These runs cover sign-in only. The TeamSpeak figures above are from 5 December. A repeat on 12 December required elevation and did not run.
+These runs cover sign-in only.
 
 ### Repeat the test
 
-Use PowerShell 7 on Windows. Close any running copy of the selected client, install each client normally, and run the following separately:
+Use PowerShell 7 on Windows. Install Respond normally, close any running copy, and run:
 
 ```powershell
-./measure-idle.ps1 -Client Respond -Executable 'C:/path/to/Respond.exe'
-./measure-idle.ps1 -Client TeamSpeak6 -Executable 'C:/path/to/TeamSpeak.exe'
+./measure-idle.ps1 -Executable 'C:/path/to/Respond.exe'
 ```
 
 The [measurement script](measure-idle.ps1) starts a separate profile, waits 12 seconds and samples for about 30 seconds. WebView2 is included. The script requests a hidden startup window for each process. Shared memory, GPU memory and other applications are outside this metric. A connected call, different hardware or an ordinary long-running session can produce different results. Audio quality and game performance were outside this run.
