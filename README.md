@@ -101,13 +101,15 @@ Kent Nygjerdet developed Ro+ with support from Ingvar Sivle.
 
 <picture><source media="(min-width: 768px)" srcset="assets/overview.svg"><img src="assets/mobile/overview.svg" alt="Respond features including native Windows Mini, the Ro+ noise filter and screen sharing."></picture>
 
-| Feature | Respond+ 0.7.11 |
+| Feature | Respond+ 0.7.12 |
 | :--- | :--- |
 | Windows audio | All three modes use the native voice engine. Ro+ filters microphone audio before Opus encoding. The filter is trained mostly on one voice and headset, and keys struck in the middle of a word can still be heard. |
 | Windows primary display | Windows Graphics Capture with H.264 from NVIDIA NVENC, AMD AMF or Intel QSV, 1440p by default, or VP8 fallback (720p). This path targets up to 30 fps. Encoding on AMD and Intel hardware has not been tested yet. |
+| Windows share sound | Stereo Opus at a target of 160 kbit/s. Everyone who listens needs 0.7.12 to hear stereo. Older versions hear mono. |
 | Browser screen capture | 1080p, 1440p, 4K or Source where supported. The default is 1440p with a target of 30 fps. Available sizes depend on the source. |
 | Viewing | Open a share with **Show**. Double-click for full screen. The full image keeps its aspect ratio, including ultrawide sources. |
 | Windows voice | 48 kHz mono, Opus at a target of 64 kbit/s, 480 samples per 10 ms packet. The microphone skips effects added by Windows when possible. Ro+ is always on. |
+| Windows push-to-talk | Can also work while a program that runs as administrator is in front. This is off by default. Turn it on in the audio settings. A small helper gets administrator rights and reads only the talk key. |
 | Ubuntu and Arch | Launch Respond in your browser. Voice uses WebRTC and Opus. Device support and timing depend on the browser. |
 | Cameras | Move or resize a solo preview, stack cameras at equal sizes, and keep them compact during a share. |
 | Mobile | Microphone access and background audio depend on the browser and device. |

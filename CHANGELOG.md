@@ -24,7 +24,7 @@
 
 ### 0.7.11 · A tidier chat and calmer window
 
-- **Days in the chat.** Lines mark today, yesterday and earlier days, in channels and private messages.
+- <img src="assets/tags/big-improvement.svg" alt="Big improvement:" height="18"> **Days in the chat.** Lines mark today, yesterday and earlier days, in channels and private messages.
 - **More room for text.** Messages from the same person are grouped and use the full width. Point at a message to see its time. Phones always show it.
 - **Find yourself quickly.** Your own name is red in the chat. Everyone else is white.
 - **Pinned messages** are listed above the chat, up to three at once. Before, only the newest was visible.
@@ -36,11 +36,11 @@
 
 <h2><img src="assets/section-titles/week-21-27-december.svg" alt="21–27 December 2026 · 0.5.97–0.7.10"></h2>
 
-**Update both the app and the server.** Versions before 0.6.2 let a hostile server run code in the app.
+<img src="assets/tags/important.svg" alt="Important:" height="18"> **Update both the app and the server.** Versions before 0.6.2 let a hostile server run code in the app.
 
 ### 0.7.10 · One window for sharing on Windows
 
-- **Choose what to share** in one window. Whole screens and programs sit side by side with pictures, and your primary screen is already chosen. Double-click a picture to share it at once.
+- <img src="assets/tags/big-improvement.svg" alt="Big improvement:" height="18"> **Choose what to share** in one window. Whole screens and programs sit side by side with pictures, and your primary screen is already chosen. Double-click a picture to share it at once.
 - **Sound is on from the start.** A program shares its own sound, including its other windows and tabs. A whole screen shares everything the PC plays except Respond. Turn it off with **Share sound** before you start.
 - **Programs use the graphics card** like whole screens, up to 4K. The share stops when you close the program.
 - **Surround setups** share sound at the right level. Windows made stereo sound far too quiet on a 7.1 output.
@@ -50,9 +50,9 @@
 
 ### 0.7.9 · Screen sharing and microphone latency
 
-- **Screen sharing on Windows** starts at 1440p, and you can change the resolution while sharing. A live preview shows your own share. Hide it without stopping the stream.
+- <img src="assets/tags/big-improvement.svg" alt="Big improvement:" height="18"> **Screen sharing on Windows** starts at 1440p, and you can change the resolution while sharing. A live preview shows your own share. Hide it without stopping the stream.
 - **Graphics card encoding** can use NVIDIA NVENC, AMD AMF or Intel QSV, with 720p VP8 as a fallback. The bitrate adapts to the number of viewers. Encoding has been tested on an NVIDIA card. Tests on physical AMD and Intel hardware remain.
-- **Lower microphone latency on Windows** is automatic. Respond skips the effects Windows adds to a microphone. One Antlion USB microphone delivered speech **30 ms earlier**. Microphones without such effects may gain little. If a microphone refuses this mode, Respond uses the normal one. Use a headset, since echo through speakers is untested.
+- <img src="assets/tags/big-improvement.svg" alt="Big improvement:" height="18"> **Lower microphone latency on Windows** is automatic. Respond skips the effects Windows adds to a microphone. One Antlion USB microphone delivered speech **30 ms earlier**. Microphones without such effects may gain little. If a microphone refuses this mode, Respond uses the normal one. Use a headset, since echo through speakers is untested.
 - **Ro+ is always on.** The switch is gone, and settings describe what the filter does.
 - **Voice** packets leave at a steadier pace after the microphone opens, and the last fade at the end of speech is kept.
 - **Large video calls** use a gallery. Cameras use less bandwidth during screen sharing with 8–14 visible cameras.
@@ -73,7 +73,7 @@
 
 ### 0.7.7 · Screen sharing, moderation and sound
 
-- **Viewers** can choose Auto, 1080p, 1440p or 4K within the available source quality. Zoom to 1.5× or 2× and pan to read small text. Opening **Show** starts receiving the share and its audio.
+- <img src="assets/tags/big-improvement.svg" alt="Big improvement:" height="18"> **Viewers** can choose Auto, 1080p, 1440p or 4K within the available source quality. Zoom to 1.5× or 2× and pan to read small text. Opening **Show** starts receiving the share and its audio.
 - **Senders** can serve different resolutions over browser VP8 when needed. Windows Graphics Capture with NVENC still sends one stream. Upgrade both clients and the node for adaptive delivery.
 - **Linux hosts** get a missing `server.conf` beside the database even on manual startup. Existing files are preserved. Use `/config` to locate it and `/help` for commands.
 - **Moderators** can move admins between rooms. Owner protection and role permissions remain in place.
@@ -104,14 +104,14 @@
 - **Black screen shares** — Camera and screen shares in the Windows app no longer go black now and then while someone talks.
 - **Watch a share when you want** — A screen share waits until you press **Show** beside the name. Before that nothing is sent to you. Turn it off again with the small screen icon, or by right-clicking it. Its sound stops too.
 - **Shares stay** — Changing channel in the Windows app no longer loses the pictures in the new channel.
-- **Smoother games** — Shared games favour steady motion: about 30 pictures a second in a two-browser test with fast 1080p motion, up from 11–14. Each viewer receives up to 6 Mbit/s. A PC already at full load can still share unevenly.
+- <img src="assets/tags/big-improvement.svg" alt="Big improvement:" height="18"> **Smoother games** — Shared games favour steady motion: about 30 pictures a second in a two-browser test with fast 1080p motion, up from 11–14. Each viewer receives up to 6 Mbit/s. A PC already at full load can still share unevenly.
 - **Move every camera** — Cameras can be moved over both screens when several people share, and they line up with each other. They shrink together in a smaller window, so they stay apart. Names on cameras are small and see-through.
-- **Repairs itself** — A voice or picture that stops for one person is renewed without changing channel. After a network drop, the Windows app also stops rebuilding its pictures at every later change of channel.
+- <img src="assets/tags/big-improvement.svg" alt="Big improvement:" height="18"> **Repairs itself** — A voice or picture that stops for one person is renewed without changing channel. After a network drop, the Windows app also stops rebuilding its pictures at every later change of channel.
 - **Someone leaves** — A short, low sound tells when someone leaves your channel or loses the connection. It does not play in Mini.
 
 ### Voice
 
-- **Noise filter on Windows** — Much weaker typing, clicks, breathing, sniffing and headset bumps, without dampening laughter or adding delay. Trained mostly on one voice and headset; keys struck inside words can still be heard.
+- <img src="assets/tags/big-improvement.svg" alt="Big improvement:" height="18"> **Noise filter on Windows** — Much weaker typing, clicks, breathing, sniffing and headset bumps, without dampening laughter or adding delay. Trained mostly on one voice and headset; keys struck inside words can still be heard.
 - **Less delay on Windows** — Voices wait about 16 ms less before they are played, measured on one PC with a Sound BlasterX G6. Other sound cards may gain less.
 - **Start on Windows** — Respond no longer closes by itself or shows an empty window now and then when it opens.
 - **No microphone or speakers** — The Windows app connects anyway, and voice starts when you plug them in.
@@ -128,13 +128,13 @@
 
 ### Security, privacy and memory
 
-- **Security** — The server limits floods, password guesses and silent connections, and logs role changes, pauses and bans.
+- <img src="assets/tags/important.svg" alt="Important:" height="18"> **Security** — The server limits floods, password guesses and silent connections, and logs role changes, pauses and bans.
 - **Privacy** — No central diagnostic requests. External image previews need a click; uploaded and node-hosted images still load automatically. A notice shows when a room is recorded.
 - **Memory** — A minimized Windows window hands memory back: 237 to 138 MB for the whole app in one test. The first load is 207 KB instead of 639.
 
 <h2><img src="assets/section-titles/week-14-20-december.svg" alt="14–20 December 2026 · 0.5.57–0.5.96"></h2>
 
-- **Voice and Mini** — Mini remembers an early Expand click while Standard is closing. The Windows receiver adapts to repeated network delays and shortens the buffer again when arrivals stabilize. Native voice in Mini, reconnect after brief network loss, faster channel switching, and PTT or voice activation while a game is focused. Windows Mini lights up while PTT is held, moves by dragging its controls, and reuses the active session on repeated launch. Two installed Windows clients verified that speech reached the receiver after switching between Sound BlasterX G6 and Realtek with Respond in the background, using both PTT and voice activation. The selected mode persisted after restart. Individual voice volume saves automatically and every participant can be muted locally with a right-click.
+- <img src="assets/tags/big-improvement.svg" alt="Big improvement:" height="18"> **Voice and Mini** — Mini remembers an early Expand click while Standard is closing. The Windows receiver adapts to repeated network delays and shortens the buffer again when arrivals stabilize. Native voice in Mini, reconnect after brief network loss, faster channel switching, and PTT or voice activation while a game is focused. Windows Mini lights up while PTT is held, moves by dragging its controls, and reuses the active session on repeated launch. Two installed Windows clients verified that speech reached the receiver after switching between Sound BlasterX G6 and Realtek with Respond in the background, using both PTT and voice activation. The selected mode persisted after restart. Individual voice volume saves automatically and every participant can be muted locally with a right-click.
 - **Camera and screen sharing** — In-app source pickers, window previews, game audio, per-viewer controls, and recovery when video is interrupted. Windows sharing offers 1080p, 1440p and 4K at up to 30 FPS.
 - **Chat and Plus** — Drag the handle above chat to resize it in Standard and Plus. Image previews, hover enlargement, safer file uploads, clearer pins, and editable tasks, polls and decisions.
 - **Interface** — Compact channel lists, updated icons and colors, quieter notices, a glass-finish Windows Mini with a red lower edge and a filled microphone that shows speech or mute, and clearer microphone/headset mute markers.
@@ -147,7 +147,7 @@
 - **Audio** — Ro+ noise suppression controls, gentler filtering around speech, remembered audio devices, and bitrate adaptation during packet loss.
 - **Sharing** — Camera and screen controls for resolution, positioning and volume, with improved recovery and fullscreen behavior.
 - **Accounts and interface** — Recovery codes, clearer device settings, AFK handling, Linux launchers, and updated translations.
-- **Security** — Updated WebRTC and desktop framework dependencies. Update both the Windows app and server node.
+- <img src="assets/tags/important.svg" alt="Important:" height="18"> **Security** — Updated WebRTC and desktop framework dependencies. Update both the Windows app and server node.
 
 ## Earlier 0.5 releases
 
