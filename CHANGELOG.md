@@ -6,6 +6,7 @@
 
 | When | Major change | What it means for you |
 | --- | --- | --- |
+| **30 Dec · 0.7.13** | **Switch what you share** | Change the screen or program without stopping the share. Chat pictures open large over Respond. |
 | **29 Dec · 0.7.12** | **Stereo sound when you share** | Hear games, music and video in stereo with higher quality. Push-to-talk can also work in programs that run as administrator. |
 | **29 Dec · 0.7.11** | **A tidier chat** | See which day a message is from, get more room for text and read all pinned messages at a glance. |
 | **27 Dec · 0.7.10** | **One window for sharing** | Pick a screen or program from pictures on Windows. Sound is on from the start. |
@@ -21,7 +22,16 @@
 
 <!-- Keep Monday–Sunday releases together. Group small fixes under the relevant week. -->
 
-<h2><img src="assets/section-titles/week-28-december-3-january.svg" alt="28 December 2026 – 3 January 2027 · 0.7.11–0.7.12"></h2>
+<h2><img src="assets/section-titles/week-28-december-3-january.svg" alt="28 December 2026 – 3 January 2027 · 0.7.11–0.7.13"></h2>
+
+### 0.7.13 · Switch what you share, and larger chat pictures
+
+- <img src="assets/tags/big-improvement.svg" alt="Big improvement:" height="18"> **Switch source while you share.** A button beside your preview changes the screen or program on Windows without stopping the share. Viewers keep the old picture until the new one is ready.
+- **Large pictures from the chat.** On Windows a picture opens in its own window over Respond, and Respond keeps its size. Drag to move it. Click it or press Esc to close. Browsers still show it on the page.
+- **Files open as administrator too.** The file window did not open from the paperclip or **Files** when Respond ran as administrator. Now it does.
+- **Upload sound.** A short sound tells you when your file is uploaded.
+- **One update for everyone.** Some of these changes were added to the 0.7.12 files after release, so not everyone with 0.7.12 has them. The Windows app now offers 0.7.13 as a normal update.
+- **Server compatibility** · The Windows app needs no server update. The protocol and database are unchanged.
 
 ### 0.7.12 · Better sound when you share, and push-to-talk in more programs
 
@@ -32,8 +42,8 @@
 - **Files open as administrator too.** The file window did not open from the paperclip or **Files** when Respond ran as administrator. Now it does.
 - **Upload sound.** A short sound tells you when your file is uploaded.
 - **Switch source while you share.** A new button beside your preview changes the screen or program without stopping the share.
-- **Pictures in chat.** Opening a picture no longer enlarges the whole Respond window. Click the picture for full size, and drag to move it.
-- **Files replaced on 30 December.** Earlier 0.7.12 files lack one or more of the four changes above. The app does not offer the new file by itself if you already have 0.7.12. [Download it again](https://github.com/qeamer/Respond/releases/download/v0.7.12/Respond-Setup-0.7.12.exe) and install it over the old one.
+- **Pictures in chat.** Opening a picture no longer enlarges the whole Respond window.
+- **Added after release.** The last four changes came in replaced files, so not everyone with 0.7.12 has them. [Update to 0.7.13](https://github.com/qeamer/Respond/releases/tag/v0.7.13) to get them all.
 - **Server compatibility** · The Windows app needs no server update. Browsers and phones get stereo when the server is updated to 0.7.12. The protocol and database are unchanged.
 
 ### 0.7.11 · A tidier chat and calmer window

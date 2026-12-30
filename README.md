@@ -45,9 +45,9 @@ Open the shield beside **Channels** to manage roles and rooms. On an updated ser
 
 ## ![Downloads](assets/section-titles/downloads.svg)
 
-<a href="https://github.com/qeamer/Respond/releases/download/v0.7.12/Respond-Setup-0.7.12.exe"><picture><source media="(min-width: 768px)" srcset="assets/download-windows.svg"><img src="assets/mobile/get-windows.svg" alt="Download Respond 0.7.12 for Windows x64"></picture></a> <a href="https://snapcraft.io/respond-plus"><picture><source media="(min-width: 768px)" srcset="assets/download-ubuntu-app-center.svg"><img src="assets/mobile/get-ubuntu-app-center.svg" alt="Get Respond+ from Ubuntu App Center"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.8/Respond-Android-0.7.8.apk"><picture><source media="(min-width: 768px)" srcset="assets/download-android.svg"><img src="assets/mobile/get-android.svg" alt="Download · Android"></picture></a> <a href="IOS.md"><picture><source media="(min-width: 768px)" srcset="assets/download-ios.svg"><img src="assets/mobile/get-ios.svg" alt="Install guide · iPhone / iOS"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.12/respond-test_0.7.12-1_amd64.deb"><picture><source media="(min-width: 768px)" srcset="assets/download-ubuntu.svg"><img src="assets/mobile/get-ubuntu.svg" alt="Download · Ubuntu"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.12/respond-0.7.12-1-x86_64.pkg.tar.gz"><picture><source media="(min-width: 768px)" srcset="assets/download-arch.svg"><img src="assets/mobile/get-arch.svg" alt="Download · Arch Linux"></picture></a>
+<a href="https://github.com/qeamer/Respond/releases/download/v0.7.13/Respond-Setup-0.7.13.exe"><picture><source media="(min-width: 768px)" srcset="assets/download-windows.svg"><img src="assets/mobile/get-windows.svg" alt="Download Respond 0.7.13 for Windows x64"></picture></a> <a href="https://snapcraft.io/respond-plus"><picture><source media="(min-width: 768px)" srcset="assets/download-ubuntu-app-center.svg"><img src="assets/mobile/get-ubuntu-app-center.svg" alt="Get Respond+ from Ubuntu App Center"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.8/Respond-Android-0.7.8.apk"><picture><source media="(min-width: 768px)" srcset="assets/download-android.svg"><img src="assets/mobile/get-android.svg" alt="Download · Android"></picture></a> <a href="IOS.md"><picture><source media="(min-width: 768px)" srcset="assets/download-ios.svg"><img src="assets/mobile/get-ios.svg" alt="Install guide · iPhone / iOS"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.13/respond-test_0.7.13-1_amd64.deb"><picture><source media="(min-width: 768px)" srcset="assets/download-ubuntu.svg"><img src="assets/mobile/get-ubuntu.svg" alt="Download · Ubuntu"></picture></a> <a href="https://github.com/qeamer/Respond/releases/download/v0.7.13/respond-0.7.13-1-x86_64.pkg.tar.gz"><picture><source media="(min-width: 768px)" srcset="assets/download-arch.svg"><img src="assets/mobile/get-arch.svg" alt="Download · Arch Linux"></picture></a>
 
-**0.7.12** · Android 0.7.8 · [Linux server](https://github.com/qeamer/Respond/releases/download/v0.7.12/respond-node-0.7.12-linux-amd64)
+**0.7.13** · Android 0.7.8 · [Linux server](https://github.com/qeamer/Respond/releases/download/v0.7.13/respond-node-0.7.13-linux-amd64)
 
 **Update both the app and your server.** Versions before 0.6.2 have important security holes.
 
@@ -60,7 +60,7 @@ Open the shield beside **Channels** to manage roles and rooms. On an updated ser
 - **Ubuntu, Arch and Android** · Launchers open Respond in your browser.
 - **iPhone** · [Add the web app to your Home Screen](IOS.md).
 
-[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.7.12)
+[Release notes and checksums](https://github.com/qeamer/Respond/releases/tag/v0.7.13)
 
 </details>
 
@@ -101,7 +101,7 @@ Kent Nygjerdet developed Ro+ with support from Ingvar Sivle.
 
 <picture><source media="(min-width: 768px)" srcset="assets/overview.svg"><img src="assets/mobile/overview.svg" alt="Respond features including native Windows Mini, the Ro+ noise filter and screen sharing."></picture>
 
-| Feature | Respond+ 0.7.12 |
+| Feature | Respond+ 0.7.13 |
 | :--- | :--- |
 | Windows audio | All three modes use the native voice engine. Ro+ filters microphone audio before Opus encoding. The filter is trained mostly on one voice and headset, and keys struck in the middle of a word can still be heard. |
 | Windows primary display | Windows Graphics Capture with H.264 from NVIDIA NVENC, AMD AMF or Intel QSV, 1440p by default, or VP8 fallback (720p). This path targets up to 30 fps. Encoding on AMD and Intel hardware has not been tested yet. |
