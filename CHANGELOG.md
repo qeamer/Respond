@@ -6,6 +6,7 @@
 
 | When | Major change | What it means for you |
 | --- | --- | --- |
+| **31 Dec · 0.7.14** | **A new look and an Info channel** | A calmer window, easier chat and settings, figures for rooms and one place for messages to the whole server. |
 | **30 Dec · 0.7.13** | **Switch what you share** | Change the screen or program without stopping the share. Chat pictures open large over Respond. |
 | **29 Dec · 0.7.12** | **Stereo sound when you share** | Hear games, music and video in stereo with higher quality. Push-to-talk can also work in programs that run as administrator. |
 | **29 Dec · 0.7.11** | **A tidier chat** | See which day a message is from, get more room for text and read all pinned messages at a glance. |
@@ -22,7 +23,18 @@
 
 <!-- Keep Monday–Sunday releases together. Group small fixes under the relevant week. -->
 
-<h2><img src="assets/section-titles/week-28-december-3-january.svg" alt="28 December 2026 – 3 January 2027 · 0.7.11–0.7.13"></h2>
+<h2><img src="assets/section-titles/week-28-december-3-january.svg" alt="28 December 2026 – 3 January 2027 · 0.7.11–0.7.14"></h2>
+
+### 0.7.14 · A new look and an Info channel
+
+- <img src="assets/tags/big-improvement.svg" alt="Big improvement:" height="18"> **A calmer look.** The sign-in page has a dark background with red waves. The bottom bar has clear buttons and a new mark, and Mini is a rounded plate with a microphone button that turns red while you speak.
+- <img src="assets/tags/important.svg" alt="Important:" height="18"> **Info channel.** One place for rules, links, pictures and messages to the whole server. It opens in its own window while you stay in your voice room. Administrators and moderators write there, and an administrator can open it for everyone. A red dot shows what is new. **The server must be updated to 0.7.14.** Everyone on the server can read all of it, also people who join later.
+- **Figures for rooms.** Pick one of 29 red devils, or an emoji, when you name a room. Older versions show a short code such as `:pizza:` instead of the figure.
+- **Easier chat to read.** In channel chat the name has its own line with the time beside it. Private messages are bubbles, with your own to the right. The newest message stays in view while pictures load.
+- **Clearer settings.** Sound uses wide sound bars, and the microphone level has a green bar of its own. The volume you set for one person now stops at 150%, not 200%.
+- **A new installer.** The same dark look on every page, one click less, and an **Update** button when Respond is already installed.
+- **Testing** · Update from 0.7.13 was run on a clean Windows machine. The new look has not been tried in a longer call yet.
+- **Server compatibility** · The Windows app works with older servers, but Info needs 0.7.14. Browsers and phones get the new look when the server is updated.
 
 ### 0.7.13 · Switch what you share, and larger chat pictures
 
