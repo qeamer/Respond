@@ -28,6 +28,8 @@
 
 ### 0.7.15 · A new mark and larger pictures
 
+- **Info stays separate from voice.** Hover over Info to preview the three latest notices without marking them as read. Click to read the full board. Press Esc to dismiss the preview. Update the server as well to prevent older clients from joining Info as a room.
+- **Clearer figures and Windows icons.** The figure picker now uses 29 compact drawings. The Start menu and taskbar use a simpler mark with 18 sizes.
 - **Ro+ on Windows.** Coughs and throat clearing can be reduced by up to 54 dB. Ro+ uses the existing 8 ms of audio buffering. Some coughs can still come through, and some laughs may sound quieter.
 - **Group video.** Your own camera preview stays clear of the other cameras while you share a screen.
 - **Already using an earlier 0.7.15 build?** Run the latest Windows installer again to get these changes. The automatic updater skips builds with the same version number.
@@ -38,7 +40,7 @@
 - **Echo cancellation for laptops.** A new choice in the audio settings for a built-in microphone and speakers. It is off until you turn it on, and works only when Windows and your sound driver support it.
 - **Small fixes.** No connect sound when you go from Mini to Standard, room figures also show in pinned messages, and Info is easier to read.
 - **Testing** · We tested installation and sign-in on Windows, two-way audio on a local connection and the camera layout with four participants. Laptop echo cancellation still needs a real call.
-- **Server compatibility** · The Windows app needs no server update. Browsers and phones get the new look when the server is updated.
+- **Server compatibility** · The Windows app can still connect to older servers. Update the server to enable the Info join restriction and deliver the new interface to browsers and phones.
 
 ### 0.7.14 · A new look and an Info channel
 
