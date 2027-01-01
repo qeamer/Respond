@@ -28,13 +28,16 @@
 
 ### 0.7.15 · A new mark and larger pictures
 
+- **Ro+ on Windows.** Coughs and throat clearing can be reduced by up to 54 dB. Ro+ uses the existing 8 ms of audio buffering. Some coughs can still come through, and some laughs may sound quieter.
+- **Group video.** Your own camera preview stays clear of the other cameras while you share a screen.
+- **Already using an earlier 0.7.15 build?** Run the latest Windows installer again to get these changes. The automatic updater skips builds with the same version number.
 - <img src="assets/tags/big-improvement.svg" alt="Big improvement:" height="18"> **Larger screens and cameras.** When you press **Show**, a shared screen opens about twice as wide in Standard, and cameras start larger too. Plus opens narrower, and widens while someone shows a picture. A window you have made larger yourself keeps its size.
 - **A new mark.** Respond has a red devil with a voice line for a mouth, and a brushed steel look. You see it in the window, in Mini, on the taskbar and in the installer.
 - **Mini shows who is speaking.** The bar has the name of the channel and the person who speaks, small bars that follow your own voice, and a headphones button to turn off sound.
 - **Edit saved servers.** Right-click a server in your favourites to change or remove it.
 - **Echo cancellation for laptops.** A new choice in the audio settings for a built-in microphone and speakers. It is off until you turn it on, and works only when Windows and your sound driver support it.
 - **Small fixes.** No connect sound when you go from Mini to Standard, room figures also show in pinned messages, and Info is easier to read.
-- **Testing** · The update from 0.7.14 was run on a clean Windows machine. The new picture sizes and echo cancellation have not been tried in a real call yet.
+- **Testing** · We tested installation and sign-in on Windows, two-way audio on a local connection and the camera layout with four participants. Laptop echo cancellation still needs a real call.
 - **Server compatibility** · The Windows app needs no server update. Browsers and phones get the new look when the server is updated.
 
 ### 0.7.14 · A new look and an Info channel
