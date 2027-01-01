@@ -2,10 +2,11 @@
 
 [Download Respond](README.md#downloads) · [Benchmarks](benchmarks/README.md) · [Host a server](HOSTING.md)
 
-## Highlights · November and December 2026
+## Highlights · November 2026 to January 2027
 
 | When | Major change | What it means for you |
 | --- | --- | --- |
+| **1 Jan · 0.7.15** | **A new mark and larger pictures** | Shared screens and cameras open larger, and Mini shows who is speaking. |
 | **31 Dec · 0.7.14** | **A new look and an Info channel** | A calmer window, easier chat and settings, figures for rooms and one place for messages to the whole server. |
 | **30 Dec · 0.7.13** | **Switch what you share** | Change the screen or program without stopping the share. Chat pictures open large over Respond. |
 | **29 Dec · 0.7.12** | **Stereo sound when you share** | Hear games, music and video in stereo with higher quality. Push-to-talk can also work in programs that run as administrator. |
@@ -23,7 +24,18 @@
 
 <!-- Keep Monday–Sunday releases together. Group small fixes under the relevant week. -->
 
-<h2><img src="assets/section-titles/week-28-december-3-january.svg" alt="28 December 2026 – 3 January 2027 · 0.7.11–0.7.14"></h2>
+<h2><img src="assets/section-titles/week-28-december-3-january.svg" alt="28 December 2026 – 3 January 2027 · 0.7.11–0.7.15"></h2>
+
+### 0.7.15 · A new mark and larger pictures
+
+- <img src="assets/tags/big-improvement.svg" alt="Big improvement:" height="18"> **Larger screens and cameras.** When you press **Show**, a shared screen opens about twice as wide in Standard, and cameras start larger too. Plus opens narrower, and widens while someone shows a picture. A window you have made larger yourself keeps its size.
+- **A new mark.** Respond has a red devil with a voice line for a mouth, and a brushed steel look. You see it in the window, in Mini, on the taskbar and in the installer.
+- **Mini shows who is speaking.** The bar has the name of the channel and the person who speaks, small bars that follow your own voice, and a headphones button to turn off sound.
+- **Edit saved servers.** Right-click a server in your favourites to change or remove it.
+- **Echo cancellation for laptops.** A new choice in the audio settings for a built-in microphone and speakers. It is off until you turn it on, and works only when Windows and your sound driver support it.
+- **Small fixes.** No connect sound when you go from Mini to Standard, room figures also show in pinned messages, and Info is easier to read.
+- **Testing** · The update from 0.7.14 was run on a clean Windows machine. The new picture sizes and echo cancellation have not been tried in a real call yet.
+- **Server compatibility** · The Windows app needs no server update. Browsers and phones get the new look when the server is updated.
 
 ### 0.7.14 · A new look and an Info channel
 
